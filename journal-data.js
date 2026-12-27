@@ -1446,6 +1446,239 @@ window.JOURNAL = {
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9902704/",
       "sourceName": "Pezirkianidis et al. (2023) • Adult friendship and wellbeing",
       "note": "Research describes patterns and associations, not a diagnostic test for individual friendships. Temporary imbalance, hardship, different communication styles or asking for help do not by themselves prove exploitation."
+    },
+    {
+      "id": "personality-character",
+      "cat": "Psychology",
+      "title": "Personality versus character",
+      "summary": "Distinguish personality traits and social style from ethical character, values and behavior over time.",
+      "time": "11 min",
+      "theory": "Psychology describes personality as a relatively enduring but developing pattern of traits, interests, motives, emotions and behavior. In virtue ethics, moral character concerns qualities such as honesty, fairness, courage and practical wisdom. The terms personality and character can overlap or be used synonymously in psychology; the useful educational distinction here is between typical social and emotional tendencies and morally meaningful dispositions.",
+      "simple": "Imagine two people: one is lively, sociable and entertaining, while the other is quiet and reserved. Those differences tell you something about their personality, not automatically about who is honest or reliable. Either person may demonstrate integrity by keeping a promise, taking responsibility or being fair when it is inconvenient. Character cannot be read from appearance, charm, silence, or one incident. Look at actions across contexts and the way someone responds to feedback. Both how we express ourselves and how we act can develop over time.",
+      "points": [
+        [
+          "Personality",
+          "An individual's characteristic patterns of thinking, feeling, motivation and behavior."
+        ],
+        [
+          "Personality trait",
+          "A relatively enduring tendency inferred from patterns of behavior across situations."
+        ],
+        [
+          "Temperament",
+          "Typical emotional and behavioral tendencies, including one's style of responding."
+        ],
+        [
+          "Moral character",
+          "Qualities and dispositions connected with ethics and moral choices."
+        ],
+        [
+          "Virtue",
+          "A valued quality of character such as courage, honesty or fairness."
+        ],
+        [
+          "Integrity",
+          "Alignment between considered principles, words and actions."
+        ]
+      ],
+      "example": "A talkative colleague and a reserved colleague both receive credit for a shared project. One publicly acknowledges everyone who contributed; another also remembers to give credit in the report. Their social styles differ, but both may be showing fairness and integrity.",
+      "scenario": "Someone makes a wonderful first impression and you feel drawn to them. You want to distinguish enjoyable personality from trustworthy behavior without becoming cynical.",
+      "steps": [
+        "Separate what you observe about their social style from claims about their values.",
+        "Look for consistent behaviors: keeping reasonable commitments, respecting boundaries, truthfulness and how they treat others.",
+        "Consider context and opportunities to repair mistakes. Avoid assuming an isolated behavior defines a person's entire character.",
+        "Remember that your own personality and choices both matter. Choose one value you want to express in an ordinary action today."
+      ],
+      "question": "Which observation is most relevant to evaluating integrity?",
+      "options": [
+        "A person speaks confidently and entertains everyone.",
+        "A person is quiet in a large group.",
+        "A person admits a mistake and makes a reasonable effort to correct it."
+      ],
+      "answer": 2,
+      "explain": "Confidence and quietness are aspects of social style. Admitting and repairing an error provides evidence about accountability and integrity, although no single act defines an entire person.",
+      "reflect": "What personality qualities do you enjoy in other people? What character qualities matter to you over time, and how do you practice them yourself?",
+      "source": "https://plato.stanford.edu/entries/moral-character/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Moral character",
+      "note": "This is a practical distinction, not a clinical classification or reliable test of a person's moral worth. Personality includes values and motives in many psychological definitions."
+    },
+    {
+      "id": "reciprocal-liking",
+      "cat": "Psychology",
+      "title": "Why do we like people who like us?",
+      "summary": "Explore reciprocal liking, perceived acceptance, rejection, attraction and the difference between mutual interest and obligation.",
+      "time": "11 min",
+      "theory": "Social psychologists study reciprocal liking, the tendency for people in some situations to respond positively when they believe another person likes them. Expectations about acceptance may influence our openness and interaction. Research on rejection sensitivity examines how anxious expectations can lead some people to interpret ambiguous behavior as rejection. Neither tendency is universal, and actual interest can differ from what we perceive.",
+      "simple": "If someone listens to you, welcomes you and shows genuine interest, you may feel comfortable and want to know them better. If someone seems distant or says they are not interested, uncertainty or disappointment may lead you to withdraw. But people may also care for those who do not return their feelings. Being accepted doesn't create an obligation to love someone, and being rejected does not make you less worthy. Mutual liking is healthy when it happens freely, not when someone pushes, punishes or manipulates the other person.",
+      "points": [
+        [
+          "Reciprocal liking",
+          "A tendency for liking or positive regard to be returned when it is perceived or experienced."
+        ],
+        [
+          "Interpersonal attraction",
+          "Positive interest or preference toward another person, which may be social or romantic."
+        ],
+        [
+          "Social acceptance",
+          "An experience of being welcomed or included in an interaction or group."
+        ],
+        [
+          "Rejection",
+          "An expression or experience of not being accepted, included or desired."
+        ],
+        [
+          "Rejection sensitivity",
+          "A tendency to anxiously expect and readily interpret signs of rejection; it is an area of research, not a label to assign from one behavior."
+        ],
+        [
+          "Unrequited affection",
+          "Care or romantic feelings that the other person does not return in the same way."
+        ]
+      ],
+      "example": "Someone joins a reading group. Another participant asks them a thoughtful question and remembers their name. They feel welcome and become more open to conversation. When a different participant is quiet, they avoid assuming that person dislikes them; the quiet participant may simply be listening or distracted.",
+      "scenario": "A person is interested in another person, but the other person's replies seem inconsistent. They want to know whether to continue pursuing contact, withdraw, or clarify the situation.",
+      "steps": [
+        "Notice the difference between direct evidence of interest and assumptions based on vague signals.",
+        "If appropriate, communicate interest respectfully and make a low-pressure invitation.",
+        "Respect a clear no, a request for space or a lack of ongoing mutual engagement. You do not need to convince someone to like you.",
+        "If the situation is ambiguous, ask once or allow time and context; avoid interpreting every silence as rejection.",
+        "Choose relationships that allow mutual interest and autonomy. Accept disappointment without punishing the other person or treating it as a measure of your worth."
+      ],
+      "question": "You like someone and they clearly state they are not interested. Which response reflects healthy reciprocal connection?",
+      "options": [
+        "Keep pushing until they like you back.",
+        "Respect their answer, care for your own feelings and make space for other connections.",
+        "Assume their rejection proves there is something wrong with you."
+      ],
+      "answer": 1,
+      "explain": "Interest must be freely given. Mutual attraction is a possibility, not a right, and one person's choice does not determine your worth.",
+      "reflect": "When you feel accepted or rejected, what response helps you stay respectful of both yourself and the other person?",
+      "source": "https://journals.sagepub.com/doi/10.2466/pr0.1986.59.2.599",
+      "sourceName": "Research on reciprocity of liking following face-to-face encounters",
+      "note": "The research describes tendencies in specific settings. It cannot establish whether someone likes you, or justify diagnosing a particular person as rejection-sensitive."
+    },
+    {
+      "id": "soft-structure",
+      "cat": "Psychology",
+      "title": "Softness with structure: build a steadier life",
+      "summary": "Develop flexible routines, emotional regulation, healthy boundaries and practical stability without demanding perfection.",
+      "time": "13 min",
+      "theory": "Emotion regulation describes ways people influence their emotional responses, including noticing the need for a response, choosing a strategy, using it and evaluating the outcome. Research on habits and coping suggests that predictable supports, rest and connection can help people respond to demands. A structured routine is a tool, not a diagnosis or a guarantee of calm.",
+      "simple": "A gentle life does not require ignoring difficult feelings or achieving a flawless routine. It can mean building conditions that make everyday tasks manageable: consistent rest, a few priorities, a plan for essential expenses, respectful limits and reliable support. When a relationship feels uncertain, an emotional reaction is understandable. You can pause, name your feeling, distinguish facts from predictions and communicate your needs. You cannot control what another person chooses, and you do not have to become emotionally numb to protect yourself.",
+      "points": [
+        [
+          "Emotion regulation",
+          "Ways of responding to and managing emotional experiences and their expression."
+        ],
+        [
+          "Coping",
+          "Efforts to manage a stressful situation or the feelings it creates."
+        ],
+        [
+          "Predictable routine",
+          "A flexible repeated pattern that can reduce decision-making demands."
+        ],
+        [
+          "Grounding",
+          "Directing attention to the present and what is actually happening around you."
+        ],
+        [
+          "Emotional security",
+          "A sense of safety and steadiness that may be supported by trustworthy relationships, self-care and real conditions."
+        ],
+        [
+          "Flexible structure",
+          "A plan that provides direction while adapting to changing needs and circumstances."
+        ]
+      ],
+      "example": "Someone wants to learn a new skill while working and caring for themselves. They pick a small daily learning session, prepare what they need the night before, track essential responsibilities and make room for rest. When they're overwhelmed, they shorten the task instead of abandoning it or criticizing themselves.",
+      "scenario": "A person's plans change unexpectedly. They feel anxious, replay what happened and want immediate reassurance. They want to respond kindly to themselves and clearly to others without making an impulsive decision.",
+      "steps": [
+        "Notice your state: name your feeling, physical needs and what actually happened.",
+        "Take a brief pause when safe. Breathe normally, notice your surroundings and decide whether you need rest, a conversation, or practical support.",
+        "Use a simple daily rhythm: morning choose one priority, midday check your capacity, evening review and wind down.",
+        "Protect essentials: budget necessary expenses, keep accounts secure, protect personal information and set realistic commitments.",
+        "Communicate in plain language: “I'd like to discuss this when we're both able to focus,” or “I'm not comfortable with that.”",
+        "If routines fail one day, adjust the next step rather than demanding perfection. Seek trusted support or qualified care when recurring distress affects your life."
+      ],
+      "question": "When plans change and you feel overwhelmed, which response best combines softness and structure?",
+      "options": [
+        "Demand that everyone behave exactly as you expect.",
+        "Pause, notice what you know and feel, then choose a workable next action or ask for support.",
+        "Pretend the emotion does not exist and force yourself to maintain a perfect routine."
+      ],
+      "answer": 1,
+      "explain": "A flexible structure supports emotional awareness, realistic action and boundaries; it does not demand control of other people or elimination of emotion.",
+      "reflect": "What is one small routine that can make tomorrow easier? Which limit or source of support would help you honor it?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25581242/",
+      "sourceName": "Sheppes, Suri & Gross (2015) • Emotion regulation and psychopathology",
+      "note": "An educational approach, not an assessment of attachment style, mental health or medical conditions. Routines cannot replace safety, resources or professional care."
+    },
+    {
+      "id": "neuroscience-fear",
+      "cat": "Neuroscience",
+      "title": "The brain, fear and uncertainty: learning to assess threat",
+      "summary": "Distinguish threat responses from conscious fear, understand learned expectations, and assess everyday uncertainty without blaming your brain.",
+      "time": "13 min",
+      "theory": "Neuroscience studies the nervous system. Researchers distinguish threat-related behavioral and bodily responses from conscious feelings of fear and anxiety, although models of the relationship between these processes differ. The brain uses sensory information, previous experiences, biological processes and context to respond to possible danger. Mental imagery can produce emotional or physiological responses and overlap with perception, while reality-monitoring processes normally help distinguish imagined experiences from external events.",
+      "simple": "Imagine you hear a sudden sound in a safe place and your heart races before you figure out what it was. A rapid defensive response can be useful, but it does not prove danger is present. Thinking about a difficult interview can also cause worry even when you know the interview has not happened. Your brain is not a separate enemy or a child that cannot tell reality from imagination. Both fast protective responses and careful reasoning are parts of you. Some threats are recognized without direct past experience; others are learned through experience, observation or instruction. People may fear failure, success, rejection, pressure or uncertainty for different reasons. There is no basis for claiming most people fear success rather than failure.",
+      "points": [
+        [
+          "Neuroscience",
+          "The scientific study of the nervous system, including the brain and its relationship to behavior."
+        ],
+        [
+          "Neurology",
+          "A medical specialty concerned with disorders of the nervous system; related to but not synonymous with neuroscience."
+        ],
+        [
+          "Threat response",
+          "Bodily or behavioral changes that can occur when possible danger is detected."
+        ],
+        [
+          "Amygdala",
+          "A group of brain structures involved in several processes, including learning about and responding to threats; not the single fear center."
+        ],
+        [
+          "Fear conditioning",
+          "Learning to associate a cue with a threatening or unpleasant event."
+        ],
+        [
+          "Reality monitoring",
+          "Processes that help distinguish externally experienced events from internally generated thoughts or images."
+        ],
+        [
+          "Anxiety",
+          "A feeling of apprehension or worry that may arise in anticipation of possible threats or uncertainty."
+        ],
+        [
+          "Neuroplasticity",
+          "The nervous system's capacity to change in response to experience and learning."
+        ]
+      ],
+      "example": "A learner prepares for a presentation and imagines making a mistake. They notice a racing heart and worry. They recognize the bodily response, check the actual circumstances, rehearse one small part and ask for feedback. This is different from ignoring a real hazard or assuming that feeling anxious proves an event is unsafe.",
+      "scenario": "A person wants to apply for a new role but feels nervous at the thought of handling new responsibilities. They wonder whether the discomfort means they cannot succeed.",
+      "steps": [
+        "Identify the immediate facts: is there a current safety threat, or is the concern about a future possibility?",
+        "If there is real or suspected immediate danger, prioritize getting to safety rather than trying to reframe it.",
+        "For ordinary uncertainty, name the feared prediction and what evidence supports or challenges it.",
+        "Choose a manageable, safe practice step, gather information and review what actually happened.",
+        "Notice that success can involve uncertainty, expectations or change, while failure can involve loss or disappointment. Do not assume one explains everyone.",
+        "If worry, panic or difficulty distinguishing experiences from reality is recurring or disruptive, seek appropriate professional help."
+      ],
+      "question": "You feel anxious while imagining a future challenge. What can you conclude?",
+      "options": [
+        "Anxiety proves the future challenge is a present danger.",
+        "The brain cannot distinguish thoughts from actual events.",
+        "Thoughts about a possible event can trigger emotional responses, but more information is needed to assess the actual risk."
+      ],
+      "answer": 2,
+      "explain": "Imagery and threat responses can interact, but anxiety does not establish whether danger is present. Pay attention to real risks and use evidence to evaluate uncertainty.",
+      "reflect": "What future possibility makes you anxious? What is one actual fact, one uncertain prediction and one manageable next step?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27609244/",
+      "sourceName": "LeDoux & Pine (2016) • Using neuroscience to help understand fear and anxiety",
+      "note": "Neural circuits are complex and scientific models are debated. This lesson does not diagnose anxiety, claim the brain is incapable of distinguishing reality from imagination, or recommend exposure to unsafe situations."
     }
   ],
   "terms": [
@@ -2306,6 +2539,120 @@ window.JOURNAL = {
       "Sociology",
       "A relationship pattern in which the needs and experiences of both people are considered.",
       "Friends make room for each other's concerns over time."
+    ],
+    [
+      "Personality",
+      "Psychology",
+      "A person's characteristic patterns of thought, feeling, motivation and behavior.",
+      "Someone tends to enjoy lively discussions."
+    ],
+    [
+      "Personality trait",
+      "Psychology",
+      "An enduring tendency inferred from patterns of behavior.",
+      "A learner often seeks out new experiences."
+    ],
+    [
+      "Temperament",
+      "Psychology",
+      "Typical emotional and behavioral responsiveness.",
+      "People can differ in how quickly they react to unfamiliar situations."
+    ],
+    [
+      "Moral character",
+      "Philosophy",
+      "Dispositions and qualities relevant to moral and ethical action.",
+      "A person practices honesty even when doing so is inconvenient."
+    ],
+    [
+      "Reciprocal liking",
+      "Psychology",
+      "A tendency for positive regard toward another person to be returned.",
+      "Feeling welcomed at a club may make someone more interested in participating."
+    ],
+    [
+      "Interpersonal attraction",
+      "Psychology",
+      "Interest or positive preference toward another person.",
+      "You enjoy someone’s company or wish to know them better."
+    ],
+    [
+      "Social acceptance",
+      "Sociology",
+      "The experience of being welcomed or included by others.",
+      "A group makes space for a new member to contribute."
+    ],
+    [
+      "Rejection sensitivity",
+      "Psychology",
+      "A tendency to anticipate and readily interpret rejection, studied in social psychology.",
+      "An ambiguous late reply may be perceived as a rebuff."
+    ],
+    [
+      "Unrequited affection",
+      "Vocabulary",
+      "Affection that is not returned in the same way.",
+      "One person has romantic feelings the other does not share."
+    ],
+    [
+      "Emotion regulation",
+      "Psychology",
+      "Influencing how emotions are experienced, expressed and responded to.",
+      "You pause before replying when upset."
+    ],
+    [
+      "Coping",
+      "Psychology",
+      "Efforts to manage a stressor or your response to it.",
+      "You seek support and make a plan."
+    ],
+    [
+      "Grounding",
+      "Psychology",
+      "Bringing attention to the present situation and sensations.",
+      "You notice where you are and what is currently happening."
+    ],
+    [
+      "Neuroscience",
+      "Neuroscience",
+      "Scientific study of the nervous system.",
+      "Researchers study networks of brain cells and behavior."
+    ],
+    [
+      "Neurology",
+      "Neuroscience",
+      "Medical specialty focused on nervous system disorders.",
+      "A neurologist evaluates symptoms involving the brain, spinal cord or nerves."
+    ],
+    [
+      "Threat response",
+      "Neuroscience",
+      "Bodily or behavioral responses to possible danger.",
+      "A sudden unexpected sound startles you."
+    ],
+    [
+      "Amygdala",
+      "Neuroscience",
+      "Brain structures involved in several functions, including threat learning.",
+      "Scientists study amygdala activity during threat-related tasks."
+    ],
+    [
+      "Fear conditioning",
+      "Neuroscience",
+      "Learning an association between a cue and an adverse event.",
+      "A person may become wary of a cue associated with a previous unpleasant experience."
+    ],
+    [
+      "Reality monitoring",
+      "Neuroscience",
+      "Processes that distinguish perceived events from imagined or internally generated experiences.",
+      "You remember whether you actually sent an email or only thought about sending it."
+    ],
+    [
+      "Neuroplasticity",
+      "Neuroscience",
+      "The capacity of the nervous system to change with experience.",
+      "Learning a new skill can involve changes in neural networks."
     ]
   ]
 };

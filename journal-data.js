@@ -790,6 +790,134 @@ window.JOURNAL = {
       "source": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
       "sourceName": "OpenStax • Sociological imagination and the study of social life",
       "note": "This is a general inquiry toolkit. It is not a single theory explaining all events; different questions require different methods and evidence."
+    },
+    {
+      "id": "choices",
+      "cat": "Philosophy",
+      "title": "Choices: courage, uncertainty and the cost of staying",
+      "summary": "A deeper look at decision-making, fear, freedom, constraints and what it means to choose well.",
+      "time": "14 min",
+      "theory": "Four lenses help us understand choices. Psychology studies why familiar situations sometimes feel safer than unfamiliar ones. Samuelson and Zeckhauser found a preference for leaving decisions unchanged in some experiments, known as status quo bias. Economics asks what benefits we sacrifice when choosing one option over another. Philosophy asks what reasons, values and obligations should guide our action. Sociology asks how money, safety, social expectations and institutions widen or restrict our options.",
+      "simple": "A choice is not simply picking what feels comfortable. Sometimes both possibilities involve loss or uncertainty. Staying may preserve familiarity, but it may also carry a growing cost. Leaving may create opportunity, but it can bring real obstacles. Fear is information about how you feel, not by itself proof of danger or proof that change is right. Courage is acting thoughtfully despite fear when the action serves what matters and is reasonably safe. Sometimes a choice is severely constrained by real danger or limited resources; that is not a personal failure. You can ask for support and create a safer path rather than assuming there are only two extreme options.",
+      "points": [
+        [
+          "Agency",
+          "Your capacity to choose and take action within the conditions you actually face."
+        ],
+        [
+          "Autonomy",
+          "The ability to make choices according to your own considered values, without unfair coercion."
+        ],
+        [
+          "Status quo bias",
+          "Favoring the existing arrangement beyond what its evidence, benefits or costs warrant; staying can also be rational."
+        ],
+        [
+          "Opportunity cost",
+          "The value of the best alternative you give up when you choose an option."
+        ],
+        [
+          "Sunk cost",
+          "Resources already spent that cannot be recovered. Past effort alone is not a reason to keep making an unhelpful choice."
+        ],
+        [
+          "Uncertainty",
+          "Not knowing all possible outcomes or their likelihoods."
+        ],
+        [
+          "False dilemma",
+          "Treating a decision as only two options when other realistic possibilities exist."
+        ],
+        [
+          "Practical reason",
+          "Reflecting on what to do and why, including evidence, values and consequences."
+        ],
+        [
+          "Reversibility",
+          "Whether you can change course afterward and how much it may cost to do so."
+        ]
+      ],
+      "example": "Someone is unhappy at a dependable job but is afraid of applying elsewhere. Resigning immediately might put their essential bills at risk. Remaining indefinitely could also cost them learning opportunities and well-being. They identify a third route: keep earning while researching alternatives, building a skill and applying for positions. They compare risks using actual information rather than treating fear as the only deciding factor.",
+      "scenario": "A person has stayed in an arrangement because it feels familiar, even though it regularly conflicts with their values. They worry that making a change may disappoint someone, cost money or result in uncertainty. They want to protect themselves without acting impulsively.",
+      "steps": [
+        "Name the decision clearly: what outcome do you need, and what values or responsibilities are involved?",
+        "Separate facts from fears. Which costs are happening now, which risks have evidence, and which are predictions?",
+        "Compare the cost of staying with the cost of changing. Include time, safety, health, money, relationships and missed opportunities; avoid counting unrecoverable past effort as a reason by itself.",
+        "Look for a third option, support, information, or a smaller reversible step. Work within real constraints rather than blaming yourself for them.",
+        "Choose the safest workable action consistent with your values. In immediate danger, move toward safety and seek emergency help rather than pausing for a worksheet.",
+        "Review the result without pretending you could have known everything beforehand. Adjust your plan when new facts appear."
+      ],
+      "question": "You feel trapped between staying in an arrangement that drains you and making an abrupt change you cannot afford. What is the most thoughtful next step?",
+      "options": [
+        "Assume the familiar option is always safer.",
+        "Identify actual risks and costs, explore support and other realistic choices, then take a safer feasible step.",
+        "Choose the scariest option simply because courage means facing fear."
+      ],
+      "answer": 1,
+      "explain": "Fear alone cannot tell you which option is right. Consider real consequences, options and support. Courage can be gradual and safety-conscious.",
+      "reflect": "What is one change you are afraid of? What is the actual cost of staying the same? What could make a next step safer, smaller or more informed?",
+      "source": "https://rzeckhauser.scholars.harvard.edu/publications/status-quo-bias-decision-making",
+      "sourceName": "Samuelson & Zeckhauser (1988) • Status quo bias in decision making",
+      "note": "This is an educational decision-making framework, not a recommendation to make a specific life or relationship decision. Fear, safety, resources and support vary from person to person."
+    },
+    {
+      "id": "life-game",
+      "cat": "Philosophy",
+      "title": "Life as a game: play with purpose",
+      "summary": "Use the game metaphor to build skills, choose meaningful goals, reflect on setbacks and make room for joy.",
+      "time": "10 min",
+      "theory": "An intentional-living metaphor combining practical reason and purposeful skill development. A game gives you goals, feedback, constraints and chances to improve. In real life, however, people have different starting conditions, not all outcomes are under your control, and other people are not game pieces. Your values matter more than accumulating points.",
+      "simple": "Imagine seeing yourself as a learner rather than a person who has to know everything already. Your character is your changing set of strengths, abilities, values and needs. Your world has different areas to learn: work, relationships, money, health, creativity, and meaning. You can set main goals and smaller daily tasks, learn from feedback, recharge when you're tired and make space for experiences that enrich your life. A setback tells you something about the situation or strategy; it does not prove you are a failure.",
+      "points": [
+        [
+          "Values",
+          "The principles that guide your choices and determine what a meaningful life looks like to you."
+        ],
+        [
+          "Deliberate practice",
+          "Focused, intentional skill practice with feedback and correction rather than mindless repetition."
+        ],
+        [
+          "Feedback",
+          "Useful information about what is working and what needs adjustment."
+        ],
+        [
+          "Resilience",
+          "The ability to adapt and recover with appropriate support during difficulty."
+        ],
+        [
+          "Rest and recovery",
+          "Making time for restoration instead of treating constant activity as success."
+        ],
+        [
+          "Intrinsic motivation",
+          "Doing something because it feels meaningful or interesting in itself, not just for external rewards."
+        ]
+      ],
+      "example": "Someone wants to become financially independent and knowledgeable. Instead of judging themselves by someone else's progress, they choose a weekly learning goal, one manageable money action and one activity that restores their energy. At the end of the week, they review what actually helped and choose a sensible adjustment.",
+      "scenario": "You have several goals and feel you need to win at everything at once. Some days you get little done. You want a way to keep growing without turning every part of life into a competition.",
+      "steps": [
+        "Learn your character: name a strength, a skill to improve, a value and a real need.",
+        "Learn the world: choose one area of life to study, and investigate the systems and decisions that affect it.",
+        "Select a main quest: name an important outcome and why it fits your values.",
+        "Break it down into a small daily action that fits the time and resources you have.",
+        "Build a team through mutual respect, connection and encouragement; maintain boundaries rather than treating other people as obstacles.",
+        "Learn from setbacks: identify one piece of feedback and one change to try.",
+        "Plan restoration and enjoyable experiences, including rest, art, reading, connection or exploration.",
+        "Review your direction regularly. You do not have to pursue anyone else's definition of winning."
+      ],
+      "question": "Which approach best reflects playing life with purpose?",
+      "options": [
+        "Choose goals that express your values, practice steadily, rest and adjust from feedback.",
+        "Compare every result to other people's achievements.",
+        "Treat other people as opponents and ignore setbacks."
+      ],
+      "answer": 0,
+      "explain": "The metaphor is useful when it encourages purposeful growth, curiosity, relationships and reflection. It is not a contest for control or superiority.",
+      "reflect": "What would a meaningful main quest be for you right now? What is one small action for today, and what will help you recover energy?",
+      "source": "https://plato.stanford.edu/entries/practical-reason/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Practical reason",
+      "note": "The game comparison is a metaphor, not a literal account of life. Luck, social conditions, health and access to support influence outcomes too."
     }
   ],
   "terms": [
@@ -1308,6 +1436,72 @@ window.JOURNAL = {
       "Philosophy",
       "A reasoned objection to a claim or its supporting reasons.",
       "A reader gives evidence that challenges the author's conclusion."
+    ],
+    [
+      "Autonomy",
+      "Philosophy",
+      "The capacity to make one's own considered choices without unfair pressure or control.",
+      "A person can decline an offer that conflicts with their values."
+    ],
+    [
+      "Status quo bias",
+      "Psychology",
+      "A tendency to favor an existing arrangement even when a better alternative may be available.",
+      "Someone renews a service automatically without considering whether it still fits."
+    ],
+    [
+      "Opportunity cost",
+      "Vocabulary",
+      "The benefit of the best alternative you give up when making a choice.",
+      "Using an hour to scroll means giving up another valuable use of that hour."
+    ],
+    [
+      "Sunk cost",
+      "Vocabulary",
+      "Time, money or effort already used that cannot be recovered.",
+      "Finishing an unhelpful project solely because you already spent money on it may ignore future costs."
+    ],
+    [
+      "Uncertainty",
+      "Vocabulary",
+      "Not knowing what will happen or how likely an outcome is.",
+      "You cannot know the result of a job application before submitting it."
+    ],
+    [
+      "False dilemma",
+      "Philosophy",
+      "Assuming a choice has only two options when additional possibilities exist.",
+      "Someone believes they must quit immediately or stay forever, ignoring a gradual transition."
+    ],
+    [
+      "Practical reason",
+      "Philosophy",
+      "Reasoning about what to do and the grounds for acting.",
+      "A person weighs safety, commitments and values before deciding."
+    ],
+    [
+      "Reversibility",
+      "Vocabulary",
+      "How easily a decision can be undone or changed.",
+      "A small trial is often easier to reverse than a large commitment."
+    ],
+    [
+      "Deliberate practice",
+      "Psychology",
+      "Intentional skill-building using focused repetition, feedback and adjustment.",
+      "A learner practices one interview question and improves it after feedback."
+    ],
+    [
+      "Resilience",
+      "Psychology",
+      "The ability to adapt and recover amid setbacks, often with help and resources.",
+      "After a difficult experience someone seeks support and adjusts their next steps."
+    ],
+    [
+      "Intrinsic motivation",
+      "Psychology",
+      "Motivation that comes from the interest or fulfillment of an activity itself.",
+      "Reading because you enjoy learning rather than only for a certificate."
     ]
   ]
 };

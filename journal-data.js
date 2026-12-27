@@ -2016,6 +2016,177 @@ window.JOURNAL = {
       "source": "https://www.thehotline.org/resources/is-love-enough/",
       "sourceName": "National Domestic Violence Hotline • Is love enough?",
       "note": "This is educational, not a diagnosis of anyone's situation. If you are in immediate danger, contact local emergency services. In the United States, the National Domestic Violence Hotline provides confidential support and safety planning at thehotline.org."
+    },
+    {
+      "id": "ego-regulation",
+      "cat": "Psychology",
+      "title": "Regulating the ego: confidence with humility",
+      "summary": "Build a balanced sense of self, notice image-protecting reactions, learn from feedback and practice self-compassion.",
+      "time": "13 min",
+      "theory": "Ego has different meanings across psychological frameworks. In everyday language it often refers to a person's sense of self or self-importance. In psychoanalytic theory it has a more specific role in mediating internal needs and external demands; in Jung's framework the ego is the center of conscious identity. Contemporary research distinguishes self-esteem, a sense of personal worth, from narcissistic superiority and entitlement. Self-compassion research emphasizes a kinder, mindful and realistic response to mistakes and difficulty. The idea of a balanced ego is a useful educational metaphor, not a clinical category or a brain structure.",
+      "simple": "A healthy sense of self does not require proving your superiority, hiding mistakes or minimizing yourself. One defensive reaction might be, “I need to show everyone that I'm right.” Another might be, “I made a mistake, so I must be worthless.” A more balanced response is, “My worth does not depend on being perfect; I can consider the feedback and make an appropriate change.” Confidence, humility and self-awareness can coexist. You can accept truthful criticism and reject unfair treatment without deciding that you need to defeat the other person or blame yourself.",
+      "points": [
+        [
+          "Ego",
+          "A term used in several ways for aspects of identity and the self; meaning depends on the theory."
+        ],
+        [
+          "Self-esteem",
+          "A person's evaluation of their own value or worth."
+        ],
+        [
+          "Defensiveness",
+          "A reaction that protects one's self-image or position, sometimes by dismissing relevant feedback."
+        ],
+        [
+          "Self-compassion",
+          "Responding to one's own pain or imperfection with kindness, perspective and balanced awareness."
+        ],
+        [
+          "Humility",
+          "Recognizing abilities, limits and the value of others without self-contempt."
+        ],
+        [
+          "Contingent self-worth",
+          "Self-worth that depends heavily on a particular outcome, such as praise, appearance or achievement."
+        ],
+        [
+          "Purpose-driven action",
+          "Choosing an action because it expresses a meaningful goal or principle rather than merely preserving an image."
+        ]
+      ],
+      "example": "A learner receives a low score after working hard. They feel embarrassed and immediately want to blame the test or give up. Instead, they take a pause, check whether the score reveals a real skill gap, ask for feedback and try one practice problem. Their disappointment is valid, and the score does not establish their value as a person.",
+      "scenario": "You receive feedback about a project. You feel a need to prove the critic wrong, or you suddenly conclude that you are incapable. You want to respond with confidence without exaggerating or diminishing your abilities.",
+      "steps": [
+        "Pause. Take a moment to settle before replying when it is safe to do so.",
+        "Name what you feel and what you believe is at stake: image, criticism, embarrassment, belonging or fairness.",
+        "Separate the facts of the feedback from global judgments about your worth.",
+        "Ask whether there is useful information, a misunderstanding, or inappropriate treatment. Seek clarification when helpful.",
+        "Choose a response consistent with your goals and values: acknowledge a valid mistake, ask a question, set a boundary or decline an unreasonable demand.",
+        "Afterward, notice one thing you learned. Practice recognizing both your strengths and room for growth."
+      ],
+      "question": "What is a balanced response when you receive fair feedback about a mistake?",
+      "options": [
+        "Dismiss the feedback to protect your image.",
+        "Treat the mistake as proof that you have no worth.",
+        "Acknowledge disappointment, examine the feedback and make a useful adjustment without attacking yourself."
+      ],
+      "answer": 2,
+      "explain": "Healthy confidence allows both self-respect and accountability. Consider evidence, learn from what is valid, and protect your dignity.",
+      "reflect": "Which situations make you want to defend your image or diminish your value? What would a calm, purpose-centered response look like?",
+      "source": "https://www.psychologicalscience.org/journals/current-directions/0963721415619737/",
+      "sourceName": "Brummelman, Thomaes & Sedikides (2016) • Separating narcissism from self-esteem",
+      "note": "Expressions such as 'inflated' and 'deflated' ego describe possible reactions in everyday language, not scientific diagnoses. Self-esteem and narcissistic traits are distinct, and no single behavior identifies a personality disorder."
+    },
+    {
+      "id": "vision-standards",
+      "cat": "Psychology",
+      "title": "Raise your standards: vision, reason, emotion and action",
+      "summary": "Develop a compelling vision, a meaningful why, achievable standards and repeatable behaviors without chasing emotional intensity or perfection.",
+      "time": "11 min",
+      "theory": "Goal-setting and self-regulation research examine how people choose goals, plan responses and adapt effort. Mental contrasting compares an envisioned desired future with current circumstances and likely obstacles. Implementation intentions connect a cue to a concrete response. A meaningful emotional connection can help clarify why a goal matters; motivation and feelings fluctuate, and excitement alone does not reliably produce outcomes.",
+      "simple": "Imagine a person wants to become confident at a skill. They can picture what success would feel like, but the useful question is what behaviors bring it nearer. A standard is not a demand to be flawless; it can be a chosen practice, such as completing a small learning task consistently, asking for feedback or maintaining a respectful boundary. A compelling vision supplies direction, a strong reason gives it meaning, a clear plan makes it manageable, and reflection helps the person adapt.",
+      "points": [
+        [
+          "Personal standard",
+          "A behavioral expectation that reflects your values and needs."
+        ],
+        [
+          "Vision",
+          "A meaningful picture of a desired direction or outcome."
+        ],
+        [
+          "Motivation",
+          "Processes that help initiate, direct or sustain behavior."
+        ],
+        [
+          "Emotional intensity",
+          "The strength of an emotional experience; it can influence attention and motivation without guaranteeing action."
+        ],
+        [
+          "Mental contrasting",
+          "Imagining a desired future while considering obstacles in present reality."
+        ],
+        [
+          "Process goal",
+          "A goal defined in terms of a concrete action you can practice rather than only the final result."
+        ]
+      ],
+      "example": "Someone wants to become an expert in a subject. They envision confidently explaining a difficult idea and identify the reason: independence and mastery. Instead of waiting to feel inspired every day, they set a realistic standard of short regular study sessions, practical exercises and feedback, while adapting around responsibilities.",
+      "scenario": "A person feels deeply motivated after imagining a future they want. A few days later, excitement fades and they struggle to follow through. They want a sustainable way to keep moving toward the goal.",
+      "steps": [
+        "Raise one standard for a behavior you can influence; make it specific and realistic.",
+        "Write a compelling vision and why it matters to your values, not just external approval.",
+        "Imagine the process and the feeling of progress, not only the end result.",
+        "Identify a real obstacle or constraint; make an if–then plan for one predictable difficulty.",
+        "Complete one small action even on days when motivation is ordinary. Adjust for rest, resources and changing circumstances.",
+        "Review progress with evidence and compassion instead of measuring your worth by how intensely you feel."
+      ],
+      "question": "Which combination is most useful when initial excitement fades?",
+      "options": [
+        "A clear reason, realistic process goal and plan for obstacles.",
+        "Trying to feel increasingly intense emotion until success is guaranteed.",
+        "Raising your standards so high that no failure or rest is allowed."
+      ],
+      "answer": 0,
+      "explain": "A meaningful reason and workable action plan support goal pursuit even as feelings change. Sustainable standards allow learning and adjustment.",
+      "reflect": "What is a meaningful vision for the next year? What is the reason behind it, and what specific action can you repeat this week?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19213924/",
+      "sourceName": "Oettingen et al. (2009) • Mental contrasting and goal commitment",
+      "note": "Emotions, values, planning and consistent effort can matter, but outcomes also depend on circumstances, resources and uncertainty. No combination guarantees success."
+    },
+    {
+      "id": "listening-ambiguity",
+      "cat": "Psychology",
+      "title": "Listening, ambiguity and the power of clarity",
+      "summary": "Learn how receptive listening supports understanding, how ambiguity arises, and how to respond to vague or pressuring communication.",
+      "time": "11 min",
+      "theory": "Active listening means attending to a speaker, asking clarifying questions and checking understanding. Critical thinking involves revising an interpretation when reliable information challenges it. Ambiguity arises when words, actions or agreements allow more than one plausible interpretation. Ambiguity can result from ordinary misunderstanding, incomplete information or different expectations. It can also be used deliberately to obscure obligations or pressures. Ambiguity alone is not evidence of manipulation.",
+      "simple": "Imagine a person tells you, “I will help you with that later.” Later could mean several things. Instead of deciding the person is dishonest or assuming they agreed to a deadline, ask: “What day or time works for you?” Listen to their answer, clarify the request and agree on something specific. True listening is more than waiting for your turn to talk: it leaves room for new information to change what you understand. You don't need to accept every claim or share private information to listen openly.",
+      "points": [
+        [
+          "Ambiguity",
+          "A situation or expression that has more than one plausible meaning."
+        ],
+        [
+          "Clarity",
+          "Communicating information, intentions and expectations in a way that is understandable and specific."
+        ],
+        [
+          "Active listening",
+          "Giving attention, asking relevant questions, paraphrasing and confirming understanding."
+        ],
+        [
+          "Intellectual humility",
+          "Being willing to recognize uncertainty and revise a view when evidence changes."
+        ],
+        [
+          "Manipulation",
+          "Using misleading or coercive methods to influence someone while undermining informed choice or autonomy."
+        ]
+      ],
+      "example": "A business partner says payment will come “soon.” You ask for the actual amount, date and conditions in writing. If the person explains a reasonable uncertainty, you can consider it. If they repeatedly change the terms or pressure you to work without clarification, you can decide not to proceed.",
+      "scenario": "During a difficult conversation, someone replies vaguely and you start to form a negative interpretation. You want clear information without jumping to conclusions or allowing someone to pressure you.",
+      "steps": [
+        "Identify the exact word, behavior or agreement that is unclear.",
+        "Distinguish what you observed from what you are inferring.",
+        "Ask one direct, respectful clarifying question. Repeat back what you understood if needed.",
+        "Be open to new information and compare it with existing facts. Do not treat every explanation as automatically true.",
+        "Where the stakes are significant, ask for clear terms or reliable documentation before agreeing.",
+        "If pressure, evasion or boundary violations continue, stop, seek independent advice where appropriate, and decide what you can safely accept."
+      ],
+      "question": "Someone uses a vague phrase in an agreement. What should you do?",
+      "options": [
+        "Assume the ambiguity proves malicious intent.",
+        "Accept the agreement without knowing the details.",
+        "Clarify the specific terms, stay open to the answer and set a limit if important details remain unclear."
+      ],
+      "answer": 2,
+      "explain": "Clarification protects understanding and autonomy. Ambiguity can be ordinary or intentional; evidence and repeated behavior matter.",
+      "reflect": "What is one situation where you could listen for new information instead of defending your existing interpretation? What question would make the situation clearer?",
+      "source": "https://www.cdc.gov/emotional-well-being/improve-your-emotional-well-being/",
+      "sourceName": "CDC • Communicating effectively and strengthening relationships",
+      "note": "The discussion of ambiguity is an educational reasoning tool, not a detector of deception or a diagnosis of another person's motives."
     }
   ],
   "terms": [
@@ -3128,6 +3299,84 @@ window.JOURNAL = {
       "Sociology",
       "Pressure or threats that undermine free choice.",
       "Someone makes a threat to force agreement."
+    ],
+    [
+      "Self-esteem",
+      "Psychology",
+      "A person's assessment of their own worth or value.",
+      "You continue respecting yourself when you receive a disappointing result."
+    ],
+    [
+      "Defensiveness",
+      "Psychology",
+      "A reaction aimed at protecting one's position or image, sometimes at the expense of considering feedback.",
+      "Someone immediately rejects a reasonable critique without examining it."
+    ],
+    [
+      "Self-compassion",
+      "Psychology",
+      "Responding to one's own difficulty with kindness and balanced awareness.",
+      "You recognize that mistakes are part of learning without harshly insulting yourself."
+    ],
+    [
+      "Humility",
+      "Philosophy",
+      "Realistic awareness of one's strengths and limits, with respect for others.",
+      "A skilled worker admits there is something they still need to learn."
+    ],
+    [
+      "Contingent self-worth",
+      "Psychology",
+      "Self-worth dependent on meeting a specific standard or receiving approval.",
+      "A person feels valuable only when others praise their work."
+    ],
+    [
+      "Personal standard",
+      "Vocabulary",
+      "A chosen expectation for actions or treatment that reflects one's values.",
+      "You decide to communicate respectfully and expect the same in return."
+    ],
+    [
+      "Vision",
+      "Vocabulary",
+      "A meaningful picture of a desired future or direction.",
+      "A learner imagines being able to explain a subject clearly."
+    ],
+    [
+      "Motivation",
+      "Psychology",
+      "Processes that help initiate and sustain behavior.",
+      "Interest encourages a person to study a topic."
+    ],
+    [
+      "Emotional intensity",
+      "Psychology",
+      "The strength of an emotional experience.",
+      "Excitement about an opportunity can be strong at first and change over time."
+    ],
+    [
+      "Process goal",
+      "Psychology",
+      "A goal focused on repeatable actions rather than only the final result.",
+      "You practice twenty minutes rather than only wishing to pass an exam."
+    ],
+    [
+      "Ambiguity",
+      "Vocabulary",
+      "When something has more than one plausible interpretation or lacks a clear meaning.",
+      "Someone says they will send the payment soon without specifying when."
+    ],
+    [
+      "Clarity",
+      "Vocabulary",
+      "Communicating meaning or expectations in an understandable, specific way.",
+      "Two people agree on a date and what each will do."
+    ],
+    [
+      "Manipulation",
+      "Psychology",
+      "Misleading or coercive influence that undermines another person's informed choice.",
+      "Someone hides important terms and pressures a person to agree quickly."
     ]
   ]
 };

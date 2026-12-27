@@ -439,6 +439,78 @@ window.JOURNAL={
       "source": "https://openstax.org/books/introduction-sociology-3e/pages/5-1-theories-of-self-development",
       "sourceName": "OpenStax • Theories of Self-Development",
       "note": "A sociological lens for identity, not a claim that all self-worth comes from others."
+    },
+    {
+      "id": "ego-axis",
+      "cat": "Psychology",
+      "title": "The ego–Self axis: growing and reconnecting",
+      "summary": "Explore Edinger's model of identity, wholeness and repeated psychological development.",
+      "time": "8 min",
+      "theory": "Edward F. Edinger’s extension of Jungian analytical psychology: the ego becomes differentiated from the Self while a meaningful connection between them develops. He describes this as a recurring developmental process rather than a single fixed age sequence.",
+      "simple": "Imagine learning to recognize your individual preferences and make independent choices, then periodically stepping back to understand your broader values, emotions, and experiences. In this framework, the conscious sense of self becomes more distinct without completely losing its relationship to the wider psyche. The imagery is symbolic, not a claim about brain anatomy.",
+      "points": [
+        [
+          "Ego–Self separation",
+          "Developing a more clearly differentiated conscious identity."
+        ],
+        [
+          "Ego–Self union",
+          "Experiencing a sense of connection with the larger psyche."
+        ],
+        [
+          "Ego–Self axis",
+          "A theoretical link connecting conscious identity and psychological wholeness as they become differentiated."
+        ],
+        [
+          "Ouroboros",
+          "A snake or dragon eating its own tail; in Edinger's discussion it symbolizes an original state of wholeness."
+        ],
+        [
+          "Spiral development",
+          "A proposed repeating movement of differentiation and reconnection, with learning and change across life."
+        ]
+      ],
+      "visual": [
+        [
+          "1",
+          "Form a sense of identity",
+          "Recognize your own preferences, thoughts and choices."
+        ],
+        [
+          "2",
+          "Recognize a wider inner life",
+          "Notice feelings, abilities or experiences that your usual self-description leaves out."
+        ],
+        [
+          "3",
+          "Integrate what you learn",
+          "Let new understanding inform your choices while retaining your individual identity."
+        ],
+        [
+          "↻",
+          "Reflect and grow again",
+          "Repeat as circumstances and self-understanding change."
+        ]
+      ],
+      "example": "A person has spent years identifying mainly with their profession. A change in circumstances leads them to explore creativity, family relationships and values. Their professional identity can remain meaningful without being their whole identity.",
+      "scenario": "Someone has become independent and successful in a career but realizes there are other aspects of life they want to explore.",
+      "steps": [
+        "Write down the familiar roles that shape your identity.",
+        "Notice one interest, value or feeling that those roles leave out.",
+        "Try an action that expresses that quality while keeping the responsibilities you value; reflect on how your self-understanding changes."
+      ],
+      "question": "In Edinger's model, what does the ego–Self axis represent?",
+      "options": [
+        "A literal nerve connecting brain regions",
+        "A continuing psychological relationship as the ego becomes distinct",
+        "A requirement to eliminate conscious identity"
+      ],
+      "answer": 1,
+      "explain": "It is a conceptual connection between differentiated conscious identity and the wider Self, not an anatomical structure or a demand to eliminate the ego.",
+      "reflect": "Which part of your identity has changed over time, and what helped you discover something new about yourself?",
+      "source": "https://www.shambhala.com/ego-and-archetype-527.html",
+      "sourceName": "Edward F. Edinger • Ego and Archetype (publisher summary)",
+      "note": "This is a historical Jungian interpretive model. It is not a proven universal lifespan sequence, and symbolic religious interpretations should not be treated as scientific demonstrations."
     }
   ],
   "terms": [
@@ -687,6 +759,96 @@ window.JOURNAL={
       "Sociology",
       "The beliefs and descriptions a person holds about themselves.",
       "Thinking of yourself as a curious learner."
+    ],
+    [
+      "Ego–Self axis",
+      "Psychology",
+      "In Jungian analytical psychology, the conceptual connection between conscious identity and the larger Self.",
+      "Reflecting on values that extend beyond a familiar social role."
+    ],
+    [
+      "Ego–Self separation",
+      "Psychology",
+      "In Edinger's model, the growth of a distinct conscious identity.",
+      "Developing independent preferences and choices."
+    ],
+    [
+      "Ego–Self union",
+      "Psychology",
+      "In Edinger's framework, a renewed sense of connection to psychological wholeness.",
+      "Integrating an important insight into your understanding of yourself."
+    ],
+    [
+      "Ouroboros",
+      "Vocabulary",
+      "An image of a snake or dragon biting its own tail, often symbolizing cycles or wholeness.",
+      "Edinger uses it as a symbolic image of early undifferentiated wholeness."
+    ],
+    [
+      "Vicissitudes",
+      "Vocabulary",
+      "Changes, challenges or variations across time.",
+      "The unexpected changes of a long career."
+    ],
+    [
+      "Psychic growth",
+      "Psychology",
+      "In this context, development of the inner mental life, not supernatural abilities.",
+      "Learning to recognize new aspects of yourself."
+    ],
+    [
+      "Ethnographical",
+      "Vocabulary",
+      "Relating to the study and description of cultures and their practices.",
+      "A researcher observing how a community celebrates a festival."
+    ],
+    [
+      "Primordial",
+      "Vocabulary",
+      "Original or existing from the beginning.",
+      "A myth about the earliest origin of the world."
+    ],
+    [
+      "Mandala",
+      "Vocabulary",
+      "A geometric or symbolic design, often circular; meanings differ by tradition.",
+      "A circular symbolic composition."
+    ],
+    [
+      "Postulated",
+      "Vocabulary",
+      "Proposed an idea or theory for consideration.",
+      "A thinker postulates a possible explanation for a pattern."
+    ],
+    [
+      "Totality",
+      "Vocabulary",
+      "The whole of something.",
+      "Every part of a story considered together."
+    ],
+    [
+      "Relativization",
+      "Vocabulary",
+      "Recognizing something in relation to a larger frame rather than treating it as absolute.",
+      "Seeing one role as part of a larger identity."
+    ],
+    [
+      "Empirical",
+      "Vocabulary",
+      "Based on observation or experience, rather than reasoning alone.",
+      "Recording observations to evaluate a claim."
+    ],
+    [
+      "Cyclic",
+      "Vocabulary",
+      "Recurring through a repeating sequence.",
+      "A seasonal pattern that repeats every year."
+    ],
+    [
+      "Residual",
+      "Vocabulary",
+      "Remaining after a change.",
+      "A small amount left after a container is emptied."
     ]
   ]
 };

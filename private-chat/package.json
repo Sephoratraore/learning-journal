@@ -1,0 +1,13 @@
+{
+  "name": "everinward-private-reflection",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check netlify/functions/reflect.mjs && node --check public/chat.js && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "openai": "7.82.1",
+    "@netlify/blobs": "11.1.15"
+  }
+}

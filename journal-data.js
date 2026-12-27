@@ -918,6 +918,411 @@ window.JOURNAL = {
       "source": "https://plato.stanford.edu/entries/practical-reason/",
       "sourceName": "Stanford Encyclopedia of Philosophy • Practical reason",
       "note": "The game comparison is a metaphor, not a literal account of life. Luck, social conditions, health and access to support influence outcomes too."
+    },
+    {
+      "id": "self-regulation",
+      "cat": "Psychology",
+      "title": "Self-regulation: protect your attention without shrinking yourself",
+      "summary": "How habits, attention, context and intentional choices can help you focus and enjoy different parts of life.",
+      "time": "12 min",
+      "theory": "Self-regulation means directing attention, emotion and behavior toward chosen goals. Research on habits describes how repeatedly acting in a similar context can make environmental cues associated with that action. Research on task switching shows that changing between demanding activities may introduce mental effort and delay. Implementation intentions are specific if–then plans that help connect a situation to a chosen action.",
+      "simple": "Imagine a learner uses a particular desk, a silent phone and a notebook when it is time to study. At other times, the same learner enjoys socializing, creating art or getting ready for an outing. These activities can become associated with different expectations and habits. A focused routine may reduce competing demands on attention. It is not necessary to change your appearance, hide parts of yourself or view enjoyment as a weakness. A work mode and an expression mode are informal metaphors, not fixed neurological types. You can be confident, expressive and productive at the same time.",
+      "points": [
+        [
+          "Self-regulation",
+          "Directing thoughts, feelings and actions toward a goal or chosen value."
+        ],
+        [
+          "Context cue",
+          "A feature of your surroundings or routine that can remind you of a habitual action."
+        ],
+        [
+          "Cognitive load",
+          "The mental effort involved in processing a task and its information."
+        ],
+        [
+          "Task switching",
+          "Shifting from one task to another, which can involve time and effort."
+        ],
+        [
+          "Self-monitoring",
+          "Noticing your own behavior or progress, without automatically judging it."
+        ],
+        [
+          "Implementation intention",
+          "An if–then plan connecting a specific situation with a goal-directed response."
+        ]
+      ],
+      "example": "A student wants to read for 25 minutes but often switches to messages. They put their phone out of easy reach, open the reading material, write one purpose for the session and decide: if I want to check my phone, I will wait until the next break. They compare completed tasks and concentration across sessions instead of judging their appearance.",
+      "scenario": "A person notices that different routines are associated with different levels of concentration. They want to understand the pattern without labelling themselves lazy, vain or incapable.",
+      "steps": [
+        "Name your goal and what counts as progress: reading pages, finishing a task or practicing a skill.",
+        "Notice what happens before distraction. Look at the setting, notifications, fatigue, excitement or other possible explanations.",
+        "Choose one neutral cue that signals focus, such as a clear desk or a particular playlist of non-distracting ambient sounds.",
+        "Create an if–then plan for a predictable distraction, and allow a planned break for rest or enjoyment.",
+        "Try comparable sessions with one change at a time. Assess concentration and work completed, not how you look.",
+        "Keep enjoyable activities in your life and adapt the routine without shame. If attention or appearance concerns repeatedly disrupt daily life, consider discussing them with a qualified professional."
+      ],
+      "question": "Someone notices that a different routine helps them concentrate. What is the best way to understand that pattern?",
+      "options": [
+        "Assume they are only productive when they look a particular way.",
+        "Observe the cues and distractions, make a small change, and compare focus without judging appearance.",
+        "Stop enjoyable activities completely."
+      ],
+      "answer": 1,
+      "explain": "A specific experiment helps separate possible causes from assumptions. Self-regulation supports goals without requiring you to diminish or punish yourself.",
+      "reflect": "What environmental cue helps you start something important? What one if–then plan could you try tomorrow?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26361052/",
+      "sourceName": "Wood & Rünger (2016) • Psychology of Habit",
+      "note": "A person's particular attention pattern cannot be diagnosed from a description. Habits and task switching are possible explanations, not proof of cause."
+    },
+    {
+      "id": "hate-boundaries",
+      "cat": "Philosophy",
+      "title": "Hatred, discernment and soft strength",
+      "summary": "Explore anger, dislike, resentment, compassion, forgiveness and firm boundaries without confusing them.",
+      "time": "12 min",
+      "theory": "Emotion psychology distinguishes feelings from actions. Research on angry rumination explores how repetitive attention to an upsetting event can sustain anger and increase the risk of aggression. Philosophical debates about forgiveness distinguish how we regard wrongdoing from whether we resume a relationship. Many ethical and spiritual traditions affirm the dignity of other people while leaving room for accountability and self-protection.",
+      "simple": "You can dislike an action, feel angry about injustice, and choose distance from a person without wishing them harm. Anger may alert you to a real boundary violation; dislike is not automatically healthy or unhealthy, since it can also reflect unfair prejudice. Hatred is more deeply hostile, and repeatedly dwelling on a grievance can be exhausting for some people. This does not mean hate is literally self-harm, that painful emotions make you a bad person, or that you must forgive. A helpful form of soft strength is to protect yourself while retaining compassion and choosing fair action.",
+      "points": [
+        [
+          "Anger",
+          "An emotional response to perceived harm, frustration or unfairness."
+        ],
+        [
+          "Hatred",
+          "Intense hostility or deep aversion toward a person, object or group."
+        ],
+        [
+          "Resentment",
+          "Lingering bitterness in response to a perceived wrong."
+        ],
+        [
+          "Discernment",
+          "Thoughtful judgment based on relevant facts, values and context."
+        ],
+        [
+          "Compassion",
+          "Recognizing suffering and caring about it, without necessarily approving someone's behavior."
+        ],
+        [
+          "Boundary",
+          "A clearly communicated limit on what you will accept or participate in."
+        ],
+        [
+          "Forgiveness",
+          "A contested ethical and personal concept involving a changed response to wrongdoing; it does not always require reconciliation."
+        ],
+        [
+          "Reconciliation",
+          "A process of restoring a relationship, which may require safety, responsibility and mutual effort."
+        ]
+      ],
+      "example": "Someone has repeatedly been treated disrespectfully by an acquaintance. They do not need to argue with, punish or pretend to like that person. They can stop accepting certain invitations, explain their boundary if safe, and seek fair consequences for actual harm.",
+      "scenario": "A person remembers a painful conflict and notices that replaying it is taking time from activities they care about. They want to stop carrying the conflict everywhere, but they also do not want to pretend the harm was acceptable.",
+      "steps": [
+        "Name the emotion, the behavior that prompted it and the boundary that may have been crossed.",
+        "Separate remembering harm from repeatedly rehearsing revenge. Notice when reflection stops producing new understanding.",
+        "Decide what safety, accountability or distance you need. If contacting the other person is unsafe or unwanted, you do not need to do so.",
+        "Redirect attention toward a meaningful activity or a supportive conversation, without demanding that feelings disappear.",
+        "Use compassion as a value when it is helpful, including compassion for yourself. Forgiveness, trust and renewed contact are separate decisions."
+      ],
+      "question": "Someone recognizes another person's humanity after being mistreated. What follows from that?",
+      "options": [
+        "They must restore the relationship.",
+        "They can maintain boundaries and seek accountability while choosing not to retaliate.",
+        "They must stop feeling angry immediately."
+      ],
+      "answer": 1,
+      "explain": "Compassion and self-protection can coexist. Recognizing another person's humanity does not require access, forgiveness or reconciliation.",
+      "reflect": "What is a boundary you can protect without making someone else suffer? What can you do with the attention that a grievance currently occupies?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23175519/",
+      "sourceName": "Denson (2013) • The multiple systems model of angry rumination",
+      "note": "Insights about emotion and reflection are educational, not a diagnosis. If anger feels unmanageable or you fear harming yourself or others, seek appropriate support. Spiritual ideas about shared origin are beliefs, not scientifically established facts."
+    },
+    {
+      "id": "own-path",
+      "cat": "Philosophy",
+      "title": "Commitment to your own path: values, faith and integrity",
+      "summary": "Build a sense of direction through values, responsibility, purpose and the freedom to choose how you live.",
+      "time": "11 min",
+      "theory": "Existentialist philosophers explore authenticity and the ways social expectations can shape or limit self-directed life. Self-determination theory examines how autonomy, competence and relatedness support motivation. For some people, faith in God, religious practice or a spiritual ideal provides a sense of purpose; other people draw meaning from relationships, service, inquiry, creativity or secular ethics.",
+      "simple": "Living your own path means asking what you actually value, not just what you hope people will admire. Integrity means taking actions consistent with principles you have examined. Faith can help a person orient their life, and the phrase higher self can be used as a metaphor for the person they aspire to become. None of this means ignoring responsibilities, isolating yourself, or treating other people's needs as unimportant. Independence and meaningful relationships can support each other.",
+      "points": [
+        [
+          "Authenticity",
+          "Trying to live in a way that reflects considered values rather than merely performing for approval."
+        ],
+        [
+          "Integrity",
+          "Consistency between ethical principles, words and actions."
+        ],
+        [
+          "Purpose",
+          "A meaningful direction that helps organize decisions and efforts."
+        ],
+        [
+          "Faith",
+          "Trust or commitment grounded in religious or spiritual belief, or more broadly in a deeply held conviction."
+        ],
+        [
+          "Higher self",
+          "A spiritual or philosophical phrase that may represent an ideal of personal growth; meanings vary across traditions."
+        ],
+        [
+          "Relatedness",
+          "The experience of belonging and meaningful connection with others."
+        ]
+      ],
+      "example": "A person is pressured to pursue a prestigious path that does not fit their interests. They identify their responsibilities, research alternatives, ask for informed advice, and choose a realistic direction that reflects their values.",
+      "scenario": "You want to dedicate more time to important goals, but you notice that other people's expectations and comparisons sometimes pull you away from them.",
+      "steps": [
+        "Identify three values or beliefs that are important to you. Ask whether they are genuinely yours or mainly a response to pressure.",
+        "If faith is part of your life, reflect or pray in a way consistent with your tradition; if not, use quiet reflection or another meaningful practice.",
+        "Translate one value into an action you can complete today.",
+        "Notice the difference between listening to trustworthy guidance and living for approval.",
+        "Review your choices and obligations. Keep connections and compassion alongside self-direction."
+      ],
+      "question": "Which decision best expresses integrity and self-direction?",
+      "options": [
+        "Ignore everyone and refuse all assistance.",
+        "Choose a realistic path consistent with examined values and responsibilities, while staying open to feedback.",
+        "Choose whatever earns the greatest admiration."
+      ],
+      "answer": 1,
+      "explain": "Self-direction is compatible with listening, responsibility and connection. It is not the same as isolation or external validation.",
+      "reflect": "If nobody could see your progress, what would still be worth doing? What would integrity look like in your next choice?",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Existentialism and authenticity",
+      "note": "Spiritual views are presented as interpretations, not conclusions everyone must accept. There is no single correct path for all people."
+    },
+    {
+      "id": "wisdom-growth",
+      "cat": "Philosophy",
+      "title": "Knowledge, wisdom and growth",
+      "summary": "Go beyond collecting information: learn, apply, reflect, adjust and develop practical judgment.",
+      "time": "10 min",
+      "theory": "Aristotle discussed practical wisdom, often called phronesis, as the capacity to reason well about what to do in the circumstances of life. Knowing facts can help us act, but applying knowledge requires judgment about context and consequences. Intentional practice and constructive feedback can help develop knowledge and skill over time.",
+      "simple": "Knowing a recipe is different from cooking a meal well. You can memorize the instructions, but practice teaches you when the pan is too hot, what the ingredients look like when ready and how to adjust if something changes. Wisdom is a broader idea: it includes knowing how to act responsibly, not just how to get a result. Growth can involve applying what you know, learning from outcomes and trying a better approach. A painful loss can be real and unfair, even if you later learn from it. You are not obligated to turn every hardship into a lesson.",
+      "points": [
+        [
+          "Knowledge",
+          "Information and understanding supported by experience, learning or evidence."
+        ],
+        [
+          "Practical wisdom",
+          "Judgment about what is appropriate and worthwhile to do in a particular situation."
+        ],
+        [
+          "Phronesis",
+          "The Greek philosophical term often translated as practical wisdom."
+        ],
+        [
+          "Reflection",
+          "Examining your experiences, beliefs and actions to understand them more clearly."
+        ],
+        [
+          "Feedback loop",
+          "Using information about the results of an action to inform the next action."
+        ],
+        [
+          "Growth",
+          "Change in abilities, understanding or ways of responding over time."
+        ]
+      ],
+      "example": "A learner studies a technical concept but cannot explain it to someone else. They try a practice problem, notice which part remains unclear, read a reliable explanation and try again. Their understanding deepens through feedback rather than memorization alone.",
+      "scenario": "Someone reads extensively about boundaries but finds it difficult to express a boundary during a real conversation. They want to turn the concept into a practical ability.",
+      "steps": [
+        "Learn the concept and explain it in your own words.",
+        "Choose one low-risk, respectful way to apply it.",
+        "Notice what happened, including unintended effects and relevant context.",
+        "Reflect honestly on what you could change without blaming yourself for factors you could not control.",
+        "Adjust one action and practice again. Recognize progress without expecting perfection."
+      ],
+      "question": "What best illustrates practical wisdom?",
+      "options": [
+        "Memorizing a quote without understanding it.",
+        "Using knowledge and careful judgment to respond to a specific situation, then learning from the result.",
+        "Assuming every painful event happened to teach a necessary lesson."
+      ],
+      "answer": 1,
+      "explain": "Wisdom is more than memory or optimism. It involves sound judgment and responsiveness to context and consequences.",
+      "reflect": "What concept have you learned recently but not applied? What small real-world experiment can help you turn it into understanding?",
+      "source": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Aristotle’s Ethics",
+      "note": "The learn–apply–reflect–adjust loop is an original educational model, not a promise that all suffering produces growth."
+    },
+    {
+      "id": "emotion-strength",
+      "cat": "Sociology",
+      "title": "Emotion, strength and gender expectations",
+      "summary": "Consider spiritual symbolism and social norms while making room for every person's emotional and practical strengths.",
+      "time": "10 min",
+      "theory": "Sociologists study gender socialization: expectations about gender can shape the behaviors people learn to express or suppress. Religious and philosophical traditions sometimes associate certain qualities with masculine and feminine symbols, but their interpretations vary. Human beings of different genders are capable of emotion, reasoning, care and strength. No symbol establishes a fixed biological or moral role for every person.",
+      "simple": "Some people understand tenderness and strength as two complementary qualities. They might describe them using spiritual language or masculine and feminine imagery. This can be meaningful as symbolism. It becomes limiting when we assume women must be emotional or men must be strong and unemotional. Emotional awareness can be a form of strength, and being assertive does not make someone less caring. People are not required to embody a particular quality because of their gender.",
+      "points": [
+        [
+          "Gender role",
+          "A social expectation about behavior associated with gender."
+        ],
+        [
+          "Gender socialization",
+          "Learning ways a society expects people of different genders to behave."
+        ],
+        [
+          "Symbolism",
+          "Using an image, story or concept to represent a larger idea."
+        ],
+        [
+          "Stereotype",
+          "An oversimplified generalization about a group that ignores individual differences."
+        ],
+        [
+          "Emotional expression",
+          "Communicating or showing feelings in a way that varies by person and situation."
+        ],
+        [
+          "Assertiveness",
+          "Expressing needs, values and boundaries clearly while respecting others."
+        ]
+      ],
+      "example": "A person shows courage by asking for support when overwhelmed. Another shows compassion while making a difficult leadership decision. Both demonstrate emotional awareness and strength, regardless of gender.",
+      "scenario": "Someone has been taught that vulnerability is weakness or that being assertive means they are uncaring. They want to explore whether these rules are personal values or cultural expectations.",
+      "steps": [
+        "Identify the message you learned about emotion or strength. Where did it come from?",
+        "Distinguish a spiritual or cultural symbol from an empirical claim about all people.",
+        "Look for examples of people of different genders demonstrating both care and courage.",
+        "Choose an action that reflects your values, such as expressing a feeling honestly or setting a respectful boundary."
+      ],
+      "question": "Which statement best respects the difference between symbolism and evidence?",
+      "options": [
+        "One gender must always represent emotion and the other strength.",
+        "Spiritual symbols may express complementary ideals, but people of any gender can embody both qualities.",
+        "Feeling deeply means a person cannot be strong."
+      ],
+      "answer": 1,
+      "explain": "Meaningful symbolism need not become a stereotype. People vary, and strength and emotional expression can coexist.",
+      "reflect": "Which social expectations about strength and softness have shaped your behavior? Which would you like to keep, question or revise?",
+      "source": "https://openstax.org/books/introduction-sociology-3e/pages/12-1-sex-gender-identity-and-expression",
+      "sourceName": "OpenStax • Sex, gender, identity and expression",
+      "note": "This lesson does not settle theological claims or say all individuals share the same experiences. Its goal is reflective inquiry and respect for individual differences."
+    },
+    {
+      "id": "being-human",
+      "cat": "Philosophy",
+      "title": "Being human: survival and flourishing",
+      "summary": "Explore how basic needs, instincts, reasoning, intuition, creativity and meaning interact.",
+      "time": "11 min",
+      "theory": "Humanistic and philosophical approaches to well-being consider how people meet needs, develop capacities and pursue meaning. Self-determination theory identifies autonomy, competence and relatedness as important motivational needs. Some people use the terms human and being as a spiritual metaphor for survival and growth; this is not a scientific division of the mind or the literal definition of the words.",
+      "simple": "We all experience a range of human needs. We may need food, safety, rest and connection. We also think, plan, imagine, make art, form values and seek meaning. Fear and instinct can protect us; reasoning can help evaluate a risk; intuition can invite us to notice a pattern or feeling, but it can also be mistaken. Growth is not leaving behind being human. It means making room for more aspects of a human life while respecting the conditions and needs that shape us.",
+      "points": [
+        [
+          "Basic needs",
+          "Essential conditions for functioning and well-being, such as food, rest and safety."
+        ],
+        [
+          "Intuition",
+          "A quick impression or judgment that arises without fully deliberate reasoning; it can be useful or mistaken."
+        ],
+        [
+          "Flourishing",
+          "Living well through meaningful activity, well-being, relationships and development of one's capacities."
+        ],
+        [
+          "Competence",
+          "Experiencing an ability to understand and act effectively."
+        ],
+        [
+          "Meaning",
+          "A sense that experiences or actions are significant and connected to a wider purpose."
+        ],
+        [
+          "Metaphor",
+          "Describing one thing through another to help express an idea; not literal proof."
+        ]
+      ],
+      "example": "A tired student wants to study, create and reflect, but first needs food and a break. Taking care of those needs supports their ability to work toward meaningful goals rather than proving that they lack motivation.",
+      "scenario": "A person wants a more purposeful life but feels preoccupied by immediate demands. They wonder whether the part of them that feels fear is holding them back.",
+      "steps": [
+        "Notice which basic needs and practical constraints require care today.",
+        "Identify what fear, intuition and reason are telling you without treating any one of them as always correct.",
+        "Distinguish facts from feelings and check what evidence you have.",
+        "Choose one feasible action toward meaning, connection, learning or creativity alongside your practical needs.",
+        "Remember that flourishing can happen gradually, with rest and human support."
+      ],
+      "question": "Which interpretation of the survival and growth metaphor is most useful?",
+      "options": [
+        "Survival needs and meaningful growth are interconnected aspects of human life.",
+        "Logic belongs to a false self that must be defeated.",
+        "Intuition always knows what is true."
+      ],
+      "answer": 0,
+      "explain": "Practical needs, thinking, emotions and meaning interact. The metaphor is not a scientific claim that the mind contains two separate selves.",
+      "reflect": "Which practical need requires care right now? What meaningful activity could you make space for, even if it is small?",
+      "source": "https://selfdeterminationtheory.org/about-the-theory/",
+      "sourceName": "Self-Determination Theory • Motivation and psychological needs",
+      "note": "Spiritual models of selfhood are optional interpretive frameworks rather than verified neuroanatomy. This lesson does not claim that people who face hardship are less evolved."
+    },
+    {
+      "id": "thought-opinion",
+      "cat": "Philosophy",
+      "title": "Thought process versus opinion",
+      "summary": "Learn to examine why you believe something, separate facts from assumptions, and present a reasoned conclusion.",
+      "time": "11 min",
+      "theory": "Critical reasoning examines arguments, evidence, assumptions and the conclusions supported by them. Metacognition involves noticing and evaluating your own thinking. Socratic questioning and philosophical inquiry encourage people to clarify claims, consider alternatives and revise opinions when the reasons change.",
+      "simple": "An opinion is a view or judgment you hold. A thought process is the way you formed or examined that view: the information you noticed, experiences you remembered, assumptions you made and reasons you considered. Feelings can reveal what matters to you, but do not automatically establish another person's intentions or a factual claim. An opinion can be tentative, well supported, or poorly supported. Intellectual growth includes saying you are uncertain rather than forcing a conclusion.",
+      "points": [
+        [
+          "Opinion",
+          "A person's view, evaluation or judgment about something."
+        ],
+        [
+          "Thought process",
+          "The steps, assumptions and considerations involved in arriving at a judgment."
+        ],
+        [
+          "Inference",
+          "A conclusion drawn from information or observations."
+        ],
+        [
+          "Assumption",
+          "An idea taken for granted that may need to be tested."
+        ],
+        [
+          "Metacognition",
+          "Noticing and evaluating your own thinking."
+        ],
+        [
+          "Bias",
+          "A tendency that can systematically affect what information you notice or how you evaluate it."
+        ],
+        [
+          "Conclusion",
+          "A claim that follows, or is intended to follow, from reasons and evidence."
+        ]
+      ],
+      "example": "A colleague walks past without saying hello. You observe that they passed by silently. You feel dismissed, and infer they may be upset with you. That inference is possible, but other explanations include distraction or urgency. A more careful opinion might be: I felt ignored, but I do not yet know why.",
+      "scenario": "You see a strongly worded post online and feel an immediate urge to agree. You want to understand whether your opinion is based on evidence, a value, an emotional reaction or a combination.",
+      "steps": [
+        "Identify the trigger: what happened, what did you read or what question arose?",
+        "Record what you observed directly and what you heard from others. Mark unverified claims as unverified.",
+        "Identify your feelings, interests and assumptions, without treating them as facts or dismissing them.",
+        "Consider at least one alternative explanation or counterargument and what evidence would distinguish it.",
+        "State your opinion with the right degree of confidence: “I think this because…” or “I am not sure yet because…”",
+        "Revisit it if you learn something new."
+      ],
+      "question": "A person concludes that a friend is angry because the friend replied late. Which is the best analysis?",
+      "options": [
+        "A late reply proves anger.",
+        "The fact is a late reply; anger is one interpretation. Consider context and ask respectfully if needed.",
+        "Emotions have no place in thinking."
+      ],
+      "answer": 1,
+      "explain": "A late reply is an observation. The explanation for it is not automatically known. Careful reasoning respects feelings while checking interpretations.",
+      "reflect": "Choose one opinion you hold. What triggered it, what facts support it, what assumptions are involved, and what could change your mind?",
+      "source": "https://plato.stanford.edu/entries/logic-classical/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Classical logic (further reading)",
+      "note": "The practice is an original critical-thinking exercise, not an exhaustive description of the mind or a diagnostic tool."
     }
   ],
   "terms": [
@@ -1502,6 +1907,210 @@ window.JOURNAL = {
       "Psychology",
       "Motivation that comes from the interest or fulfillment of an activity itself.",
       "Reading because you enjoy learning rather than only for a certificate."
+    ],
+    [
+      "Self-regulation",
+      "Psychology",
+      "Guiding thoughts, feelings and behavior toward a chosen aim.",
+      "A learner plans when to check messages."
+    ],
+    [
+      "Context cue",
+      "Psychology",
+      "A feature of the situation that can remind someone of a response or routine.",
+      "A notebook on a desk reminds someone it's time to read."
+    ],
+    [
+      "Cognitive load",
+      "Psychology",
+      "The mental effort involved in handling information for a task.",
+      "A complex problem may be harder while switching between messages."
+    ],
+    [
+      "Task switching",
+      "Psychology",
+      "Moving attention between tasks, often requiring time and effort to reorient.",
+      "You return to a paragraph and need to find your place."
+    ],
+    [
+      "Implementation intention",
+      "Psychology",
+      "A specific if–then plan linking a situation to an action.",
+      "If my study session begins, then I put my phone away."
+    ],
+    [
+      "Hatred",
+      "Psychology",
+      "Intense hostility or deep aversion.",
+      "A person can notice hatred without acting to harm someone."
+    ],
+    [
+      "Resentment",
+      "Psychology",
+      "Lingering bitterness after perceived hurt or injustice.",
+      "A person continues to feel bitter about a past unfair decision."
+    ],
+    [
+      "Discernment",
+      "Philosophy",
+      "Judgment that considers facts, values and context carefully.",
+      "You study an offer before accepting it."
+    ],
+    [
+      "Compassion",
+      "Philosophy",
+      "Caring about suffering while respecting personal and ethical limits.",
+      "You acknowledge a person's pain without accepting mistreatment."
+    ],
+    [
+      "Boundary",
+      "Vocabulary",
+      "A limit on what you will accept or participate in.",
+      "You decline a request that exceeds your availability."
+    ],
+    [
+      "Forgiveness",
+      "Philosophy",
+      "A concept of changing one's response to wrongdoing; definitions vary.",
+      "Forgiveness need not restore the relationship."
+    ],
+    [
+      "Reconciliation",
+      "Philosophy",
+      "A process of repairing a relationship after harm or conflict.",
+      "Both people may need to participate in rebuilding trust."
+    ],
+    [
+      "Authenticity",
+      "Philosophy",
+      "Living consistently with considered values rather than merely performing for approval.",
+      "A person chooses a fulfilling direction over prestige."
+    ],
+    [
+      "Integrity",
+      "Philosophy",
+      "Alignment of ethical commitments, words and actions.",
+      "You keep an agreement even when no one is watching."
+    ],
+    [
+      "Purpose",
+      "Philosophy",
+      "A sense of meaningful direction.",
+      "A learner sets goals that reflect what matters to them."
+    ],
+    [
+      "Faith",
+      "Philosophy",
+      "Trust or commitment within a spiritual tradition or to a deeply held belief.",
+      "A person uses prayer as part of their reflection."
+    ],
+    [
+      "Relatedness",
+      "Psychology",
+      "Meaningful connection or belonging with others.",
+      "A supportive group can help a learner feel connected."
+    ],
+    [
+      "Practical wisdom",
+      "Philosophy",
+      "Judgment about how to act well in a particular situation.",
+      "You apply a principle while considering the real circumstances."
+    ],
+    [
+      "Phronesis",
+      "Philosophy",
+      "A Greek term often translated as practical wisdom.",
+      "Aristotle discusses reasoning well about how to act."
+    ],
+    [
+      "Feedback loop",
+      "Vocabulary",
+      "Using results to guide the next action.",
+      "Practice, review your mistakes, then adjust and try again."
+    ],
+    [
+      "Gender role",
+      "Sociology",
+      "Social expectations about behavior associated with gender.",
+      "Different cultures may expect different roles of people."
+    ],
+    [
+      "Gender socialization",
+      "Sociology",
+      "Learning gender-associated norms through society.",
+      "Children encounter messages about gender in families and media."
+    ],
+    [
+      "Symbolism",
+      "Vocabulary",
+      "Using something to represent a broader idea.",
+      "A bridge may symbolize connection."
+    ],
+    [
+      "Stereotype",
+      "Sociology",
+      "An oversimplified generalization about a group.",
+      "Assuming all members of a group act alike overlooks differences."
+    ],
+    [
+      "Assertiveness",
+      "Psychology",
+      "Expressing your needs or boundaries clearly while respecting others.",
+      "You politely say you cannot take another commitment."
+    ],
+    [
+      "Intuition",
+      "Psychology",
+      "A quick impression or judgment without fully deliberate analysis.",
+      "A feeling prompts you to investigate rather than assume."
+    ],
+    [
+      "Flourishing",
+      "Philosophy",
+      "Living well through well-being, meaning, relationships and development.",
+      "A person pursues learning and connection along with practical needs."
+    ],
+    [
+      "Metaphor",
+      "Vocabulary",
+      "Using one thing to describe another and illuminate an idea.",
+      "Calling life a journey is metaphorical."
+    ],
+    [
+      "Opinion",
+      "Vocabulary",
+      "A view or judgment held by a person.",
+      "You think a proposed plan is promising."
+    ],
+    [
+      "Thought process",
+      "Vocabulary",
+      "The considerations and reasoning involved in forming a judgment.",
+      "You explain why you favor one option."
+    ],
+    [
+      "Inference",
+      "Vocabulary",
+      "A conclusion drawn from observations or information.",
+      "You infer it may rain from a dark sky, but you could be mistaken."
+    ],
+    [
+      "Assumption",
+      "Vocabulary",
+      "An idea accepted without fully establishing it.",
+      "You assume a message was ignored, even though the recipient may be busy."
+    ],
+    [
+      "Metacognition",
+      "Psychology",
+      "Awareness and evaluation of one's own thinking.",
+      "You notice that you learn better when you explain a topic aloud."
+    ],
+    [
+      "Bias",
+      "Vocabulary",
+      "A tendency that can systematically shape perception or judgment.",
+      "You remember information supporting your view more readily."
     ]
   ]
 };

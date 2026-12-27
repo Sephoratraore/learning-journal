@@ -1,4 +1,4 @@
-window.JOURNAL={
+window.JOURNAL = {
   "lessons": [
     {
       "id": "jung-mind",
@@ -663,6 +663,133 @@ window.JOURNAL={
       "source": "https://plato.stanford.edu/entries/stoicism/",
       "sourceName": "Stanford Encyclopedia of Philosophy • Stoicism and virtue",
       "note": "This is an accessible modern exercise inspired by ancient Stoicism. The philosophy has broader ethical and historical claims; no practice guarantees emotional control, safety or success. Seek support when circumstances demand it."
+    },
+    {
+      "id": "revenge",
+      "cat": "Psychology",
+      "title": "Why do people seek revenge?",
+      "summary": "Understand the difference between revenge, retaliation, justice and accountability, and why getting even can be tempting.",
+      "time": "10 min",
+      "theory": "The psychology of retaliation and the philosophy of punishment. People may seek payback because they feel harmed, humiliated, powerless or unfairly treated. They may expect punishment to restore fairness, protect their reputation, discourage a repeat offense, or relieve anger. These are possible motives, not a way to know what a particular person is thinking.",
+      "simple": "Imagine someone takes credit for your work. You feel hurt and want them to feel the same way. That desire is understandable. But there is a difference between wanting the person to suffer and wanting the wrong to be corrected. Revenge can look like relief in your imagination, while a fair process can address the harm without escalating it. Three experiments published in 2008 found that some people who punished an offender kept thinking about that person and felt worse than expected. The result does not mean every person reacts the same way.",
+      "points": [
+        [
+          "Revenge",
+          "Harming or punishing someone in return for a wrong you believe they committed."
+        ],
+        [
+          "Avenge",
+          "To seek payback for a wrong, particularly one done to someone you care about; the term can overlap with revenge."
+        ],
+        [
+          "Vengeance",
+          "A strong desire for or act of payback, often intense or angry."
+        ],
+        [
+          "Retaliation",
+          "Responding to perceived harm with harmful action in return."
+        ],
+        [
+          "Retribution",
+          "A theory or practice of punishment based on what a wrongdoer is considered to deserve. It is debated in ethics and law; personal payback is not necessarily just."
+        ],
+        [
+          "Rumination",
+          "Repeatedly turning the same upsetting event over in your mind."
+        ],
+        [
+          "Accountability",
+          "Recognizing harm, taking responsibility and addressing its consequences."
+        ],
+        [
+          "Restorative justice",
+          "An approach that emphasizes acknowledging harm, the needs of affected people, responsibility and repair when appropriate and safe."
+        ]
+      ],
+      "example": "A teammate takes credit for a shared project. Posting something humiliating about them to make them suffer is retaliation. Gathering evidence of your contribution and asking a supervisor to correct the record aims at accountability.",
+      "scenario": "A person feels betrayed and wants to get even. They notice that each time they plan a response, they spend more time thinking about the offense. They pause to ask whether their real goal is relief, recognition, safety, fairness, or repair.",
+      "steps": [
+        "Name your feeling and the fact that led to it. Feeling angry is different from choosing revenge.",
+        "Ask what outcome you actually want: an apology, safety, correction, distance, or fair consequences.",
+        "Compare options by likely consequences. Choose a proportionate, lawful response such as documenting the issue, seeking support, setting a boundary, or using an appropriate reporting process.",
+        "You are not obligated to forgive or reconcile to protect your peace. If you worry you might hurt someone, step away and seek immediate support."
+      ],
+      "question": "A coworker takes credit for your work. Which response best reflects accountability rather than revenge?",
+      "options": [
+        "Spread a humiliating rumor to make them feel hurt.",
+        "Document your contribution and seek a fair correction.",
+        "Assume you must forgive them immediately."
+      ],
+      "answer": 1,
+      "explain": "A fair correction addresses the actual harm. Humiliation aims at payback, while forgiveness is a separate personal choice.",
+      "reflect": "What changes when you ask, “What would repair the harm?” rather than, “How can I make them feel what I felt?”",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19025285/",
+      "sourceName": "Carlsmith, Wilson & Gilbert (2008) • The paradoxical consequences of revenge",
+      "note": "An experimental study of punishment and rumination, not a prediction of every person's reaction. Morality and justice are separate questions from how revenge feels."
+    },
+    {
+      "id": "causal-inquiry",
+      "cat": "Sociology",
+      "title": "Why are things the way they are?",
+      "summary": "Explore events using personal choices, history, institutions, incentives, evidence and competing explanations.",
+      "time": "9 min",
+      "theory": "Interdisciplinary inquiry combines the sociological imagination, critical reasoning, historical context and basic causal thinking. Psychology examines thoughts and behavior; sociology studies groups and institutions; philosophy evaluates reasons and values; history asks how previous events shaped today's conditions; scientific inquiry tests explanations against evidence. Each lens has limits.",
+      "simple": "If two people work equally hard but experience different opportunities, claiming that one is simply better than the other may leave out important facts. The outcome might reflect training, money, location, networks, rules, discrimination, luck, or individual choices. A thoughtful explanation asks which factors matter, how they work together, and what evidence would support or challenge each one.",
+      "points": [
+        [
+          "Causation",
+          "One factor contributes to producing another outcome."
+        ],
+        [
+          "Correlation",
+          "Two things vary together; this alone does not establish that one causes the other."
+        ],
+        [
+          "Context",
+          "The surrounding conditions, history and circumstances that help explain an event."
+        ],
+        [
+          "Institution",
+          "An organized system of social rules, practices and roles, such as education or law."
+        ],
+        [
+          "Incentive",
+          "Something that makes an action more or less attractive."
+        ],
+        [
+          "Agency",
+          "A person's ability to make choices and act, within the constraints they face."
+        ],
+        [
+          "Evidence",
+          "Information that can support, weaken or revise an explanation."
+        ],
+        [
+          "Counterargument",
+          "A reason to challenge or reject an argument."
+        ]
+      ],
+      "example": "Imagine a neighborhood has fewer shops than another. You could examine individual business decisions, rent, transit routes, zoning, local demand, access to financing and historical changes. These are hypotheses; you would need evidence to compare them.",
+      "scenario": "Two articles explain the same social problem in different ways. One blames individuals; the other blames institutions. Neither has given evidence yet. You want to understand rather than immediately choose a side.",
+      "steps": [
+        "State a specific question. What exactly happens, to whom, where and under what conditions?",
+        "Separate observable facts from your interpretations and moral judgments.",
+        "Offer at least two plausible explanations at different levels, including personal choices, social conditions and history when relevant.",
+        "Find reliable sources and ask which evidence would distinguish the explanations. Notice exceptions and uncertainty.",
+        "Revise your view if the evidence changes; knowing what you do not know is part of intellectual growth."
+      ],
+      "question": "Two neighborhoods have different outcomes. What should you do before concluding what caused the difference?",
+      "options": [
+        "Assume the residents of one neighborhood work harder.",
+        "Treat the first explanation you read as established fact.",
+        "Compare several possible causes and examine relevant evidence."
+      ],
+      "answer": 2,
+      "explain": "Competing explanations and evidence help distinguish causation from assumptions. Different factors can interact.",
+      "reflect": "Choose something you've always accepted as normal. Ask how it came to be that way and which evidence could change your understanding.",
+      "source": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+      "sourceName": "OpenStax • Sociological imagination and the study of social life",
+      "note": "This is a general inquiry toolkit. It is not a single theory explaining all events; different questions require different methods and evidence."
     }
   ],
   "terms": [
@@ -1085,6 +1212,102 @@ window.JOURNAL={
       "Philosophy",
       "A purposeful direction or aim for your action.",
       "Choosing to listen carefully during a difficult conversation."
+    ],
+    [
+      "Revenge",
+      "Vocabulary",
+      "Seeking or taking harmful action in return for a perceived wrong.",
+      "A person considers getting even after being treated unfairly."
+    ],
+    [
+      "Avenge",
+      "Vocabulary",
+      "To seek payback for a harm, often one done to another person.",
+      "A fictional character wants to avenge a friend's loss."
+    ],
+    [
+      "Vengeance",
+      "Vocabulary",
+      "Intense desire for or action intended to punish someone in return for a perceived wrong.",
+      "A story explores a character's desire for vengeance."
+    ],
+    [
+      "Retaliation",
+      "Vocabulary",
+      "A harmful response to an act perceived as harmful.",
+      "An employee is punished for reporting a concern; this may be retaliation."
+    ],
+    [
+      "Retribution",
+      "Philosophy",
+      "Punishment understood as deserved in response to wrongdoing.",
+      "Philosophers debate whether retribution is a sufficient justification for punishment."
+    ],
+    [
+      "Rumination",
+      "Psychology",
+      "Repeated and often distressing thought about an event, worry or feeling.",
+      "Someone keeps replaying an argument long after it is over."
+    ],
+    [
+      "Accountability",
+      "Philosophy",
+      "Acknowledging one's actions and taking responsibility for their effects.",
+      "A teammate corrects an error and gives proper credit."
+    ],
+    [
+      "Restorative justice",
+      "Philosophy",
+      "An approach to wrongdoing focused on responsibility, affected people's needs and safe repair.",
+      "A voluntary guided process helps identify harm and appropriate repair."
+    ],
+    [
+      "Causation",
+      "Vocabulary",
+      "A relationship where a factor helps produce an outcome.",
+      "Evidence can support the conclusion that one variable caused a change."
+    ],
+    [
+      "Correlation",
+      "Vocabulary",
+      "A pattern where two measurements vary together without necessarily causing each other.",
+      "Two activities become more common in summer without one causing the other."
+    ],
+    [
+      "Context",
+      "Vocabulary",
+      "The surrounding circumstances that affect meaning or outcomes.",
+      "A person's short reply may make more sense when you learn they were busy."
+    ],
+    [
+      "Institution",
+      "Sociology",
+      "An organized pattern of rules, roles, expectations and practices in society.",
+      "Schools organize teaching, learning and qualifications."
+    ],
+    [
+      "Incentive",
+      "Sociology",
+      "A reward, cost or reason that makes an action more or less appealing.",
+      "A bus discount encourages people to use public transit."
+    ],
+    [
+      "Agency",
+      "Sociology",
+      "The ability to choose and act within one's circumstances.",
+      "A learner chooses how to respond to a difficult situation."
+    ],
+    [
+      "Evidence",
+      "Philosophy",
+      "Information that helps support or challenge a claim.",
+      "A documented observation can help test an explanation."
+    ],
+    [
+      "Counterargument",
+      "Philosophy",
+      "A reasoned objection to a claim or its supporting reasons.",
+      "A reader gives evidence that challenges the author's conclusion."
     ]
   ]
 };

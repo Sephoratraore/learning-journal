@@ -1679,6 +1679,343 @@ window.JOURNAL = {
       "source": "https://pubmed.ncbi.nlm.nih.gov/27609244/",
       "sourceName": "LeDoux & Pine (2016) • Using neuroscience to help understand fear and anxiety",
       "note": "Neural circuits are complex and scientific models are debated. This lesson does not diagnose anxiety, claim the brain is incapable of distinguishing reality from imagination, or recommend exposure to unsafe situations."
+    },
+    {
+      "id": "consciousness-belief",
+      "cat": "Philosophy",
+      "title": "Consciousness, belief and the afterlife",
+      "summary": "Explore what beliefs can shape in life and compare spiritual interpretations of death, heaven, hell and reincarnation.",
+      "time": "13 min",
+      "theory": "Philosophy of mind examines consciousness and its relationship to the physical world. Philosophy of religion considers questions about survival after death, the soul and personal identity. Different religious and philosophical views hold different positions, including resurrection, rebirth, spiritual union, continued consciousness, or the end of individual experience. Some interpret heaven and hell as conditions of the soul or mind; others understand them differently. These are debated metaphysical and theological ideas, not known facts about what happens after death.",
+      "simple": "Beliefs can meaningfully shape how you experience and interpret present life, which actions you choose and what you find important. That is different from establishing that beliefs literally create physical reality or determine an afterlife. You can examine a spiritual idea with an open mind while acknowledging uncertainty. Imagining heaven as peace or hell as unresolved suffering can be a useful metaphor for reflecting on ethical life, without claiming that the metaphor describes an actual destination. Spiritual reflection can help formulate values and questions rather than provide evidence of what happens beyond death.",
+      "points": [
+        [
+          "Consciousness",
+          "Subjective awareness or experience, understood differently across scientific and philosophical theories."
+        ],
+        [
+          "Metaphysics",
+          "The branch of philosophy exploring the nature of reality and existence."
+        ],
+        [
+          "Afterlife",
+          "A possible continuation of existence after death, understood in different ways across traditions."
+        ],
+        [
+          "Reincarnation",
+          "A religious or philosophical belief involving rebirth or renewed embodiment; interpretations differ."
+        ],
+        [
+          "Dualism",
+          "A philosophical family of views in which mind and physical matter differ in a fundamental way."
+        ],
+        [
+          "Intellectual humility",
+          "Recognizing the limits of one's knowledge and being willing to reconsider a belief."
+        ]
+      ],
+      "example": "Someone finds peace in a spiritual tradition's account of life after death. Another person finds purpose in relationships and believes individual consciousness ends with death. They can discuss what each belief means for how they live while acknowledging that comfort is not the same as empirical proof.",
+      "scenario": "You encounter a claim that the afterlife is determined by the person's beliefs. You find the idea intriguing and want to explore it without dismissing other traditions or treating it as proven.",
+      "steps": [
+        "Name the type of claim: personal meaning, metaphor, theology, philosophy or a testable fact.",
+        "Compare how different traditions understand the question; avoid flattening them into one belief.",
+        "Ask what evidence could establish the claim and what remains uncertain.",
+        "Reflect on which values you want to practice in the life you are living now, regardless of your view of the afterlife."
+      ],
+      "question": "Which statement best distinguishes belief from evidence?",
+      "options": [
+        "Beliefs can shape present experience, but do not establish what happens after death.",
+        "Any belief about the afterlife becomes physically true for its believer.",
+        "All spiritual traditions have the same understanding of death."
+      ],
+      "answer": 0,
+      "explain": "Beliefs can influence experience and behavior. The nature of an afterlife remains a philosophical and spiritual question; different views cannot be assumed to be empirically established.",
+      "reflect": "What does your view of mortality or spiritual meaning encourage you to value in your life today?",
+      "source": "https://plato.stanford.edu/entries/afterlife/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Afterlife",
+      "note": "Neither Everinward nor the research cited can establish what happens after death. All beliefs and lack of belief are welcome for respectful inquiry."
+    },
+    {
+      "id": "social-matrix",
+      "cat": "Sociology",
+      "title": "The Matrix as a metaphor: conditioning, media and social systems",
+      "summary": "Study learned norms, economic constraints, media incentives and independent thinking without assuming a hidden controller.",
+      "time": "13 min",
+      "theory": "Sociology examines socialization, institutions, culture and stratification. Conflict perspectives explore how power and inequality affect resources and opportunities; functional and interactionist perspectives examine other social processes. Media research studies how technology, ownership, advertising, platform design and individual choices can influence attention and information. The Matrix, a fictional narrative, can be used as a metaphor for questioning norms; it is not evidence that reality is a simulation or that society is controlled by a coordinated secret system.",
+      "simple": "Imagine growing up hearing one definition of success: a certain career, income or lifestyle. That belief may feel natural because you have heard it often. Yet people can examine and revise social expectations. At the same time, real economic conditions—housing costs, jobs, access to education, discrimination, and available support—affect what choices people can make. Media may inform, entertain or mislead; some services profit from engagement. Investigating how a particular institution or business works is more useful than assuming every event is designed to keep you powerless.",
+      "points": [
+        [
+          "Social conditioning",
+          "Learning expectations, beliefs and behavior through repeated social experiences."
+        ],
+        [
+          "Social structure",
+          "Patterns of institutions and relationships affecting opportunities and constraints."
+        ],
+        [
+          "Stratification",
+          "Unequal distribution of resources, status or opportunities among groups."
+        ],
+        [
+          "Media literacy",
+          "Assessing how information is produced, distributed and supported by evidence."
+        ],
+        [
+          "Incentive",
+          "A reason or reward that can influence behavior."
+        ],
+        [
+          "Agency",
+          "The capacity to make choices within real conditions."
+        ]
+      ],
+      "example": "A person notices that an app's engaging recommendations consume time they planned to spend studying. Instead of concluding that all media exists to suppress their future, they investigate the app's design and revenue model, adjust notifications and choose time for reliable information and learning.",
+      "scenario": "Someone encounters a popular explanation that a single system keeps people distracted and obedient. They want to ask thoughtful questions about media, money and power without replacing one unquestioned belief with another.",
+      "steps": [
+        "Identify a concrete claim about an institution, policy, technology or economic condition.",
+        "Check who created the information, what evidence they provide, and which incentives are relevant.",
+        "Compare alternative explanations and recognize benefits as well as costs.",
+        "Choose realistic actions you can influence, such as limiting distracting media, learning skills, participating in community life or advocating for a policy.",
+        "Keep a curious, independent mind and seek supportive connections; do not isolate yourself or assume people who disagree are less aware."
+      ],
+      "question": "What is the best way to use the Matrix as a metaphor?",
+      "options": [
+        "Assume that every disagreement is proof of secret control.",
+        "Examine specific norms, institutions, incentives and evidence while retaining curiosity.",
+        "Treat all media, education and other people as enemies."
+      ],
+      "answer": 1,
+      "explain": "Critical thinking studies actual evidence and recognizes complexity. A fictional metaphor can prompt questions, but does not establish a conspiracy or simulation.",
+      "reflect": "Which social expectation have you taken for granted? What evidence or experiences might help you examine it more thoughtfully?",
+      "source": "https://openstax.org/books/introduction-sociology-3e/pages/8-4-theoretical-perspectives-on-media-and-technology",
+      "sourceName": "OpenStax • Theoretical perspectives on media and technology",
+      "note": "This is sociological and media-literacy inquiry, not a claim of a hidden coordinated system, literal simulation or spiritual hierarchy."
+    },
+    {
+      "id": "developing-consciousness",
+      "cat": "Neuroscience",
+      "title": "How consciousness and self-awareness develop",
+      "summary": "Explore sensory experience, self-recognition, memory, language and reflection across development.",
+      "time": "12 min",
+      "theory": "Developmental science distinguishes possible subjective experience from abilities such as recognizing one's reflection, language, memory and metacognition. A 2023 review of infant-consciousness research favored early-onset accounts but noted substantial uncertainty about when and in what form experience first appears. Mirror self-recognition studies often examine toddlers around 18–24 months, with developmental timing and test performance varying by person and culture.",
+      "simple": "A baby can respond to sounds, faces and touch before being able to describe what those experiences feel like. This does not tell researchers precisely when subjective awareness begins. In toddlerhood, many children begin to recognize their own appearance in a mirror, but a mirror test assesses a specific ability and cannot tell us whether someone was previously conscious. Over childhood, language, memory, understanding other perspectives and reflection typically become more complex. These capacities continue developing and adapting across life; there is no single age at which a person suddenly acquires complete consciousness.",
+      "points": [
+        [
+          "Sensory awareness",
+          "Experiencing or responding to sensory information such as sound, touch and light."
+        ],
+        [
+          "Self-recognition",
+          "Recognizing that an image or other information refers to oneself."
+        ],
+        [
+          "Mirror mark test",
+          "A research task examining whether an individual uses a reflection to locate a mark on their own body."
+        ],
+        [
+          "Language development",
+          "Gradual acquisition and use of communication and symbolic representation."
+        ],
+        [
+          "Metacognition",
+          "Noticing, monitoring or reflecting on one's own thinking."
+        ],
+        [
+          "Developmental variability",
+          "The fact that abilities develop differently across people, contexts and cultures."
+        ]
+      ],
+      "example": "A child who notices a spot on their face in a mirror demonstrates a particular kind of self-recognition. Another child who doesn't touch a mark during a test may still have experiences and other forms of self-awareness; the test alone does not define consciousness.",
+      "scenario": "A person hears that consciousness begins at age two because toddlers can recognize themselves. They want to understand what the evidence actually supports.",
+      "steps": [
+        "Distinguish subjective experience from observable cognitive abilities.",
+        "Ask what a particular task measures and what it cannot establish.",
+        "Look at developmental research using several kinds of evidence rather than one test or rigid age chart.",
+        "Recognize human dignity and individual differences regardless of developmental abilities."
+      ],
+      "question": "Does passing a mirror self-recognition test establish the moment consciousness begins?",
+      "options": [
+        "Yes, it proves no conscious experience occurred earlier.",
+        "No, it measures a form of self-recognition and cannot settle the onset of subjective experience.",
+        "Yes, everyone passes at the same age."
+      ],
+      "answer": 1,
+      "explain": "Self-recognition and consciousness are related but distinct concepts. Research on infant experience remains an area of uncertainty and development varies.",
+      "reflect": "What is the difference between having an experience and being able to describe or reflect on that experience?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37838614/",
+      "sourceName": "Bayne et al. (2023) • Consciousness in the cradle",
+      "note": "Age ranges are approximate research patterns, not clinical milestones or assessments of individual children."
+    },
+    {
+      "id": "future-self",
+      "cat": "Psychology",
+      "title": "Visualize your future self: intention, manifestation and action",
+      "summary": "Use future-self reflection, gratitude, mental rehearsal and planning while distinguishing spirituality from scientific claims.",
+      "time": "14 min",
+      "theory": "Some spiritual approaches describe manifestation as bringing intentions into reality through faith or belief. Psychology studies mental imagery, motivation, goal setting, implementation intentions and mental contrasting: comparing a desired future with current obstacles. Research suggests positive fantasies alone do not reliably improve goal pursuit; realistic expectations, planning and action are important. Interpretations of quantum mechanics do not demonstrate that a person's thoughts select a wealth timeline, that confidence creates an electromagnetic attraction field, or that believing a goal guarantees it will occur.",
+      "simple": "You can picture a future version of yourself who is confident, skilled, creative, financially stable and caring. Rather than declaring that this future already exists physically, use it to understand what matters and identify actions available now. Visualize the route as well as the outcome. Gratitude can be a meaningful reflection practice, but an unexpected gift is not proof of a cosmic guarantee. Success depends on many factors, including circumstances, resources, choices, other people and uncertainty. You do not need to spend money you cannot afford or ignore facts to act from hope.",
+      "points": [
+        [
+          "Visualization",
+          "Mentally imagining an experience, goal or process."
+        ],
+        [
+          "Mental rehearsal",
+          "Practicing an action or skill in imagination before trying it."
+        ],
+        [
+          "Mental contrasting",
+          "Considering a desired future together with current obstacles and realistic prospects."
+        ],
+        [
+          "Implementation intention",
+          "An if–then plan connecting a situation to a chosen action."
+        ],
+        [
+          "Affirmation",
+          "A statement used to remind oneself of a value, aim or supportive perspective."
+        ],
+        [
+          "Manifestation",
+          "A spiritual or popular belief about bringing desired outcomes into life; not an established law of physics."
+        ],
+        [
+          "Gratitude",
+          "Noticing and appreciating something meaningful or helpful."
+        ]
+      ],
+      "example": "A person wants to become a confident public speaker. They imagine speaking clearly, identify lack of practice as an obstacle, plan three short rehearsals, and request feedback. They can feel hopeful without pretending that a particular outcome is already guaranteed.",
+      "scenario": "A person has a big aspiration and enjoys imagining the successful future. They want the vision to help rather than become a substitute for evaluating their present circumstances.",
+      "steps": [
+        "Visualize the desired future and identify the values it represents.",
+        "Write what is true today, including your skills, constraints, needs and available resources.",
+        "Identify the biggest obstacle you can realistically influence.",
+        "Make an if–then plan and rehearse the process: one action, one time, one way to measure progress.",
+        "Use hopeful, truthful affirmations, such as “I am practicing the skills I want to develop.”",
+        "Express gratitude for real support and progress. Remain open to unexpected opportunities without making decisions based on presumed signs or guarantees.",
+        "Review results, adjust strategy and prioritize essential needs and safety."
+      ],
+      "question": "Which version of future-self practice is grounded in evidence and practical reasoning?",
+      "options": [
+        "Assume that thoughts cause guaranteed wealth through quantum physics.",
+        "Use a desired future to identify obstacles, plan realistic actions and review results.",
+        "Spend beyond your means to act as if you are already wealthy."
+      ],
+      "answer": 1,
+      "explain": "Visualization can support reflection and planning. It is not proof of timeline shifting or guaranteed outcomes, and does not remove the need to manage real constraints.",
+      "reflect": "What future quality would you like to express today? What actual action can you take, and what could get in the way?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19213924/",
+      "sourceName": "Oettingen et al. (2009) • Mental contrasting and goal commitment",
+      "note": "Spiritual practices are personal beliefs. Psychological research does not establish the suggested quantum, frequency, electromagnetic or guaranteed manifestation claims."
+    },
+    {
+      "id": "strategy-empathy",
+      "cat": "Philosophy",
+      "title": "Strategy and emotional awareness: combine reason, intuition and diplomacy",
+      "summary": "Practice decision-making, assertiveness, planning, empathy and transparent influence without gender stereotypes or manipulation.",
+      "time": "11 min",
+      "theory": "Practical reason concerns how we decide what to do. Emotion regulation involves noticing and managing emotions thoughtfully; perspective-taking encourages consideration of another person's experience. Skills such as planning, intuition, empathy and assertiveness are available to people of every gender. They can work together rather than forming separate masculine or feminine rules.",
+      "simple": "Good judgment can use factual information and emotional awareness. Your feelings may point to values and concerns, while reasoning helps assess evidence and consequences. Intuition is a quick impression to examine, not a way to know hidden thoughts. Diplomacy means communicating respectfully without losing clarity. You can keep personal information private and develop trust gradually, but withholding material facts to control another person's choices is different.",
+      "points": [
+        [
+          "Strategic planning",
+          "Choosing a goal, assessing constraints and sequencing actions."
+        ],
+        [
+          "Emotional awareness",
+          "Recognizing your own feelings and considering how emotions influence behavior."
+        ],
+        [
+          "Diplomacy",
+          "Communicating disagreement or negotiation respectfully and tactfully."
+        ],
+        [
+          "Ethical persuasion",
+          "Influencing through truthful information, reasons and respect for consent."
+        ],
+        [
+          "Privacy",
+          "Choosing what personal information to share without concealing information another person needs for an informed decision."
+        ]
+      ],
+      "example": "A project leader needs a difficult change. They examine the facts, seek team input, explain why the change matters and communicate the tradeoffs. Being decisive and considerate are not opposites.",
+      "scenario": "A person has a goal and wants to make a confident decision, but there are other people's concerns and some uncertain information to consider.",
+      "steps": [
+        "State the goal and relevant facts.",
+        "Name what emotions and intuitive impressions are present; seek additional evidence.",
+        "Consider the affected people's perspectives and the likely consequences.",
+        "Make a clear and respectful request or decision; leave room for disagreement and consent.",
+        "Plan a fallback and review what happened without manipulating or blaming others."
+      ],
+      "question": "What is a healthy way to use influence?",
+      "options": [
+        "Conceal key information so people agree without realizing why.",
+        "Assume logic belongs to men and empathy to women.",
+        "Explain your reasoning, available options and tradeoffs while respecting the other person's choice."
+      ],
+      "answer": 2,
+      "explain": "Transparent persuasion uses judgment and respects autonomy. The same skills are available regardless of gender.",
+      "reflect": "Which skill would improve a decision today: careful reasoning, listening, assertiveness or planning? How could you combine them?",
+      "source": "https://plato.stanford.edu/entries/practical-reason/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Practical reason",
+      "note": "No social skill proves someone's gender, personality or hidden intent. Ethical persuasion does not require secrecy or manipulation."
+    },
+    {
+      "id": "relationship-safety",
+      "cat": "Psychology",
+      "title": "Love, inconsistency and relationship safety",
+      "summary": "Recognize the difference between affection and safety; assess repeated behavior, respect, consent and accountability.",
+      "time": "14 min",
+      "theory": "Relationship research and safety education distinguish supportive connection from patterns involving coercion, intimidation, control or harm. Inconsistent positive and negative interactions can make people feel uncertain, hopeful or attached for different reasons. In learning psychology, intermittent reinforcement describes a reward delivered inconsistently, but that concept alone cannot diagnose a relationship, addiction or trauma bond. Healthy relationships involve respect, autonomy, communication and freely given consent.",
+      "simple": "A relationship can contain genuine affection and enjoyable moments while still having behavior that hurts, frightens or undermines someone. It is important to evaluate the overall pattern rather than judging safety by the best moments. Conflict is not automatically abuse; repeated intimidation, threats, controlling behavior, sexual pressure, physical harm or isolation call for attention. Missing someone, hoping things will improve or feeling confused does not mean you are weak. A caring decision may include setting limits, seeking support or choosing distance.",
+      "points": [
+        [
+          "Relationship safety",
+          "Being able to participate in a relationship without fear, coercion, intimidation or unwanted harm."
+        ],
+        [
+          "Consistency",
+          "A pattern of reliable actions and respect over time."
+        ],
+        [
+          "Intermittent reinforcement",
+          "A learning pattern in which a reward occurs inconsistently; not a diagnosis of relationship behavior."
+        ],
+        [
+          "Consent",
+          "Freely given and ongoing agreement, with the ability to decline."
+        ],
+        [
+          "Coercion",
+          "Pressure, threats or control that undermine free choice."
+        ],
+        [
+          "Repair",
+          "Taking responsibility and making concrete, sustained changes after harm."
+        ]
+      ],
+      "example": "Two partners have wonderful days together, but during some conflicts one uses insults and threats. Affection during calm moments does not cancel those actions. The relevant questions are whether the harmed person feels safe, whether limits are respected and whether harmful behavior changes reliably.",
+      "scenario": "A person feels attached to someone while also noticing a repeating pattern that leaves them distressed. They want to think clearly about their needs and safety without labeling the other person or being pressured to forgive.",
+      "steps": [
+        "Describe specific behaviors across time, not only the happiest or hardest moment.",
+        "Distinguish normal disagreements from intimidation, coercion, isolation or physical/sexual harm.",
+        "Ask whether you feel able to speak, say no and maintain independent relationships without fear.",
+        "Consider what accountability would actually require: acknowledgment, respectful behavior and sustained action, not promises alone.",
+        "Reach out to someone trustworthy or a qualified advocate if you feel unsafe, pressured or unsure. If a conversation might put you in danger, prioritize a safety plan rather than confrontation.",
+        "Make choices at a pace that accounts for real safety, resources and support. You are not obligated to renew a relationship to prove love."
+      ],
+      "question": "A relationship has many affectionate moments but also repeated threats. Which consideration should receive priority?",
+      "options": [
+        "The affection proves the relationship is safe.",
+        "Threats should be ignored if apologies follow.",
+        "The overall pattern of behavior, safety, autonomy and access to support matters."
+      ],
+      "answer": 2,
+      "explain": "Good experiences do not cancel threats or coercion. Safety, consent and respect are essential; seek appropriate support if harm is present.",
+      "reflect": "What does being safe and respected look like in a relationship? Which actions, rather than promises, would support that?",
+      "source": "https://www.thehotline.org/resources/is-love-enough/",
+      "sourceName": "National Domestic Violence Hotline • Is love enough?",
+      "note": "This is educational, not a diagnosis of anyone's situation. If you are in immediate danger, contact local emergency services. In the United States, the National Domestic Violence Hotline provides confidential support and safety planning at thehotline.org."
     }
   ],
   "terms": [
@@ -2653,6 +2990,144 @@ window.JOURNAL = {
       "Neuroscience",
       "The capacity of the nervous system to change with experience.",
       "Learning a new skill can involve changes in neural networks."
+    ],
+    [
+      "Consciousness",
+      "Philosophy",
+      "Subjective awareness or experience; theories about it differ.",
+      "Researchers and philosophers examine how experience arises."
+    ],
+    [
+      "Afterlife",
+      "Philosophy",
+      "A possible continuation of existence after death, understood differently across traditions.",
+      "A faith tradition may teach a particular view of what happens after death."
+    ],
+    [
+      "Reincarnation",
+      "Philosophy",
+      "A belief about rebirth or renewed embodiment.",
+      "Some traditions teach that life may continue through rebirth."
+    ],
+    [
+      "Dualism",
+      "Philosophy",
+      "A family of views distinguishing mind and physical matter fundamentally.",
+      "Philosophers debate the relationship of mind and body."
+    ],
+    [
+      "Intellectual humility",
+      "Philosophy",
+      "Acknowledging limits of knowledge and remaining open to correction.",
+      "You revise a belief when strong evidence challenges it."
+    ],
+    [
+      "Social conditioning",
+      "Sociology",
+      "Learning social expectations through repeated experience.",
+      "Family and school may shape ideas about success."
+    ],
+    [
+      "Social structure",
+      "Sociology",
+      "Patterns of institutions and relationships shaping opportunities.",
+      "School access can influence educational opportunities."
+    ],
+    [
+      "Stratification",
+      "Sociology",
+      "Unequal distribution of resources, status or opportunities.",
+      "Communities may have unequal access to services."
+    ],
+    [
+      "Media literacy",
+      "Sociology",
+      "Evaluating how media information is created and supported.",
+      "You check a claim's source rather than accepting a viral post."
+    ],
+    [
+      "Self-recognition",
+      "Psychology",
+      "Recognizing information as referring to oneself.",
+      "A child may recognize their image in a mirror."
+    ],
+    [
+      "Mirror mark test",
+      "Neuroscience",
+      "A research task examining use of a mirror to locate a mark on one's own body.",
+      "Researchers study a specific form of self-recognition."
+    ],
+    [
+      "Developmental variability",
+      "Psychology",
+      "Differences in how and when capacities develop.",
+      "Children can show abilities at different ages and in different contexts."
+    ],
+    [
+      "Visualization",
+      "Psychology",
+      "Mentally imagining an event, experience or process.",
+      "You picture the steps for a presentation."
+    ],
+    [
+      "Mental rehearsal",
+      "Psychology",
+      "Practicing a behavior in imagination.",
+      "You plan and mentally rehearse an interview response."
+    ],
+    [
+      "Mental contrasting",
+      "Psychology",
+      "Considering a desired future together with present obstacles.",
+      "You imagine completing a course, then plan around a busy schedule."
+    ],
+    [
+      "Affirmation",
+      "Vocabulary",
+      "A statement reinforcing a value, intention or supportive perspective.",
+      "I am learning to respond thoughtfully."
+    ],
+    [
+      "Manifestation",
+      "Philosophy",
+      "A popular or spiritual belief about bringing intentions or desired outcomes into life.",
+      "Someone combines personal intentions with reflection and action."
+    ],
+    [
+      "Gratitude",
+      "Philosophy",
+      "Appreciation for something meaningful or helpful.",
+      "You thank someone for their support."
+    ],
+    [
+      "Diplomacy",
+      "Vocabulary",
+      "Tactful, respectful communication in disagreement or negotiation.",
+      "You clearly disagree without insulting the other person."
+    ],
+    [
+      "Ethical persuasion",
+      "Philosophy",
+      "Influencing through truthful reasons and respect for autonomy.",
+      "A salesperson explains real benefits and tradeoffs."
+    ],
+    [
+      "Intermittent reinforcement",
+      "Psychology",
+      "A learning pattern involving rewards that occur inconsistently.",
+      "A behavior is rewarded on some occasions but not others."
+    ],
+    [
+      "Consent",
+      "Philosophy",
+      "Freely given ongoing agreement and the ability to decline.",
+      "Each person can say no or change their mind."
+    ],
+    [
+      "Coercion",
+      "Sociology",
+      "Pressure or threats that undermine free choice.",
+      "Someone makes a threat to force agreement."
     ]
   ]
 };

@@ -511,6 +511,158 @@ window.JOURNAL={
       "source": "https://www.shambhala.com/ego-and-archetype-527.html",
       "sourceName": "Edward F. Edinger • Ego and Archetype (publisher summary)",
       "note": "This is a historical Jungian interpretive model. It is not a proven universal lifespan sequence, and symbolic religious interpretations should not be treated as scientific demonstrations."
+    },
+    {
+      "id": "ideology",
+      "cat": "Sociology",
+      "title": "Ideology: the beliefs behind how we see the world",
+      "summary": "Explore how systems of ideas shape judgments, values, identity, politics and everyday social life.",
+      "time": "7 min",
+      "theory": "Ideology is a concept shared by sociology and political philosophy. One influential approach, associated with Karl Marx and later critical theorists, examines how widely accepted ideas may reinforce existing power relations. Other approaches study ideology more neutrally as a system of beliefs and values that guides social or political action.",
+      "simple": "Imagine two people looking through different pairs of glasses. One sees success mainly as a result of individual effort. Another notices that access to education, wealth and opportunities affects success too. Both may see something real, but their assumptions guide which facts stand out and what solutions they prefer. An ideology is a connected set of ideas about how society works, what is valuable, and how society should be organized. It is not just one opinion, and it is not automatically false.",
+      "points": [
+        [
+          "Ideology",
+          "A connected system of ideas, beliefs and values that guides how people understand society and what they think should change."
+        ],
+        [
+          "Worldview",
+          "A broader way of understanding life, people and reality; an ideology often forms part of it."
+        ],
+        [
+          "Belief",
+          "Something a person accepts as true; beliefs can be examined against evidence."
+        ],
+        [
+          "Value",
+          "A principle or ideal a person considers important, such as freedom, equality or responsibility."
+        ],
+        [
+          "Dominant ideology",
+          "Ideas that are especially influential in a society. Critical theorists examine whether they help maintain existing power relations."
+        ],
+        [
+          "Confirmation bias",
+          "The tendency to favor information that supports what we already believe. It can affect how any ideology is maintained."
+        ]
+      ],
+      "visual": [
+        [
+          "1",
+          "Where the ideas come from",
+          "Family, school, culture, media, community, experiences and reflection."
+        ],
+        [
+          "2",
+          "Your lens",
+          "Beliefs about what is true and values about what matters become connected."
+        ],
+        [
+          "3",
+          "Your interpretation",
+          "You notice some explanations and possible solutions more readily than others."
+        ],
+        [
+          "4",
+          "Question and revise",
+          "Compare evidence, examine assumptions and consider how different people experience the same situation."
+        ]
+      ],
+      "example": "A school is deciding how to help students succeed. One proposal emphasizes individual responsibility and rewarding effort. Another emphasizes equal access to tutoring, technology and safe places to study. These priorities reflect different understandings of opportunity and fairness. They are not necessarily mutually exclusive.",
+      "scenario": "You hear someone say, 'Anyone who works hard will become rich.' You are unsure whether that is always true. Instead of automatically agreeing or disagreeing, separate the claim about how the world works from the value that hard work is important.",
+      "steps": [
+        "Identify the belief and the value behind the statement. Ask what it assumes about opportunity, luck and effort.",
+        "Look for credible evidence and counterexamples. Does the claim account for different starting points or barriers?",
+        "Ask how someone with different experiences might understand the same claim. Decide what you still agree with and what you would revise."
+      ],
+      "question": "A person believes effort alone determines success. They encounter evidence that unequal access to schooling can affect income. Which response best shows reflective examination of an ideology?",
+      "options": [
+        "Ignore the evidence because it does not fit the belief.",
+        "Consider the evidence, distinguish effort from opportunity, and reconsider the original claim.",
+        "Reject every value connected with effort without evaluating it."
+      ],
+      "answer": 1,
+      "explain": "The second response keeps values and evidence separate and tests the original claim. Examining an ideology does not require abandoning all its values, nor does it mean ignoring evidence that challenges it.",
+      "reflect": "Name a belief about success, relationships or society that you grew up hearing. Where did it come from? What evidence supports it, what might challenge it, and what value is behind it?",
+      "source": "https://plato.stanford.edu/entries/ideology/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Ideology",
+      "note": "Scholars disagree about the exact meaning of ideology and whether it necessarily distorts reality. This lesson introduces several interpretations, rather than judging any political viewpoint."
+    },
+    {
+      "id": "stoic-practice",
+      "cat": "Philosophy",
+      "title": "Stoic practice: live with intention",
+      "summary": "Apply Stoic principles to your morning, difficult moments, relationships and evening reflection.",
+      "time": "8 min",
+      "theory": "Stoicism teaches that wise, just, courageous and moderate actions matter more than status or guaranteed results. Epictetus distinguishes our own choices from other people's decisions and external events. This daily practice adapts that philosophy into a realistic routine.",
+      "simple": "Suppose you make a plan and something ruins it. You may feel frustrated, and that feeling is normal. What do you do next? You can pause, examine the thoughts behind your reaction, and choose an action that reflects the person you want to be. Living intentionally means making that choice on purpose rather than automatically reacting to every event.",
+      "points": [
+        [
+          "Wisdom",
+          "Look at the facts, question assumptions and choose a thoughtful next step."
+        ],
+        [
+          "Justice",
+          "Treat yourself and other people fairly, even when you disagree."
+        ],
+        [
+          "Courage",
+          "Do what matters despite fear or uncertainty, taking reasonable care of yourself."
+        ],
+        [
+          "Temperance",
+          "Practice moderation and self-restraint without expecting perfection."
+        ],
+        [
+          "Acceptance",
+          "Acknowledge what has already happened or cannot be changed right now, without approving of wrongdoing."
+        ],
+        [
+          "Intention",
+          "A chosen direction or value for how you want to act."
+        ]
+      ],
+      "visual": [
+        [
+          "1",
+          "Morning: set a direction",
+          "Pick one value and one action that embodies it today."
+        ],
+        [
+          "2",
+          "During the day: pause",
+          "Notice the event and your interpretation. Ask which parts you can influence."
+        ],
+        [
+          "3",
+          "Choose a response",
+          "Take one concrete, fair and constructive step consistent with your values."
+        ],
+        [
+          "4",
+          "Evening: reflect and prepare",
+          "Notice one thing you handled well, one lesson learned and one adjustment for tomorrow."
+        ]
+      ],
+      "example": "A friend cancels plans at the last minute. You feel disappointed. Instead of assuming they dislike you, you ask whether everything is okay. If cancellations become a pattern, you can set a boundary. Being Stoic does not mean accepting disrespect.",
+      "scenario": "You have goals for your work, finances, learning and relationships, but today feels overwhelming. You cannot solve everything at once or control every outcome. Choose one small meaningful action rather than treating a difficult day as a failure.",
+      "steps": [
+        "In the morning, choose one value and a realistic action: courage might mean applying for a job, and wisdom might mean studying something for 15 minutes.",
+        "When you feel frustrated, label the feeling, identify the facts and ask what you can control or reasonably influence. Take the next useful step; ask for help when needed.",
+        "At night, review your day without attacking yourself: what did I do well, what did I learn, and what will I do differently tomorrow?"
+      ],
+      "question": "You prepared for an interview but did not get the job. Which response best applies Stoic practice?",
+      "options": [
+        "Pretend you do not feel disappointed and never apply again.",
+        "Decide success is impossible because the employer controlled the decision.",
+        "Acknowledge disappointment, reflect on your preparation and choose one constructive next step."
+      ],
+      "answer": 2,
+      "explain": "The third choice acknowledges the feeling while directing effort toward a response you can influence. Stoic practice is not about ignoring emotion, inaction or controlling other people's choices.",
+      "reflect": "What kind of person do I want to be today, and what single action would show that? At night, what did I learn from that choice?",
+      "source": "https://plato.stanford.edu/entries/stoicism/",
+      "sourceName": "Stanford Encyclopedia of Philosophy • Stoicism and virtue",
+      "note": "This is an accessible modern exercise inspired by ancient Stoicism. The philosophy has broader ethical and historical claims; no practice guarantees emotional control, safety or success. Seek support when circumstances demand it."
     }
   ],
   "terms": [
@@ -849,6 +1001,90 @@ window.JOURNAL={
       "Vocabulary",
       "Remaining after a change.",
       "A small amount left after a container is emptied."
+    ],
+    [
+      "Ideology",
+      "Sociology",
+      "A connected system of social ideas, beliefs and values that shapes how people interpret society and what they think should change.",
+      "Ideas about what makes a society fair."
+    ],
+    [
+      "Ideological",
+      "Vocabulary",
+      "Relating to an ideology or a system of social and political beliefs.",
+      "An ideological disagreement over how schools should be funded."
+    ],
+    [
+      "Worldview",
+      "Philosophy",
+      "A broad way of understanding life, reality, people and our place in the world.",
+      "Someone may view life as principally about community and connection."
+    ],
+    [
+      "Belief",
+      "Philosophy",
+      "An idea or claim that a person accepts as true.",
+      "Believing that practice improves a skill."
+    ],
+    [
+      "Value",
+      "Philosophy",
+      "A principle or ideal that a person considers important.",
+      "Valuing fairness when making a decision."
+    ],
+    [
+      "Dominant ideology",
+      "Sociology",
+      "A system of ideas that has especially strong influence in a society; some theories examine how it sustains power.",
+      "Examining which ideas workplaces treat as normal and whose interests they serve."
+    ],
+    [
+      "Confirmation bias",
+      "Psychology",
+      "A tendency to favor information that supports existing beliefs.",
+      "Only reading opinions that agree with your own."
+    ],
+    [
+      "Ideological lens",
+      "Sociology",
+      "A way of interpreting social events through assumptions and values associated with an ideology.",
+      "Different people interpreting a new school policy based on different beliefs about fairness."
+    ],
+    [
+      "Wisdom",
+      "Philosophy",
+      "Good judgment and the ability to consider what is true and worth doing.",
+      "Taking time to think before making a decision."
+    ],
+    [
+      "Justice",
+      "Philosophy",
+      "Fairness and acting with appropriate regard for others.",
+      "Giving someone a fair chance to explain their perspective."
+    ],
+    [
+      "Courage",
+      "Philosophy",
+      "Acting on an important value despite fear or difficulty.",
+      "Speaking up respectfully when something is wrong."
+    ],
+    [
+      "Temperance",
+      "Philosophy",
+      "Moderation and self-restraint in choices and habits.",
+      "Deciding in advance when to stop an activity."
+    ],
+    [
+      "Acceptance",
+      "Philosophy",
+      "Recognizing what is real or cannot be changed at present, without necessarily approving of it.",
+      "Accepting that a plan changed and choosing another route."
+    ],
+    [
+      "Intention",
+      "Philosophy",
+      "A purposeful direction or aim for your action.",
+      "Choosing to listen carefully during a difficult conversation."
     ]
   ]
 };

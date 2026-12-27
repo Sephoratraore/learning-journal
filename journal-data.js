@@ -2329,6 +2329,200 @@ window.JOURNAL = {
         ]
       ],
       "note": "Social disappointment is not a clinical label. These are educational frameworks and general strategies, not an assessment of you or anyone else. Feelings are real; interpretations can be checked. You don't have to tolerate harmful behavior, force reconciliation or sacrifice your values to keep a relationship."
+    },
+    {
+      "id": "ideological-influence",
+      "cat": "Sociology",
+      "title": "How ideology shapes beliefs: influence, identity and independent thinking",
+      "summary": "Explore how ideas become beliefs, how beliefs shape your identity and decisions, and how to stay curious even when a group makes disagreement uncomfortable.",
+      "time": "22 min",
+      "theory": "Ideological transmission is the social process through which people learn and share systems of values, beliefs and practices. Families, schools, communities, workplaces and media all participate in it. Sharing values is not inherently harmful: it can provide meaning, belonging, moral guidance and cooperation. The risk arises when claims are insulated from scrutiny, evidence is distorted, or people face pressure for disagreeing. Cognitive psychology helps explain why such influences can affect belief. Fazio and colleagues (2015) experimentally found that repeated claims could seem more truthful even when people had knowledge contradicting them. Kunda's work on motivated reasoning (1990) explains how desires can shape the way evidence is evaluated. People also conform for different reasons: wanting useful information or wanting social acceptance. These are tendencies, not a formula for controlling someone. The same person can accept, reject, reinterpret or revise ideas over time.",
+      "simple": "Imagine growing up hearing that asking for help means you are weak. It might start as something you heard, rather than something you personally decided. Years later you encounter a difficult situation. You interpret asking for support as failure, feel ashamed, and try to manage alone. If you never examine the rule, you may mistake an inherited belief for a universal truth. But you can discover a more useful distinction: being capable and accepting help are compatible. Beliefs are lenses. They shape what seems normal, what counts as evidence, what feels threatening, and what choices seem available. We cannot avoid every influence, but we can become aware of them and decide what deserves our agreement.",
+      "points": [
+        [
+          "Belief versus ideology",
+          "A belief is an idea you accept as true. A value is a principle you think matters. An ideology links beliefs and values into a broader view of how society should work. A worldview can include philosophical or spiritual ideas beyond politics."
+        ],
+        [
+          "Ideological transmission",
+          "Learning ideas, values and ways of behaving through social participation. It is a normal part of culture; it does not automatically imply malicious intent or coercion."
+        ],
+        [
+          "Education versus indoctrination",
+          "Good education welcomes questions and supports conclusions with evidence. Indoctrination demands agreement or discourages serious examination of assumptions. A teacher's firm correction of a demonstrably wrong answer is not necessarily indoctrination."
+        ],
+        [
+          "Persuasion versus coercion",
+          "Persuasion invites agreement through reasons, evidence or ethical appeals while respecting refusal. Coercion uses pressure, threats or punishments that undermine a person's freedom to choose."
+        ],
+        [
+          "Propaganda",
+          "Communication intended to advance a cause or agenda, often through selective or misleading presentation. Propaganda may contain true facts; the omission of context and disregard for accuracy can still distort understanding."
+        ],
+        [
+          "Proselytization",
+          "An effort to persuade others to adopt a faith or broader belief system. It may be open and voluntary; it becomes harmful when pressure or deception substitutes for informed choice."
+        ],
+        [
+          "Illusory truth effect",
+          "Familiar statements can feel more believable because they are easier to process or recall. Hearing something repeatedly is not the same as checking whether it is accurate. Repetition can raise perceived credibility without making a statement true."
+        ],
+        [
+          "Confirmation bias",
+          "Favoring information that agrees with what you already think. For example, noticing three people who fit your stereotype while overlooking dozens who contradict it."
+        ],
+        [
+          "Motivated reasoning",
+          "Interpreting evidence in ways that support a conclusion you want to be true. You may defend a belief because changing it would upset a sense of certainty, loyalty or identity."
+        ],
+        [
+          "Informational social influence",
+          "Relying on others for information when you think they know something you do not. This can be helpful when the source is knowledgeable, transparent and accountable."
+        ],
+        [
+          "Normative social influence",
+          "Agreeing outwardly because you want acceptance or fear social consequences. Someone who repeats a group opinion may not privately believe it."
+        ],
+        [
+          "Internalization",
+          "Adopting an idea as part of your own values or self-concept rather than merely repeating it in public. Internalized beliefs can guide choices even when nobody is watching."
+        ],
+        [
+          "Identity and belonging",
+          "A belief can become associated with membership in a community. Changing your mind may then feel socially or emotionally costly. It is possible to maintain relationships and values while revising specific factual claims."
+        ],
+        [
+          "Cognitive dissonance",
+          "Discomfort when important beliefs, evidence or behavior conflict. A person may seek clarification or change their view, but may also rationalize contradictory information. Discomfort does not prove which view is correct."
+        ],
+        [
+          "Framing",
+          "The way a topic is described can influence which features seem important. A framing can be useful, incomplete or misleading. Ask what was left out rather than assuming every frame is deceptive."
+        ],
+        [
+          "Echo chamber and filter bubble",
+          "An echo chamber is an information environment where similar views reinforce one another; a filter bubble describes a proposed narrowing of exposure through personalization. Recommendation systems and our own choices affect what we see. In a 2023 Facebook field experiment, reducing exposure to politically similar sources did not measurably change the attitudes tested. Exposure alone is not a reliable explanation for all belief change."
+        ],
+        [
+          "Misinformation versus disinformation",
+          "Misinformation is inaccurate information, regardless of intent. Disinformation is deliberately deceptive. Before accusing a person of deliberate deception, look for evidence of intent; a mistaken belief is not enough."
+        ],
+        [
+          "Radicalization",
+          "A contested term describing shifts toward extreme beliefs, sometimes associated with support for violence. Holding unconventional or unpopular views does not itself imply violence. Warning signs involving coercion, dehumanization or threats should be assessed on actual behavior and safety, not identity or political labels."
+        ],
+        [
+          "Conditioning and brainwashing",
+          "Conditioning refers to forms of learning through association or consequences. Brainwashing is a broad, contested popular term rather than a precise explanation for every change of belief. Severe coercion and control can undermine autonomy, but ordinary disagreement, repetition or membership in a group does not establish that."
+        ],
+        [
+          "Belief becomes a lens for decisions",
+          "What you accept as true affects how you interpret events, whom you trust, what opportunities you consider, and how you treat people. Actions may then produce experiences that seem to confirm the belief. That cycle is possible, not inevitable."
+        ],
+        [
+          "Epistemic humility",
+          "Recognizing the limits of your knowledge and matching confidence to evidence. It means being willing to say 'I don't know yet' without automatically giving every claim equal weight."
+        ]
+      ],
+      "example": "Consider a viral claim that there is only one respectable career path. At first, it is someone else's opinion. When similar videos appear repeatedly, the idea begins to feel familiar. If people around you also praise that career, you might mistake shared approval for proof and feel ashamed of choosing another path. Pause: what does the claim actually mean by respectable? Is that a value judgment or a measurable assertion? What evidence would show that another path is equally viable? You can appreciate advice while retaining responsibility for your own decisions.",
+      "scenario": "You discover that a view you learned years ago was based on a claim that lacks good evidence. Your community still believes it. You feel unsure whether questioning it would mean betraying people you love. Rather than attacking them or pretending you agree, distinguish respect for individuals from agreement with their opinions. Examine the claim, consider the sources, and decide how to express uncertainty safely.",
+      "cases": [
+        [
+          "Family: inherited beliefs about success",
+          "You repeatedly hear that success has only one meaning: a prestigious title and expensive possessions.",
+          "An inherited social value may become a personal standard without examination. That can tie self-worth to status and narrow career choices.",
+          "Write your own definition of success. Separate ambition from your worth and evaluate different paths using real tradeoffs."
+        ],
+        [
+          "Relationships: love and obedience",
+          "Someone tells you that a loving partner must always agree with them.",
+          "A claim about love can normalize unequal power and make a reasonable boundary feel like betrayal.",
+          "Ask whether both people have equal freedom to disagree. Maintain trusted outside support. If pressure, threats or control are present, prioritize safety and seek help."
+        ],
+        [
+          "Social media: the same claim everywhere",
+          "Several creators repeat a dramatic claim, but all of them reference the same original post.",
+          "Multiple appearances are not necessarily independent evidence. Sharing also does not prove belief.",
+          "Trace the claim to its origin and look for credible independent evidence. If you cannot verify it, withhold judgment or avoid sharing."
+        ],
+        [
+          "Workplace: agreement under pressure",
+          "Everyone in a meeting agrees with a manager's proposal, even though you have concerns.",
+          "Public agreement may reflect expertise, genuine consensus, or fear of disagreement; you cannot tell which from silence alone.",
+          "Ask for the supporting evidence and raise specific concerns through appropriate channels. Look for a culture that permits respectful questions."
+        ],
+        [
+          "News: conflicting narratives",
+          "Two reports describe an identical event with emotionally different headlines.",
+          "Framing affects emphasis and can trigger moral judgments before the facts are clear.",
+          "Read beyond headlines. Identify the shared facts, separate interpretation from observation, then seek full context and credible independent reporting."
+        ],
+        [
+          "Community: belonging and uncertainty",
+          "A person says questioning any assertion is proof you are not loyal to the group.",
+          "Belonging can make uncertainty feel unsafe. Treating questions as disloyalty may undermine independent judgment.",
+          "You can say, 'I care about this community, but I need evidence before deciding.' If disagreement carries risks, seek confidential trusted support and do not feel obliged to confront anyone."
+        ],
+        [
+          "Self-development: certainty versus possibility",
+          "A motivational teacher claims that believing strongly enough guarantees wealth.",
+          "An inspiring value, such as hope or self-trust, has been turned into a factual promise without adequate evidence.",
+          "Keep practices that encourage real action, budgeting and learning; reject unsupported guarantees. Ask what observable evidence and outcomes would be needed."
+        ],
+        [
+          "Your own view: learning something new",
+          "You discover credible evidence that contradicts a position you used to defend strongly.",
+          "Changing your mind can feel embarrassing when you have publicly identified with an idea.",
+          "Say, 'I used to think that. Here is what changed my understanding.' Revising a belief is a form of intellectual growth, not a failure."
+        ]
+      ],
+      "steps": [
+        "Name the exact proposition. Is it a testable factual claim, a moral value, a spiritual belief, a personal preference or a prediction? These require different kinds of examination.",
+        "Trace where you learned it: family, a book, a teacher, personal experience, a trusted community or a social media feed. Origin helps you understand influence, but does not by itself make a belief true or false.",
+        "Check the evidence itself. What independent, credible sources support the claim? Does the evidence actually address the claim, or is a dramatic anecdote doing the work?",
+        "Seek the strongest reasonable objection. Look for evidence that would change your mind, rather than only sources that confirm what you already think. Do not equate fringe claims with well-supported facts simply for balance.",
+        "Notice the emotions and incentives involved. What do you fear losing if you revise the belief? What might you gain by agreeing? This is reflection, not a reason to dismiss your feelings.",
+        "Ask whether you are free to disagree. Healthy learning permits questions, correction and informed refusal. If asking questions or leaving a group feels unsafe, prioritize safety and seek outside support.",
+        "Check the effects on everyday life. How does this idea affect your confidence, relationships, choices, empathy and willingness to learn? Does it encourage conduct you can stand behind?",
+        "Give your belief a provisional confidence level: uncertain, somewhat supported, or well supported. State what would change your confidence. You do not need an immediate answer to everything.",
+        "Choose responsibly what to pass on. Check accuracy before sharing; explain why you agree, distinguish opinion from fact, and correct mistakes when you notice them.",
+        "Retain values you choose deliberately while changing unsupported claims. Learning to question does not require rejecting your culture, family, faith or every authority."
+      ],
+      "question": "You hear a claim from five creators, but all five refer to the same unknown original post. What is the strongest reason to hold off on accepting it?",
+      "options": [
+        "A repeated claim must always be false.",
+        "Five creators independently proved the claim.",
+        "The claim must be true if it feels familiar.",
+        "Repetition and agreement do not establish independent evidence; investigate the original claim and credible corroboration."
+      ],
+      "answer": 3,
+      "explain": "Repeated appearances can increase familiarity but do not establish truth. Check whether the sources are independent, inspect their evidence and keep your confidence proportionate to what can be verified.",
+      "reflect": "Choose one belief you hold about love, money, education, success, morality or society. What is the exact belief? Who or what shaped it? Is it a factual claim, a value or a matter of faith? What do you gain or risk by holding it? What reliable evidence could challenge it? How does it affect the way you live? After reflecting, what do you keep, revise or remain uncertain about?",
+      "source": "https://crestresearch.ac.uk/resources/how-and-why-ideologies-are-shared-and-learned/",
+      "sourceName": "CREST • How and why ideologies are shared and learned",
+      "sources": [
+        [
+          "Fazio et al. (2015) • Illusory truth and prior knowledge",
+          "https://pubmed.ncbi.nlm.nih.gov/26301795/"
+        ],
+        [
+          "Kunda (1990) • Motivated reasoning",
+          "https://pubmed.ncbi.nlm.nih.gov/2270237/"
+        ],
+        [
+          "Toelch & Dolan (2015) • Informational and normative influence",
+          "https://pubmed.ncbi.nlm.nih.gov/26412096/"
+        ],
+        [
+          "Nyhan et al. (2023) • Facebook exposure and political attitudes",
+          "https://www.nature.com/articles/s41586-023-06297-w"
+        ],
+        [
+          "Pennycook et al. (2021) • Attention to accuracy and misinformation",
+          "https://pubmed.ncbi.nlm.nih.gov/33731933/"
+        ]
+      ],
+      "note": "These frameworks explain possible influences on anyone, not a way to prove another person is programmed, deceptive or incapable of deciding for themselves. Beliefs change through many factors and there is no guaranteed sequence. The goal is informed autonomy, not learning to manipulate another person's beliefs. Respect people and their right to disagree while checking claims against evidence."
     }
   ],
   "terms": [
@@ -3561,6 +3755,108 @@ window.JOURNAL = {
       "Vocabulary",
       "A broad expectation that people act mainly out of selfish motives.",
       "After several disappointments, you assume nobody can be sincere."
+    ],
+    [
+      "Ideological transmission",
+      "Sociology",
+      "The social process of sharing and learning systems of ideas, values and practices.",
+      "A family teaches a tradition and its meaning to a child."
+    ],
+    [
+      "Indoctrination",
+      "Sociology",
+      "Teaching beliefs in a way that discourages critical examination or demands uncritical acceptance.",
+      "A group discourages members from questioning its claims."
+    ],
+    [
+      "Propaganda",
+      "Sociology",
+      "Communication intended to promote a cause, often through selective or misleading framing.",
+      "A campaign presents only favorable details while withholding crucial context."
+    ],
+    [
+      "Proselytization",
+      "Sociology",
+      "Trying to persuade someone to adopt a faith or belief system.",
+      "A person invites others to consider their religious beliefs."
+    ],
+    [
+      "Illusory truth effect",
+      "Psychology",
+      "Repeated statements can feel more credible even without new evidence.",
+      "A rumor starts to feel true after you see it several times."
+    ],
+    [
+      "Motivated reasoning",
+      "Psychology",
+      "Evaluating information in ways that favor a desired conclusion.",
+      "A person overlooks weaknesses in an argument because they strongly want it to be true."
+    ],
+    [
+      "Informational social influence",
+      "Psychology",
+      "Taking guidance from others because they may have useful knowledge.",
+      "You follow a qualified instructor's explanation of a new skill."
+    ],
+    [
+      "Normative social influence",
+      "Psychology",
+      "Adjusting behavior or public agreement to gain acceptance or avoid social disapproval.",
+      "A student nods in agreement because they fear being judged."
+    ],
+    [
+      "Internalization",
+      "Psychology",
+      "Making an idea or norm part of your own beliefs or values.",
+      "You adopt a value of honesty and practice it even when no one is watching."
+    ],
+    [
+      "Framing",
+      "Psychology",
+      "Presenting the same subject in a way that emphasizes particular features.",
+      "Two headlines focus on different aspects of the same event."
+    ],
+    [
+      "Echo chamber",
+      "Sociology",
+      "An environment in which similar perspectives reinforce each other and competing ideas receive little attention.",
+      "A discussion group routinely agrees with the same sources."
+    ],
+    [
+      "Filter bubble",
+      "Sociology",
+      "A proposed narrowing of the information someone encounters through personalization.",
+      "A recommendation feed increasingly reflects prior viewing choices."
+    ],
+    [
+      "Misinformation",
+      "Vocabulary",
+      "False or inaccurate information, regardless of whether it is shared deliberately.",
+      "Someone repeats an incorrect statistic without realizing it."
+    ],
+    [
+      "Disinformation",
+      "Vocabulary",
+      "Information presented with deliberate intent to deceive.",
+      "Someone knowingly fabricates a quotation and presents it as genuine."
+    ],
+    [
+      "Radicalization",
+      "Sociology",
+      "A contested term for movement toward extreme beliefs, sometimes involving endorsement of violence.",
+      "An analyst distinguishes an unpopular opinion from an actual threat."
+    ],
+    [
+      "Epistemic humility",
+      "Philosophy",
+      "Recognizing limits of knowledge and keeping confidence proportional to evidence.",
+      "You reconsider a claim after encountering better evidence."
+    ],
+    [
+      "Belief revision",
+      "Philosophy",
+      "Changing what you think when new reasons or evidence justify a change.",
+      "You correct an assumption after verifying reliable data."
     ]
   ]
 };

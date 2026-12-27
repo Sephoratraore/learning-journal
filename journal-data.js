@@ -1323,6 +1323,67 @@ window.JOURNAL = {
       "source": "https://plato.stanford.edu/entries/logic-classical/",
       "sourceName": "Stanford Encyclopedia of Philosophy • Classical logic (further reading)",
       "note": "The practice is an original critical-thinking exercise, not an exhaustive description of the mind or a diagnostic tool."
+    },
+    {
+      "id": "self-awareness",
+      "cat": "Psychology",
+      "title": "Self-awareness and self-centered behavior",
+      "summary": "Understand the difference between healthy self-prioritization, self-awareness, egocentric bias and accountability.",
+      "time": "12 min",
+      "theory": "Self-awareness involves observing one's thoughts, emotions, motivations and actions. Egocentric bias describes a tendency to start from one's own point of view when considering another person's perspective. Epley and colleagues (2004) found evidence that people often make incomplete adjustments from their own perspective. Empathy, active listening and accountability can help us examine our impact. Awareness alone does not guarantee a person will change; action matters too.",
+      "simple": "Focusing on your health, goals and boundaries is not automatically selfish. A problem can arise when someone repeatedly prioritizes what they want while overlooking how their behavior affects others or refusing reasonable responsibility. Anyone can miss another person's perspective at times, especially when stressed or distracted. Instead of concluding that a person is permanently unaware or self-centered, notice the specific behavior, its context and impact. Ask how you can respond, and also whether you ever do something similar.",
+      "points": [
+        [
+          "Self-awareness",
+          "Noticing and reflecting on your own feelings, beliefs, behavior and impact."
+        ],
+        [
+          "Self-prioritization",
+          "Choosing to protect your needs, values and responsibilities."
+        ],
+        [
+          "Egocentrism",
+          "A tendency to emphasize one's own perspective or needs and have difficulty accounting for others' perspectives."
+        ],
+        [
+          "Perspective-taking",
+          "Trying to understand a situation from another person's position without assuming you can know their mind."
+        ],
+        [
+          "Empathy",
+          "Trying to recognize another person's experience or feelings from their point of view."
+        ],
+        [
+          "Reciprocity",
+          "Mutual consideration and contribution in a relationship; not a requirement of equal exchanges at every moment."
+        ],
+        [
+          "Accountability",
+          "Acknowledging the impact of an action and taking appropriate responsibility for it."
+        ]
+      ],
+      "example": "In a conversation, one person is excited about a stressful event and keeps speaking over a friend. Instead of labelling them as a type of person, the friend can say, “I'd like a chance to finish what I was saying.” The speaker can notice the effect, listen and adjust. Repeated disregard after a clear boundary may be reason to step back.",
+      "scenario": "A person prioritizes their goals but wants to preserve supportive relationships. They notice that when they are under pressure, they sometimes dominate conversations or overlook how a decision will affect others.",
+      "steps": [
+        "Describe the observable behavior and its impact, separate from assumptions about character or intent.",
+        "Ask what you know about the context: are they stressed, distracted, unfamiliar with the expectation, or repeatedly dismissing it?",
+        "Check your own role. Do you interrupt, dismiss, expect favors or become defensive at times?",
+        "Communicate your need directly: “I'd like space to speak,” or “I can't commit to that right now.”",
+        "Notice whether the person acknowledges the impact and changes their behavior. You can set a limit even when you do not know why someone acts that way.",
+        "If you have caused harm, acknowledge it, make reasonable repair and practice a specific replacement behavior."
+      ],
+      "question": "A friend frequently redirects conversations to their own problems. What is the most thoughtful response?",
+      "options": [
+        "Diagnose them as an inherently selfish person.",
+        "Recognize the repeated behavior, communicate your need for mutual listening, and decide what boundary you need.",
+        "Ignore your own needs so the friendship continues."
+      ],
+      "answer": 1,
+      "explain": "Focusing on behavior and a clear boundary supports accountability without making an unsupported diagnosis. You can protect your time even if their motives remain uncertain.",
+      "reflect": "When have you noticed another person's perspective late? What would taking responsibility look like in that situation?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/15382983/",
+      "sourceName": "Epley et al. (2004) • Perspective taking as egocentric anchoring and adjustment",
+      "note": "These examples are educational behavior patterns, not validated clinical personality categories. Avoid diagnosing someone or assuming disability, stress or different communication styles indicate selfishness."
     }
   ],
   "terms": [
@@ -2111,6 +2172,42 @@ window.JOURNAL = {
       "Vocabulary",
       "A tendency that can systematically shape perception or judgment.",
       "You remember information supporting your view more readily."
+    ],
+    [
+      "Self-awareness",
+      "Psychology",
+      "Reflecting on your own feelings, thinking, actions and impact.",
+      "You notice that you interrupted someone and give them space to finish."
+    ],
+    [
+      "Self-prioritization",
+      "Psychology",
+      "Giving appropriate attention to your needs and responsibilities.",
+      "You decline an extra obligation to protect your study time."
+    ],
+    [
+      "Egocentrism",
+      "Psychology",
+      "A tendency to emphasize your own perspective over others' perspectives.",
+      "You initially assume others have the same information you do."
+    ],
+    [
+      "Perspective-taking",
+      "Psychology",
+      "Trying to consider another person's position or viewpoint.",
+      "You ask what a coworker understood before explaining a disagreement."
+    ],
+    [
+      "Empathy",
+      "Psychology",
+      "Recognizing or trying to understand another person's experience.",
+      "You listen to a friend's concern without immediately offering your own story."
+    ],
+    [
+      "Reciprocity",
+      "Sociology",
+      "Mutual consideration or exchange in relationships.",
+      "Friends make room for each other's needs over time."
     ]
   ]
 };

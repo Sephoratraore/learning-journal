@@ -1,4 +1,4 @@
-# The Curious Mind
+# The Becoming Lexicon
 
 A public learning journal for psychology, philosophy, and sociology/social behavior. Original plain-language notes and examples, with source links. Personal reflections and review progress remain in browser-local storage and are not published.
 

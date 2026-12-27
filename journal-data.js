@@ -1384,6 +1384,68 @@ window.JOURNAL = {
       "source": "https://pubmed.ncbi.nlm.nih.gov/15382983/",
       "sourceName": "Epley et al. (2004) • Perspective taking as egocentric anchoring and adjustment",
       "note": "These examples are educational behavior patterns, not validated clinical personality categories. Avoid diagnosing someone or assuming disability, stress or different communication styles indicate selfishness."
+    },
+    {
+      "id": "friendship",
+      "cat": "Sociology",
+      "title": "Friendship: reciprocity, boundaries and connection",
+      "summary": "Understand how friendships develop, recognize repeated imbalance, communicate limits and build supportive friendships.",
+      "time": "14 min",
+      "theory": "Adult friendship is a voluntary social relationship, often involving shared time, trust, mutual attention and support. A systematic review of 38 studies found that friendship quality, socializing, support for autonomy and efforts to maintain friendships were generally associated with aspects of well-being, though findings varied and some causal questions remain open. Research on friendship formation suggests that closeness often develops through time together, everyday conversation and shared experiences. There is no checklist that can prove another person's intentions or guarantee a relationship will work.",
+      "simple": "A good friendship does not require both people to give exactly the same amount at every moment. During illness, financial difficulty or a demanding season, one friend may need more support. What matters is whether the relationship has room for both people's needs, whether requests can be declined without pressure, and whether both people make an effort in a way that suits their circumstances. You can care about someone without becoming responsible for every problem in their life. You can also ask for support rather than always being the person who provides it.",
+      "points": [
+        [
+          "Reciprocity",
+          "Mutual care or contribution over time, not equal transactions or keeping score."
+        ],
+        [
+          "Responsiveness",
+          "Showing attention to what a friend expresses and responding in a way that acknowledges their experience."
+        ],
+        [
+          "Trust",
+          "Confidence built gradually through reliable, respectful actions."
+        ],
+        [
+          "Boundaries",
+          "Clear limits on your time, resources, privacy and participation."
+        ],
+        [
+          "Autonomy support",
+          "Respecting another person's ability to choose and pursue their own goals."
+        ],
+        [
+          "Emotional support",
+          "Listening, comfort or encouragement offered with consent and realistic limits."
+        ],
+        [
+          "Social connection",
+          "Meaningful interaction, belonging and relationships with other people."
+        ]
+      ],
+      "example": "Two friends have different schedules and resources. One is dealing with a difficult situation and asks for help. The other says they can listen for twenty minutes but cannot lend money. A respectful response might be disappointment followed by acceptance of the limit, rather than repeated pressure. Later they may share ordinary conversation or celebrate a success. This is more informative than comparing how often each person paid for something.",
+      "scenario": "Someone notices their conversations with a friend often revolve around that friend's needs. The person feels tired and wants to keep the relationship without neglecting their own responsibilities. They do not know whether the pattern reflects a temporary difficulty or a deeper imbalance.",
+      "steps": [
+        "Reflect on the pattern without assigning motives. What repeatedly happens? What do you notice when you need support or share good news?",
+        "Name your capacity. Decide what time, attention and financial support you can realistically offer without sacrificing essential needs.",
+        "Communicate one clear boundary or request directly. A friend's answer and later behavior provide more information than guessing what their motives are.",
+        "Give relationships time to develop and adjust. Notice mutual initiative, respect, listening and how disagreements are repaired; don't require identical contributions.",
+        "If the pattern continues after communication, you may choose less availability, more distance or a different relationship. You need not punish, test or diagnose anyone.",
+        "Make room for new connections by joining a recurring activity you enjoy, starting small conversations, following up with a simple invitation, and allowing trust to build gradually.",
+        "Practice receiving as well as giving. Tell someone what support would be helpful; respect their answer too."
+      ],
+      "question": "A friend asks you to lend them money when you need that money to cover essentials. What is a healthy first response?",
+      "options": [
+        "Agree so they know you are a loyal friend.",
+        "Assume requesting help proves they're exploiting you.",
+        "Decline clearly, protect your essentials, and notice whether your friend respects the boundary."
+      ],
+      "answer": 2,
+      "explain": "You don't need to prove malicious intent or sacrifice your needs to be caring. Asking for help alone does not establish a person's motives; respect for a clear boundary matters.",
+      "reflect": "What do you need from a friendship, and what can you offer realistically? What is one small action that helps you build a connection without overextending yourself?",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9902704/",
+      "sourceName": "Pezirkianidis et al. (2023) • Adult friendship and wellbeing",
+      "note": "Research describes patterns and associations, not a diagnostic test for individual friendships. Temporary imbalance, hardship, different communication styles or asking for help do not by themselves prove exploitation."
     }
   ],
   "terms": [
@@ -2208,6 +2270,42 @@ window.JOURNAL = {
       "Sociology",
       "Mutual consideration or exchange in relationships.",
       "Friends make room for each other's needs over time."
+    ],
+    [
+      "Responsiveness",
+      "Psychology",
+      "Paying attention and responding in a way that recognizes someone else's experience.",
+      "A friend listens and checks what kind of help you want."
+    ],
+    [
+      "Trust",
+      "Psychology",
+      "Confidence in someone's reliability or care that develops through experience.",
+      "You notice that a friend keeps reasonable commitments."
+    ],
+    [
+      "Autonomy support",
+      "Psychology",
+      "Respecting a person's ability to make choices and pursue their own goals.",
+      "A friend supports your decision even when they would choose differently."
+    ],
+    [
+      "Emotional support",
+      "Psychology",
+      "Listening, comfort or encouragement offered with realistic limits.",
+      "Someone checks in after a difficult day."
+    ],
+    [
+      "Social connection",
+      "Sociology",
+      "Meaningful relationships, interactions and belonging with others.",
+      "Attending a recurring book group may create opportunities for connection."
+    ],
+    [
+      "Mutuality",
+      "Sociology",
+      "A relationship pattern in which the needs and experiences of both people are considered.",
+      "Friends make room for each other's concerns over time."
     ]
   ]
 };

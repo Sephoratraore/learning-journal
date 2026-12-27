@@ -2187,6 +2187,148 @@ window.JOURNAL = {
       "source": "https://www.cdc.gov/emotional-well-being/improve-your-emotional-well-being/",
       "sourceName": "CDC • Communicating effectively and strengthening relationships",
       "note": "The discussion of ambiguity is an educational reasoning tool, not a detector of deception or a diagnosis of another person's motives."
+    },
+    {
+      "id": "social-disappointment",
+      "cat": "Psychology",
+      "title": "Social disappointment: when people and expectations collide",
+      "summary": "Understand why being let down hurts, how rejection becomes a story about yourself, and how to protect your peace without closing yourself off to people.",
+      "time": "18 min",
+      "theory": "Social disappointment is an everyday description for the emotional gap between what we hoped would happen with other people and what actually happened. It is not a diagnosis. Belongingness theory (Baumeister and Leary, 1995) proposes that close, lasting social connections are a basic human motivation. Feeling excluded, overlooked or undervalued can therefore affect our emotions even when the event seems small from the outside. Rejection sensitivity (Downey and Feldman, 1996) describes a pattern in which anxious expectations of rejection can make ambiguous social signals feel especially threatening. It does not mean that every hurt is imagined or that people who experience it are at fault. Sociologically, expectations also come from cultural norms, roles, unequal power and different understandings of friendship, family or loyalty. These frameworks help explain possibilities; they cannot tell us what a particular person secretly thinks.",
+      "simple": "Suppose you remember every friend's birthday, but no one remembers yours. Maybe you hoped for a call, a small celebration or simply to be remembered. The event hurts partly because it touches a deeper need: to matter. The difficult part is separating three things: what happened, what it meant to you, and what you still do not know. A friend forgetting your birthday might reflect forgetfulness, a difficult week or a mismatch in how much you invest. A repeated pattern of being ignored after you explain how you feel is more informative than a single incident. Disappointment is information, not a verdict that you are unlovable or that everyone is selfish.",
+      "points": [
+        [
+          "Belonging",
+          "Wanting to feel accepted, connected and significant to others is human. Independence does not erase the need for companionship."
+        ],
+        [
+          "Expectation gap",
+          "Disappointment often emerges when your expected treatment and actual experience differ. Expectations may be explicitly agreed, implied by a relationship, or personally hoped for."
+        ],
+        [
+          "Unspoken expectations",
+          "You may assume someone knows that a thoughtful message matters to you. They might not. Expressing a need gives others a fair chance to respond; it does not guarantee agreement."
+        ],
+        [
+          "Reciprocity",
+          "Mutual care across time, not a transaction where each favor must be immediately returned. Temporary imbalance during illness or stress differs from a sustained one-sided pattern."
+        ],
+        [
+          "Perceived rejection",
+          "Interpreting an event as a sign that someone does not want you around. Being left out may truly be exclusion, but an uncertain signal is not enough to establish motive."
+        ],
+        [
+          "Rejection sensitivity",
+          "Being particularly alert to possible rejection because you expect or fear it. A delayed text can feel like abandonment even before its meaning is known."
+        ],
+        [
+          "Attribution",
+          "The explanation we give to behavior. 'She ignored me because she doesn't care' is one hypothesis. Lack of time, different expectations, or actual neglect are others. Evidence matters."
+        ],
+        [
+          "Personalization",
+          "Assuming another person's action is about your worth or something you did, even when information is limited. A declined invitation tells you the invitation was declined, not that you are inherently unappealing."
+        ],
+        [
+          "Rumination",
+          "Repeatedly replaying what happened without arriving at new understanding or a useful action. Reflection asks what can be learned; rumination keeps reopening the same question."
+        ],
+        [
+          "Grief for expectations",
+          "Sometimes what hurts is losing the relationship or society you imagined you would have, even if the imagined version never fully existed. Allow sadness without demanding instant closure."
+        ],
+        [
+          "Cynicism and withdrawal",
+          "After repeated hurts, expecting the worst or avoiding everyone can seem protective. It may reduce immediate exposure to disappointment while also reducing opportunities for good connections. Selective boundaries are different from total isolation."
+        ],
+        [
+          "Discernment",
+          "Adjust how much trust you give based on consistent behavior, mutuality, safety and the response to a clear conversation. Healthy standards are not the same as expecting perfection."
+        ],
+        [
+          "Social context",
+          "Feeling excluded may reflect prejudice, unfair norms, unequal access or actual mistreatment; it is not always a thinking error. Seek supportive people and appropriate advocacy rather than blaming yourself."
+        ],
+        [
+          "Acceptance without resignation",
+          "Recognize what another person is willing or able to offer today. You can make requests and make choices, but cannot force them to change. It is possible to grieve and still move forward."
+        ]
+      ],
+      "example": "A coworker invites everyone nearby to lunch except you. Your immediate thought is 'They don't like me.' You feel embarrassed and angry. Instead of treating that interpretation as proven, notice the event, check whether it is a recurring pattern, and choose a proportionate response. If the exclusion is consistent or discriminatory, document specific incidents and consider a trusted manager, appropriate reporting channel or outside support. If this was a one-off, an ordinary invitation to a future lunch might clarify the situation.",
+      "scenario": "You are disappointed after investing in a friendship that seems to give little back. You are tempted to stop caring about people altogether. Consider whether you asked for what you wanted, whether the other person repeatedly ignored your needs, whether there are constraints you know about, and whether a smaller level of contact would be healthier. You can stop overextending yourself without giving up on connection.",
+      "cases": [
+        [
+          "A friend does not celebrate your achievement",
+          "You share news you worked hard for, and they change the subject.",
+          "You may feel invisible rather than merely annoyed. Their response could reflect distraction, discomfort, or a recurring lack of interest.",
+          "Say: 'This was a big moment for me. I would love to tell you about it.' If your wins are repeatedly dismissed, share milestones with people who make room for them."
+        ],
+        [
+          "A message is left unanswered",
+          "Someone you like reads your message and does not respond for a day.",
+          "You know a reply has not come; you do not yet know why. Notice any thought that turns the delay into a judgment of your worth.",
+          "Continue your day. If a response matters, send one straightforward follow-up later. Assess patterns rather than monitoring someone's availability."
+        ],
+        [
+          "A friendship feels one-sided",
+          "You initiate most plans and offer support, but rarely receive it.",
+          "Look at time, capacity, and the overall pattern. Constant over-giving can create resentment when the exchange was never agreed upon.",
+          "Say: 'I value our friendship. I'd like us both to reach out and make time for each other.' Offer only what you can afford emotionally, financially and practically."
+        ],
+        [
+          "A partner breaks an agreement",
+          "They repeatedly fail to honor something you clearly agreed on.",
+          "This is more than an unspoken hope; it is a reliability concern. Trust is affected by behavior and repair, not apologies alone.",
+          "State the agreement, its impact and the change you need. Consider reducing reliance or ending contact if repeated harm continues. If there is coercion or fear for your safety, seek appropriate support rather than confronting alone."
+        ],
+        [
+          "You discover people have different values",
+          "A group you admired treats someone disrespectfully, or an institution falls short of its stated values.",
+          "You may feel morally disappointed: the reality conflicts with what you believed people or institutions should stand for.",
+          "Name the value at stake. Challenge unfairness when safe, find people who share the value, and judge future commitments by demonstrated conduct."
+        ],
+        [
+          "You feel tired of trying to make friends",
+          "Several invitations are declined; you no longer feel like reaching out.",
+          "Disappointment can become a broad prediction that every future interaction will fail. But prior outcomes are not evidence about everyone you will meet.",
+          "Rest without making a permanent rule. Choose a low-pressure recurring environment with a shared interest, begin with one conversation, and let mutual connection develop gradually."
+        ]
+      ],
+      "steps": [
+        "Pause and name the feeling: disappointment, hurt, anger, loneliness, embarrassment or grief. Allow it without acting immediately.",
+        "Write down the observable event in one sentence. Then write your interpretation separately. Ask: What do I know? What am I guessing?",
+        "Identify your underlying need: inclusion, reliability, respect, mutual effort, recognition, trust or safety. Was an expectation discussed, reasonable, or something you hoped someone would intuit?",
+        "Consider context and patterns. One mistake, repeated disrespect and actual danger require different responses. Do not excuse mistreatment simply because another explanation is possible.",
+        "Choose a clear request when appropriate: 'When X happened, I felt Y. In the future, could we Z?' Listen and let the response update your understanding. You are not obligated to communicate with someone who is unsafe.",
+        "Set a boundary that you control: scale back favors, choose a different confidant, stop initiating every plan, or leave an unsafe situation. A boundary is about your actions, not punishing people.",
+        "Check whether repair happens: do they understand the impact, take responsibility for their part and behave differently over time? You can forgive without restoring access or trust.",
+        "Invest in more than one source of connection. Join a regular study group, interest group, volunteer opportunity or trusted community. Choose small manageable social steps.",
+        "If you catch yourself replaying the event, set aside a short period to reflect; then choose one action or a grounding activity rather than searching endlessly for certainty.",
+        "If isolation, distress or fear of social situations is interfering with daily life, consider talking with a qualified mental health professional or trusted support person. Getting help is compatible with independence."
+      ],
+      "question": "A friend misses your important event and you feel disappointed. What is the healthiest first interpretation?",
+      "options": [
+        "Their absence proves I am not important to anyone.",
+        "I feel hurt; I can consider what actually happened, communicate what mattered, and assess patterns before choosing my next step.",
+        "I should ignore my feelings and accept everything to avoid conflict.",
+        "I should stop trusting everyone immediately."
+      ],
+      "answer": 1,
+      "explain": "Your disappointment is valid without proving a sweeping conclusion. Clear communication, evidence and boundaries help you respond to the real circumstances rather than to a fear or an unspoken assumption.",
+      "reflect": "Think of a recent social disappointment. What exactly happened? What did you expect? Was that expectation communicated? Which value or need was touched? What are two possible explanations? Is the pattern isolated or repeated? What action will protect your dignity without closing the door on healthy connection?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+      "sourceName": "Baumeister & Leary (1995) • The need to belong",
+      "sources": [
+        [
+          "Downey & Feldman (1996) • Rejection sensitivity and intimate relationships",
+          "https://pubmed.ncbi.nlm.nih.gov/8667172/"
+        ],
+        [
+          "Leary (2015) • Emotional responses to interpersonal rejection",
+          "https://pubmed.ncbi.nlm.nih.gov/26869844/"
+        ]
+      ],
+      "note": "Social disappointment is not a clinical label. These are educational frameworks and general strategies, not an assessment of you or anyone else. Feelings are real; interpretations can be checked. You don't have to tolerate harmful behavior, force reconciliation or sacrifice your values to keep a relationship."
     }
   ],
   "terms": [
@@ -3377,6 +3519,48 @@ window.JOURNAL = {
       "Psychology",
       "Misleading or coercive influence that undermines another person's informed choice.",
       "Someone hides important terms and pressures a person to agree quickly."
+    ],
+    [
+      "Social disappointment",
+      "Psychology",
+      "Feeling let down when a hoped-for social experience does not happen.",
+      "A friend forgets an event you had hoped to celebrate together."
+    ],
+    [
+      "Belongingness",
+      "Psychology",
+      "The human motivation to experience acceptance and enduring connection.",
+      "You feel included and valued in a study group."
+    ],
+    [
+      "Expectation gap",
+      "Psychology",
+      "The difference between what someone hoped for and what actually occurred.",
+      "You expect mutual support but mostly find yourself providing it."
+    ],
+    [
+      "Perceived rejection",
+      "Psychology",
+      "The experience or interpretation of being unwanted or excluded, which may or may not reflect another person's intention.",
+      "An unanswered invitation feels like exclusion."
+    ],
+    [
+      "Attribution",
+      "Psychology",
+      "An explanation given for an event or another person's behavior.",
+      "You consider whether a late reply was due to busyness or disinterest."
+    ],
+    [
+      "Personalization",
+      "Psychology",
+      "Interpreting an event as a judgment about yourself without sufficient evidence.",
+      "You blame yourself when two coworkers cancel lunch."
+    ],
+    [
+      "Cynicism",
+      "Vocabulary",
+      "A broad expectation that people act mainly out of selfish motives.",
+      "After several disappointments, you assume nobody can be sincere."
     ]
   ]
 };

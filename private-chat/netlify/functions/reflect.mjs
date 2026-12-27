@@ -45,12 +45,15 @@ export function makeHandler(deps={}){
   let payload;
   try{const raw=await req.text();if(raw.length>18000)return json({error:'Message is too large.'},413);payload=JSON.parse(raw);}catch{return json({error:'Invalid message.'},400)}
   if(payload?.consent!==true||!validMessages(payload.messages))return json({error:'Please acknowledge the privacy notice and send a shorter message.'},400);
+  if(!deps.ask&&(!process.env.OPENAI_BASE_URL||!process.env.OPENAI_API_KEY))return json({error:'The private AI gateway has not provisioned its runtime connection yet. Try again later.',code:'GATEWAY_NOT_PROVISIONED'},503);
   try{
    if(!await reserveSlot())return json({error:'This private room has reached its monthly reply limit. It resets next UTC month.'},429);
+  }catch(e){console.warn('Everinward quota unavailable',{name:e?.name,status:typeof e?.status==='number'?e.status:undefined});return json({error:'The room could not reserve an AI reply within its spending limit. Try again later.',code:'QUOTA_UNAVAILABLE'},503)}
+  try{
    const reply=await ask(payload.messages.map(m=>({role:m.role,content:m.content})));
    if(typeof reply!=='string'||!reply.trim())return json({error:'No reply was returned. Try again later.'},502);
    return json({reply:reply.slice(0,2400)});
-  }catch{return json({error:'The AI connection is temporarily unavailable. Your conversation has not been saved by the room. Try again later.'},503)}
+  }catch(e){const providerStatus=typeof e?.status==='number'?e.status:undefined;console.warn('Everinward AI request failed',{name:e?.name,status:providerStatus});return json({error:'The AI connection is temporarily unavailable. Your conversation has not been saved by the room. Try again later.',code:'MODEL_UNAVAILABLE',providerStatus},503)}
  };
 }
 export default makeHandler();

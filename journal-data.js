@@ -3024,6 +3024,324 @@ window.JOURNAL = {
         ]
       ],
       "note": "The research discussed here includes observational studies, experiments and reviews, each with different limitations. Much historical research uses binary categories and cannot describe everyone, including nonbinary and transgender people. Gender is not a reliable shortcut for someone’s character, reasoning, emotional capacity or worth. Respect individuals and use evidence for factual claims."
+    },
+    {
+      "id": "feelings-before-bed",
+      "cat": "Psychology",
+      "title": "Do I have to let it all out before bed?",
+      "summary": "Explore what changes when you hide a feeling, rethink a situation or talk it through. Practice responding to anger and jealousy without giving yourself a bedtime deadline.",
+      "time": "7 min",
+      "theory": "At 10 p.m. Maya has a polite smile, tight shoulders and an angry message sitting in her drafts. Which one tells you how she feels? Each gives you a different piece of information. James Gross studies emotion regulation, the ways we influence which emotions arise, when we feel them and how we respond. One strategy changes what a situation means to us. Another changes what people can see. They can look identical from across the room and feel very different inside.",
+      "simple": "Your face can go calm while you still feel hurt. You might choose to keep a straight face at work and talk to someone later. You can also admit that you are angry, leave a message unsent and go to sleep. An emotion can be real, worth your attention and still unfinished tonight.",
+      "points": [
+        [
+          "Expressive suppression",
+          "You hold back the visible signs of an emotion you already feel. In a film experiment, people who hid their disgust showed less of it. They still reported feeling it. A quiet face alone tells you very little about how settled someone feels."
+        ],
+        [
+          "Cognitive reappraisal",
+          "You reconsider the meaning you gave an event. “She ignored me” might become “I know she did not answer. I do not know why.” This gives uncertainty a place in the story. If someone keeps breaking an agreement, that pattern still matters."
+        ],
+        [
+          "Affect labeling",
+          "You put the feeling into words. “I am jealous and embarrassed” says more than “I feel awful.” A label can help you decide what to ask for. It cannot tell you whether anyone did something wrong."
+        ],
+        [
+          "Stress reactivity",
+          "Researchers can measure changes in the body during a demanding task. A review of 24 studies found a small average increase in physical stress responses when experimenters asked people to suppress emotion. People who said they often suppressed emotion showed no clear overall increase across those measures. What researchers asked and measured mattered."
+        ],
+        [
+          "Chronic stress",
+          "Ongoing stress can contribute to health problems, including trouble sleeping. A short experiment about hiding feelings cannot tell you who will get sick. Blaming an illness on an unspoken feeling goes beyond the evidence and can add guilt to an already hard situation."
+        ],
+        [
+          "Venting",
+          "Talking honestly can help someone hear you. Rehearsing insults to get angrier is a different activity. A review of 154 studies found that calming activities reduced anger and aggression on average. Activities that raised arousal did not reliably help. Think about what you want the conversation to accomplish."
+        ],
+        [
+          "Rumination",
+          "You keep circling the same painful thought. A review of 55 studies linked more worry and rumination with poorer sleep. It did not establish that everyone needs to work through a feeling before bed. If your check-in turns into an argument in your head, you can end it."
+        ]
+      ],
+      "example": "Maya and Jules agreed to meet at seven. Maya waited outside. At ten she still has no reply. “I feel hurt” describes her experience. “Jules wanted me to feel small” adds a motive she cannot see. “Next time I will leave after fifteen minutes if I hear nothing” gives her a choice she controls. She can keep that boundary even if Jules has a good reason.",
+      "scenario": "Maya types, “You clearly don’t care about me.” She notices her jaw tighten. She puts her phone down and asks what she actually wants. An apology? A heads-up next time? A new plan? She settles on a heads-up. Tomorrow she can say, “I waited and didn’t know what was happening. If plans change, can you text me?” She is allowed to feel hurt while she decides.",
+      "cases": [
+        [
+          "The comment at work",
+          "A colleague jokes about a mistake. You smile, then feel angry on the ride home.",
+          "Staying composed bought time. You can decide what to do with that time.",
+          "Try one private sentence tomorrow. “When something needs fixing, please tell me directly.”"
+        ],
+        [
+          "Jealous and happy at once",
+          "Your friend gets the opportunity you wanted. You are proud of them and feel a sting.",
+          "The sting might point to disappointment about your own goal. Two feelings can coexist.",
+          "Congratulate them if you mean it. Later, pick one thing you want to learn about the opportunity."
+        ],
+        [
+          "The midnight replay",
+          "You run through a disagreement for the sixth time, inventing sharper replies.",
+          "You already know what hurt. Repeating the scene is no longer giving you new information.",
+          "Write one thing worth revisiting and when you will revisit it. Give yourself permission to rest."
+        ],
+        [
+          "Explain it to a friend",
+          "Someone says, “If I don’t get this out tonight, I’ll get sick.”",
+          "A possible effect of long-term stress has turned into a prediction about one person tonight.",
+          "Try saying, “You can take this seriously without fixing it tonight. Do you want to talk for a minute or pick it up tomorrow?”"
+        ]
+      ],
+      "steps": [
+        "Choose a small moment. Describe what a camera could have captured, without assigning a motive.",
+        "Name the feeling and the impulse separately. “I felt embarrassed. I wanted to disappear.”",
+        "Ask what matters now. You might need privacy, a boundary, a conversation, support or simply rest.",
+        "Practice one sentence aloud. “When this happened, I felt this, and here is what I would like next time.” Use it only if the conversation feels safe and useful."
+      ],
+      "question": "Maya stays quiet in public, tells a friend she is angry and decides to speak to Jules tomorrow. What can we conclude?",
+      "options": [
+        "She has to confront Jules before sleeping to protect her health.",
+        "She can acknowledge anger and choose when to express it.",
+        "Staying quiet proves that she forgave Jules.",
+        "If she still feels angry, the pause failed."
+      ],
+      "answer": 1,
+      "explain": "Maya noticed the feeling and made a decision about timing. A pause can buy space for a deliberate response. Her outward calm cannot tell us whether she is still angry or what will happen to her health.",
+      "reflect": "Think of a time you said “I’m fine.” Were you protecting your privacy, buying time, avoiding a hard conversation or genuinely okay? What happened later that helps you tell the difference?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37648224/",
+      "sourceName": "Tyra, Fergus & Ginty (2024) · Review of suppression and short-term stress responses",
+      "sources": [
+        [
+          "Gross & Levenson (1993) · Visible expression and felt emotion",
+          "https://pubmed.ncbi.nlm.nih.gov/8326473/"
+        ],
+        [
+          "Gross (1998) · Comparing reappraisal and suppression",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/"
+        ],
+        [
+          "Lieberman and colleagues (2007) · Putting feelings into words",
+          "https://pubmed.ncbi.nlm.nih.gov/17576282/"
+        ],
+        [
+          "Kjærvik & Bushman (2024) · Review of anger management activities",
+          "https://pubmed.ncbi.nlm.nih.gov/38518585/"
+        ],
+        [
+          "Clancy and colleagues (2020) · Worry, rumination and sleep",
+          "https://pubmed.ncbi.nlm.nih.gov/31910749/"
+        ],
+        [
+          "National Institutes of Health · Short-term and chronic stress",
+          "https://www.nccih.nih.gov/health/stress"
+        ]
+      ],
+      "note": "A short check-in is an option. You can stop if it makes you feel more wound up. A physical symptom deserves attention on its own terms. You cannot infer its cause from how freely someone expresses emotion."
+    },
+    {
+      "id": "study-yourself",
+      "cat": "Psychology",
+      "title": "Can studying myself help me understand you?",
+      "summary": "Find out when your own experience helps you empathize and when it leads you to guess wrong. Learn to test a hunch about yourself or someone else.",
+      "time": "7 min",
+      "theory": "“You should be your main lesson.” Take that seriously for a minute. If you were studying your own behavior, would you accept the first explanation that came to mind? Psychologists Timothy Wilson and Elizabeth Dunn reviewed why some of our mental processes are hard to observe directly. We can learn from what we notice inside, from what we actually do and from how other people experience us. Each source has limits. The most interesting moments are often the ones where those three accounts disagree.",
+      "simple": "Imagine you say, “I’m a good listener.” You care deeply. You remember details. Then a friend says, “Sometimes you start solving my problem before I finish telling it.” You meant to help, and they felt interrupted. Both can be true. You just learned something you could easily miss by sitting alone and thinking about your intentions.",
+      "points": [
+        [
+          "Introspection",
+          "Looking inward can help you notice feelings, thoughts and urges. You may know you were nervous while still being unsure why. A story that feels convincing is a good place to start asking questions."
+        ],
+        [
+          "Self-observation",
+          "Notice what you do across situations. “I interrupted twice when I wanted to reassure someone” gives you a behavior and a context to check next time. “I’m a terrible listener” turns a moment into an identity."
+        ],
+        [
+          "Assumed similarity",
+          "You use your own preferences to predict someone else’s. If you go quiet when you are angry, you may read another person’s silence as anger. They might be concentrating, tired or giving you space."
+        ],
+        [
+          "Empathy",
+          "You can care about someone’s pain and still misunderstand what they need. A shared experience gives you a possible connection. A different experience can make you curious enough to listen. Neither requires knowing everything about yourself first."
+        ],
+        [
+          "Perspective getting",
+          "You invite someone to explain their own experience. Across 25 experiments, attempts to imagine another person’s viewpoint did not consistently improve accuracy. In the final experiment, a conversation helped people make more accurate judgments. A question can supply information that imagination cannot."
+        ],
+        [
+          "Self-esteem",
+          "This is how positively or negatively you evaluate yourself. A review of studies following people over time found small links in both directions between self-esteem and social relationships. Self-esteem is only one part of what people mean by self-love. Those studies did not test whether someone is capable of loving another person."
+        ],
+        [
+          "Counterexample",
+          "A single exception can challenge a rule that claims to apply to everyone. Think of someone who doubts their own worth yet shows up lovingly for a friend. You can work on how you treat yourself while caring for other people."
+        ]
+      ],
+      "example": "Return to Maya and Jules. Maya sometimes leaves messages unanswered when she is upset. So she reads the silence as a punishment. Studying herself gives her one solid clue about her own habits. It gives her a question about Jules. “You went quiet last night. What happened on your end?”",
+      "scenario": "Jules says, “I wrote that I couldn’t come, but I left the text in drafts. I’m sorry.” Maya now has new information. She can revise her guess about the motive without denying that she waited outside. She says, “I get what happened. Next time, let’s confirm before either of us leaves.” Understanding and accountability can share the same conversation.",
+      "cases": [
+        [
+          "Two people, one plate",
+          "You love a dish. Your friend makes a face after the first bite.",
+          "You may assume they dislike the spice because that is what stands out to you. They may dislike the texture.",
+          "Ask, “What stood out to you?” Let them describe it in their own words."
+        ],
+        [
+          "The helpful interruption",
+          "You finish a friend’s sentence to show you understand. They stop talking.",
+          "Your intention was connection. The effect may have been different. A pause alone cannot settle it.",
+          "Try, “I just jumped in. What were you going to say?” Then wait."
+        ],
+        [
+          "A hard day for both of you",
+          "You feel insecure after a setback. You still call a friend who is grieving and listen carefully.",
+          "Feeling unsure of your own value can coexist with loving behavior. Self-respect can help with limits, too.",
+          "Ask, “Would company help?” Be honest about how much time and energy you have."
+        ],
+        [
+          "Explain it to a friend",
+          "You want to say, “I know exactly how you feel. The same thing happened to me.”",
+          "A personal story can build trust, or it can take over the conversation.",
+          "Try, “Something similar happened to me, but I’m curious what it was like for you.” Leave room for a different answer."
+        ]
+      ],
+      "steps": [
+        "Choose a small belief about yourself that you could observe. For instance, “I ask before giving advice.”",
+        "Before your next conversation, predict what you will do. Afterwards, write down the first thing you actually said.",
+        "If the person is willing, ask one open question. “What was helpful? What did I miss?” A specific example is easier to learn from than a label.",
+        "Look for one exception to your first theory. Then update it with a narrower claim. “When I’m excited to help, I sometimes offer solutions too early.”",
+        "Practice saying the insight in twenty seconds. Give the example, what you learned and one thing you will try differently."
+      ],
+      "question": "A friend declines an invitation. You often decline invitations when you feel left out. Which reply gives you the best chance of learning what your friend wants?",
+      "options": [
+        "“I know you feel excluded. I do that too.”",
+        "“I’ll wait until I understand myself completely before I ask.”",
+        "“I’m sure you would feel better if I kept inviting you.”",
+        "“No pressure. Would you like another date, or would you rather leave it for now?”"
+      ],
+      "answer": 3,
+      "explain": "The last reply leaves the person free to correct your guess and state a preference. You can respect their answer even if they do not want to share the reason. Your own history can guide a question without supplying their answer.",
+      "reflect": "When have you been right about what someone felt but wrong about what they needed? Write the question you wish you had asked. What answer would have surprised you?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29620401/",
+      "sourceName": "Eyal, Steffel & Epley (2018) · Twenty-five experiments on understanding other minds",
+      "sources": [
+        [
+          "Wilson & Dunn (2004) · What introspection can and cannot tell us",
+          "https://pubmed.ncbi.nlm.nih.gov/14744224/"
+        ],
+        [
+          "Harris & Orth (2020) · Self-esteem and relationships over time",
+          "https://pubmed.ncbi.nlm.nih.gov/31556680/"
+        ]
+      ],
+      "note": "Nobody owes you a personal explanation. A person can decline a question, change their mind or be unsure. You can respect what they say and pay attention to repeated behavior. Knowing yourself is a continuing practice, with no entrance exam for love."
+    },
+    {
+      "id": "five-minutes-alone",
+      "cat": "Psychology",
+      "title": "Five minutes alone. Am I reflecting or spiraling?",
+      "summary": "Try a short, optional check-in. Learn how chosen solitude, loneliness and isolation differ, and how to notice when reflection turns into rumination.",
+      "time": "6 min + practice",
+      "theory": "There are two questions worth separating. What happens to your level of energy when you spend time alone? And what happens to the quality of your thinking? Across four studies, Thuy-vy Nguyen and colleagues found that solitude could turn down intense states, including both stress and excitement. Having a choice mattered. Feeling quieter does not automatically mean you have understood yourself better. To study the second question, notice what you do with that quiet.",
+      "simple": "Maya puts her phone away. One night she notices that waiting outside made her feel unimportant, and decides to confirm plans next time. Another night she sits in the same chair repeating, “What’s wrong with me?” The room is equally quiet. Her questions take her in different directions.",
+      "points": [
+        [
+          "Solitude",
+          "Time by yourself can be chosen and enjoyable. In a 21-day diary study of 178 adults, more time alone went with less stress but also more loneliness on some days. Choice helped explain the differences. The researchers found no single amount of alone time that worked best for everyone."
+        ],
+        [
+          "Social isolation",
+          "You have limited contact, relationships or support. Taking a short break with someone available to call is different from having no one to turn to. A day or two away from people is not a requirement for self-knowledge."
+        ],
+        [
+          "Loneliness",
+          "This is the felt gap between the connection you want and the connection you have. You can feel lonely in a crowded room or content with a book by yourself. Ask what kind of contact you miss, if any."
+        ],
+        [
+          "Attention",
+          "Even an unanswered phone notification disrupted performance in a laboratory attention task. Reducing interruptions can help you experiment with focus. That result does not mean concentration is impossible with noise, or that darkness and total silence are necessary."
+        ],
+        [
+          "Self-reflection",
+          "You turn toward an experience with curiosity. “What happened right before I went quiet?” gives you something specific to observe. Sometimes noticing a feeling is enough. You do not have to find a solution."
+        ],
+        [
+          "Rumination",
+          "You circle a painful issue without learning much more. Research on repetitive thought suggests that the content, situation and level of detail matter. “Why am I always like this?” can become “What did I need in that moment?” If the loop continues, you can stop."
+        ],
+        [
+          "Trauma",
+          "The word has a more specific meaning than an ordinary struggle. In a widely used public health definition, a harmful or threatening experience has lasting negative effects on a person’s functioning or well-being. People respond differently. Everyone can face difficulties without everyone having the same history or needing a trauma label."
+        ]
+      ],
+      "example": "A phone says “No new messages.” That is an observation. “Nobody cares about me” is a conclusion. “I feel lonely and I would like company” identifies something you could respond to. A moment of honest reflection might lead you to call someone.",
+      "scenario": "After talking with Jules, Maya notices that she keeps rehearsing the argument even though they agreed on a plan. She asks, “What is still bothering me?” She realizes she was embarrassed to stand outside alone. She had never said that part out loud. She writes it down and goes back to her evening. It is okay if the feeling stays for a while.",
+      "cases": [
+        [
+          "Quiet feels good",
+          "You close a few tabs, sit by a window and notice how tired you are.",
+          "Your discovery can be simple. You might need rest more than another hour of analysis.",
+          "Choose one kind response, even if that is going to bed."
+        ],
+        [
+          "Quiet feels too loud",
+          "A silent room makes it harder to stay present.",
+          "You can change the setting. Perfect silence is not the goal of the exercise.",
+          "Keep the light on, try a familiar background sound or take a short walk. Stop if it feels worse."
+        ],
+        [
+          "The same question again",
+          "You replay one sentence, looking for proof that you ruin everything.",
+          "A broad verdict about yourself can hide the specific thing you want to change.",
+          "Try, “What did I say? What part could I repair?” If you are stuck, take a break or talk it over with someone you trust."
+        ],
+        [
+          "Explain it to a friend",
+          "A friend says they need to disappear for two days to figure themselves out.",
+          "They may want privacy, rest or support. You cannot tell which from that sentence alone.",
+          "Ask, “Would you like some space, a check-in later, or company while you think?” Respect their answer."
+        ]
+      ],
+      "steps": [
+        "Minute one. Settle somewhere comfortable. Keep your eyes open if you like. Notice one sound or something you can see.",
+        "Minute two. Pick a small moment from today. Describe what happened in one sentence.",
+        "Minute three. What feeling or sensation do you notice? “I’m unsure” is a valid answer.",
+        "Minute four. What meaning did you give the moment? Is there another possibility, or something you still need to ask?",
+        "Minute five. Choose what you need next. You can rest, write one line, reach out or leave the question open. End early whenever you want."
+      ],
+      "question": "After two minutes alone, you notice you keep repeating “Why do I mess everything up?” and feel worse. What is a useful next move?",
+      "options": [
+        "Switch to one specific question about what happened, or end the exercise and reconnect.",
+        "Keep going for the full five minutes even if you feel overwhelmed.",
+        "Assume the first explanation you found must be true.",
+        "Avoid other people until you have found every answer."
+      ],
+      "answer": 0,
+      "explain": "The question has turned a particular event into a judgment about your whole self. Bringing it back to one moment can make it easier to examine. Stopping or seeking company is also a reasonable choice.",
+      "reflect": "After the pause, are you clearer, calmer, more stuck or about the same? Which part helped or got in the way? Next time, would you prefer quiet, a little sound, movement or a conversation?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38052821/",
+      "sourceName": "Weinstein and colleagues (2023) · Daily solitude and social time in 178 adults",
+      "sources": [
+        [
+          "Nguyen, Ryan & Deci (2018) · Solitude and emotional intensity",
+          "https://pubmed.ncbi.nlm.nih.gov/29072531/"
+        ],
+        [
+          "Watkins (2008) · Helpful and unhelpful repetitive thinking",
+          "https://pubmed.ncbi.nlm.nih.gov/18298268/"
+        ],
+        [
+          "Stothart, Mitchum & Yehnert (2015) · Phone notifications and attention",
+          "https://pubmed.ncbi.nlm.nih.gov/26121498/"
+        ],
+        [
+          "CDC · Social isolation and loneliness",
+          "https://www.cdc.gov/social-connectedness/risk-factors/index.html"
+        ],
+        [
+          "SAMHSA · What trauma means and why responses differ",
+          "https://www.samhsa.gov/mental-health/trauma-violence"
+        ]
+      ],
+      "note": "Five minutes is a suggested experiment. It is not a proven dose or a test of willpower. Stay with everyday experiences. If quiet brings up distress, you can stop, orient yourself to the room and reach out for support. You never have to revisit painful memories alone."
     }
   ],
   "terms": [
@@ -4586,6 +4904,102 @@ window.JOURNAL = {
       "Vocabulary",
       "Research that explores experiences and meanings, often through interviews or observations.",
       "Researchers interview people about social treatment at work."
+    ],
+    [
+      "Expressive suppression",
+      "Psychology",
+      "Holding back outward signs of an emotion you already feel.",
+      "You keep your voice even during a tense meeting while still feeling frustrated."
+    ],
+    [
+      "Cognitive reappraisal",
+      "Psychology",
+      "Changing how you interpret an event in a way that can change how you feel.",
+      "A quiet reply could mean someone is busy. You wait for more information before assuming rejection."
+    ],
+    [
+      "Affect labeling",
+      "Psychology",
+      "Putting the feeling you notice into words.",
+      "You move from “I feel off” to “I feel hurt and a little embarrassed.”"
+    ],
+    [
+      "Stress reactivity",
+      "Psychology",
+      "The change in your response when you encounter a challenge, often measured against a resting level.",
+      "Researchers compare heart rate at rest with heart rate during a difficult task."
+    ],
+    [
+      "Chronic stress",
+      "Psychology",
+      "Stress that persists over an extended period.",
+      "Months of uncertain work hours leave someone worrying about how to plan each week."
+    ],
+    [
+      "Venting",
+      "Psychology",
+      "Giving voice or action to a strong feeling, often in the hope of relief.",
+      "You repeat an angry story to blow off steam, then notice whether you feel calmer or more worked up."
+    ],
+    [
+      "Introspection",
+      "Psychology",
+      "Looking inward at your own thoughts, feelings or experiences.",
+      "You notice an urge to defend yourself before you have heard the whole question."
+    ],
+    [
+      "Self-observation",
+      "Psychology",
+      "Watching what you actually do and when you do it.",
+      "You count how often you give advice before someone asks."
+    ],
+    [
+      "Assumed similarity",
+      "Psychology",
+      "The tendency to rely on your own characteristics or preferences when judging someone else.",
+      "You like company when you are sad, so you assume your friend wants visitors too."
+    ],
+    [
+      "Perspective getting",
+      "Psychology",
+      "Learning how someone sees a situation by asking them and listening to their account.",
+      "You ask your friend which part of the conversation bothered them, then check that you heard them correctly."
+    ],
+    [
+      "Solitude",
+      "Psychology",
+      "Time spent by yourself. How it feels can depend in part on whether you chose it.",
+      "After a busy shift, you enjoy eating dinner alone before calling a friend."
+    ],
+    [
+      "Social isolation",
+      "Psychology",
+      "A lack of social contact, relationships or available support.",
+      "Someone moves to a new city and has few people they can reach for help."
+    ],
+    [
+      "Loneliness",
+      "Psychology",
+      "Feeling that the connection you have falls short of the connection you want.",
+      "You attend a party and still wish you had someone there you could talk to honestly."
+    ],
+    [
+      "Attention",
+      "Psychology",
+      "Directing mental resources toward some information while other information receives less processing.",
+      "You focus on a friend’s story while voices from a nearby table fade into the background."
+    ],
+    [
+      "Self-reflection",
+      "Psychology",
+      "Deliberately considering an experience, feeling or action to understand it better.",
+      "You think back to the moment you stopped participating and notice what changed."
+    ],
+    [
+      "Trauma",
+      "Psychology",
+      "In the public health definition used here, a response to harmful or threatening experiences with lasting adverse effects on functioning or well-being.",
+      "After a frightening event, a person may experience lasting difficulty feeling safe or managing daily activities."
     ]
   ]
 };

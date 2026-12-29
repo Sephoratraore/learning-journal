@@ -3342,6 +3342,121 @@ window.JOURNAL = {
         ]
       ],
       "note": "Five minutes is a suggested experiment. It is not a proven dose or a test of willpower. Stay with everyday experiences. If quiet brings up distress, you can stop, orient yourself to the room and reach out for support. You never have to revisit painful memories alone."
+    },
+    {
+      "id": "mutual-gaze-intimacy",
+      "cat": "Psychology",
+      "title": "The intimacy of eye contact: seeing and being seen",
+      "summary": "Why a few seconds of mutual gaze can feel surprisingly personal, what research actually shows, and how to explore the feeling without assuming you can read someone’s mind.",
+      "time": "7 min",
+      "theory": "Eye contact is a form of nonverbal communication. It tells us where another person’s attention is directed. When both people look toward each other’s eyes, it is called mutual gaze. In experiments by Myllyneva and Hietanen (2015), eye contact produced stronger physical and brain responses when participants believed that another person could see them. In later research, Hietanen, Peltola and Hietanen (2020) found similar bodily arousal in live interaction and genuine two-way video calls, rather than merely watching a recording. The experience of seeing and being seen matters. This can help explain why eye contact feels different from looking at a photograph. It does not demonstrate that we can directly access another person’s thoughts or emotions.",
+      "simple": "Imagine you are talking with someone and, for a moment, both of you stop looking around. Your attention settles on each other. Suddenly, you are aware of them and aware that they are looking back at you. It can feel like the distance between you has shrunk, even though neither person has said anything personal. That feeling can be intimate without being romantic. You might call it a moment of mutual presence.",
+      "points": [
+        [
+          "Mutual gaze",
+          "Two people direct their eyes toward each other at the same time. Ordinary eye contact is often brief and intermittent. It does not need to be prolonged to be meaningful."
+        ],
+        [
+          "Nonverbal communication",
+          "Information shared without words, including gaze, facial expression, tone, posture and gestures. These provide clues about attention or emotion, but clues are not proof."
+        ],
+        [
+          "Autonomic arousal",
+          "A change in bodily alertness, such as sweating or changes in heart rate. A lab study found stronger skin conductance responses to direct gaze than to looking away. Alertness alone cannot tell us whether a person is excited, nervous, attracted or uncomfortable."
+        ],
+        [
+          "Self-awareness",
+          "Being aware of your own thoughts, feelings, body or behavior. In a 2014 experiment, participants who viewed a direct gaze were better at rating the strength of their reactions to emotional pictures. The researchers suggested that gaze can increase attention to one's own experience."
+        ],
+        [
+          "Perceived closeness",
+          "The subjective sense that another person feels near or connected to you. An implicit association experiment found a relationship between direct gaze and perceived social closeness. That is a cue, not a measure of the actual relationship."
+        ],
+        [
+          "Emotional intimacy",
+          "A feeling of being known, understood or safe enough to share your inner experience. A brief gaze can feel personal, but deeper intimacy usually develops through reciprocal communication, trust and respect over time."
+        ],
+        [
+          "Gaze aversion",
+          "Looking away during an interaction. It may help someone think, manage stimulation or follow a cultural norm. In a 2013 study comparing Finnish and Japanese participants, judgments of the same kind of direct gaze differed. There is no universal rule that looking away means dishonesty, dislike or intimidation."
+        ]
+      ],
+      "example": "A colleague looks directly at you while listening. You feel a warm sense of connection. The observation is that they looked at you. Your experience is warmth. The interpretation might be that you felt understood. What the colleague actually felt remains unknown unless they communicate it.",
+      "scenario": "Two strangers meet while waiting for a train. Their eyes meet briefly, and one feels unusually aware of the other person. Perhaps they felt recognized, curious, exposed or attracted. The other person might simply have noticed movement. Both people can experience the same encounter differently. A powerful feeling does not establish a mutual bond.",
+      "cases": [
+        [
+          "A moment of connection",
+          "During a conversation with a friend, eye contact makes you feel heard.",
+          "Being listened to can feel intimate. Gaze is one part of the interaction.",
+          "Notice the person's words and actions alongside their gaze."
+        ],
+        [
+          "A glance from a stranger",
+          "Someone meets your gaze and the moment stays with you.",
+          "A short moment may capture your attention without revealing what they felt.",
+          "Enjoy the experience without building a story about their intentions."
+        ],
+        [
+          "Someone looks away",
+          "A coworker breaks eye contact when you ask a question.",
+          "They may be thinking, uncomfortable, distracted, or more comfortable looking elsewhere.",
+          "Give them room and focus on what they actually say."
+        ],
+        [
+          "Eye contact feels intense",
+          "You feel suddenly exposed, even with someone you trust.",
+          "The sensation can reflect self-awareness and bodily alertness. It does not automatically mean you are in danger.",
+          "Look away whenever you want. You can reconnect naturally rather than forcing eye contact."
+        ],
+        [
+          "Romantic uncertainty",
+          "You interpret sustained eye contact as romantic interest.",
+          "It is one possible interpretation, not evidence of attraction or permission.",
+          "Respect their boundaries and use clear, mutual communication."
+        ]
+      ],
+      "steps": [
+        "Notice what actually happened: we looked at each other briefly, for example.",
+        "Name your own experience without judging it: warmth, curiosity, calm, tension or vulnerability.",
+        "Separate your sensation from your interpretation about the other person.",
+        "Consider the setting, their words, earlier behavior and possible differences in culture or comfort.",
+        "When it is appropriate, ask a respectful question or give the connection time. Never pressure someone to hold eye contact."
+      ],
+      "question": "Someone holds your gaze and you feel a sudden sense of intimacy. What is the most justified conclusion?",
+      "options": [
+        "They must feel exactly what you feel.",
+        "Their gaze has proved they are honest.",
+        "The feeling is real for you; their intentions remain uncertain.",
+        "Anyone who looks away is afraid of you."
+      ],
+      "answer": 2,
+      "explain": "You can trust that you experienced a feeling without treating it as evidence of what another person experienced. Mutual gaze can increase attention and sometimes a sense of closeness, but context and communication matter.",
+      "reflect": "Think of an ordinary encounter when eye contact felt easy or intense. What did you observe? What did you feel in your body? What story did you tell yourself about the other person? What other explanations could fit? What would help you feel comfortable while respecting their comfort?",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0010027714001954",
+      "sourceName": "Myllyneva & Hietanen (2015) · Eye contact and the experience of being seen",
+      "sources": [
+        [
+          "Hietanen, Peltola & Hietanen (2020) · Eye contact in live interactions and video calls",
+          "https://pubmed.ncbi.nlm.nih.gov/32320067/"
+        ],
+        [
+          "Helminen, Kaasinen & Hietanen (2011) · Eye contact and bodily arousal",
+          "https://pubmed.ncbi.nlm.nih.gov/21782881/"
+        ],
+        [
+          "Eye contact elicits bodily self-awareness in human adults (2014)",
+          "https://pubmed.ncbi.nlm.nih.gov/25014360/"
+        ],
+        [
+          "Implicit perceptions of closeness from direct eye gaze (2019)",
+          "https://pubmed.ncbi.nlm.nih.gov/30666227/"
+        ],
+        [
+          "Akechi and colleagues (2013) · Cultural differences in eye contact",
+          "https://doi.org/10.1371/journal.pone.0059312"
+        ]
+      ],
+      "note": "These studies report group-level effects under specific conditions; they cannot establish why any one person feels a particular sensation. The idea of eyes as windows to the soul is a poetic or spiritual metaphor, not evidence of mind reading. Eye contact is optional and people vary in their preferences. Respect personal space, consent and cultural differences."
     }
   ],
   "terms": [
@@ -5000,6 +5115,42 @@ window.JOURNAL = {
       "Psychology",
       "In the public health definition used here, a response to harmful or threatening experiences with lasting adverse effects on functioning or well-being.",
       "After a frightening event, a person may experience lasting difficulty feeling safe or managing daily activities."
+    ],
+    [
+      "Mutual gaze",
+      "Psychology",
+      "When two people look toward each other's eyes at the same time.",
+      "Two friends exchange a brief look when they understand the same joke."
+    ],
+    [
+      "Nonverbal communication",
+      "Psychology",
+      "Sharing information through cues such as gaze, tone, facial movements or posture rather than words alone.",
+      "A listener nods to show attention, but the speaker checks whether they understood."
+    ],
+    [
+      "Autonomic arousal",
+      "Psychology",
+      "A change in bodily alertness involving processes you do not consciously control, such as heart rate and sweating.",
+      "Your heart rate changes when someone unexpectedly addresses you."
+    ],
+    [
+      "Perceived closeness",
+      "Psychology",
+      "Your subjective feeling of connection or nearness to another person.",
+      "A good conversation makes a new acquaintance feel familiar."
+    ],
+    [
+      "Emotional intimacy",
+      "Psychology",
+      "A feeling of connection in which people experience being understood, known or able to share feelings.",
+      "Two friends can talk honestly without fear of ridicule."
+    ],
+    [
+      "Gaze aversion",
+      "Psychology",
+      "Looking away from another person's eyes or face.",
+      "A student looks aside briefly to concentrate on an answer."
     ]
   ]
 };

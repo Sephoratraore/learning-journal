@@ -2658,6 +2658,200 @@ window.JOURNAL = {
         ]
       ],
       "note": "This is a philosophical exploration and general educational reflection, not individualized financial advice or a claim that money is unimportant. Real freedom depends on resources, safety, rights, health, opportunity and the ability to choose. There is nothing wrong with wanting wealth or enjoying the process of building it."
+    },
+    {
+      "id": "taste-perception",
+      "cat": "Neuroscience",
+      "title": "Same food, different experience: taste and subjective perception",
+      "summary": "Two people take a bite from the same plate. One loves it; the other cannot stand it. Explore what taste buds really do, how the brain builds flavor, why preferences differ, and what this teaches us about understanding other people.",
+      "time": "18 min",
+      "theory": "Sensory neuroscience studies how physical and chemical signals become experiences. Food releases compounds that stimulate taste receptor cells in the mouth. At the same time, aroma reaches smell receptors, while other sensory pathways report texture, temperature and irritation. The brain combines these signals with attention, memories, learned associations and expectations. This is multisensory perception: flavor is more than the information coming from the tongue. Psychologists distinguish bottom-up processing (information arriving from the senses) from top-down processing (knowledge and expectations shaping interpretation). Individual biology, learning and context can each affect what we detect, how intense it feels and whether we enjoy it. These are related but distinct questions. A person can detect bitterness strongly and still enjoy bitter foods. The same food can produce genuinely different experiences without requiring us to assume anyone is lying or has abnormal taste buds.",
+      "simple": "Imagine two friends sharing one bowl of soup. One says, 'This is delicious!' The other says, 'It tastes awful.' They ate the same recipe, but their experience is not necessarily the same. Think of taste buds as tiny sensors, the nose as an aroma detector, and the brain as the place where the signals come together. One friend may detect a bitter ingredient more strongly; the other may associate that familiar aroma with comforting family meals. Both are possible, and both can occur together. Their judgments of liking are personal. The recipe, ingredients and amount of salt are facts that can be checked. This is why you can respect another person's experience without automatically accepting every factual claim they make.",
+      "points": [
+        [
+          "Taste buds",
+          "Small collections of sensory cells, mainly found in structures on the tongue but also elsewhere in the mouth and throat. These cells respond to chemicals in food and relay information through sensory nerves. The little bumps you see on the tongue are papillae; not every bump contains a taste bud."
+        ],
+        [
+          "Five established basic tastes",
+          "Sweet (such as sugar), sour (like lemon juice), salty (salt), bitter (some compounds in bitter greens), and umami (savory compounds, including glutamate). Different taste qualities can be detected across regions of the tongue that contain taste buds, not in five exclusive tongue zones."
+        ],
+        [
+          "Gustation",
+          "The scientific name for the sense of taste. Food molecules interact with receptor cells. Depending on the taste, different cellular mechanisms are involved; the cells signal through nerves, and the brain processes that information. Your tongue does not decide on its own that something is delicious."
+        ],
+        [
+          "Olfaction",
+          "The sense of smell. Chewing releases airborne molecules that travel from the mouth toward the nasal cavity (retronasal smell). Many differences between foods, like apple and pear, depend on aroma as well as taste. A stuffy nose can reduce the richness of flavor even when basic tastes remain detectable."
+        ],
+        [
+          "Flavor",
+          "Your combined experience of food's taste, aroma and other mouth sensations. Flavor is not just the five basic tastes. The creaminess of soup, crispness of an apple, and temperature of tea can all influence how pleasing they seem."
+        ],
+        [
+          "Chemesthesis",
+          "Chemical-triggered sensations such as chili heat, mint cooling and the tingle of carbonation. These involve separate sensory pathways, rather than a sixth conventional basic taste called spicy. Someone can enjoy chili's heat even if another person finds the same intensity uncomfortable."
+        ],
+        [
+          "Sensation versus perception",
+          "Sensation is detecting physical or chemical signals; perception is how the nervous system organizes and interprets those signals. A person detects a bitter compound, recognizes the flavor as coffee, and then decides how much they like it. These are not identical processes."
+        ],
+        [
+          "Genetic variation",
+          "Inherited differences can affect some taste receptors. In a study of 911 young adults, different variants of the TAS2R38 bitter receptor gene were associated with different ratings of PTC bitterness. Another experiment found that variants explain only part of the variation in perception of goitrin, a bitter compound in certain vegetables. Genetics can contribute to differences; it does not determine everyone's complete food preferences."
+        ],
+        [
+          "Sensitivity and liking are different",
+          "A detection threshold asks how little of a compound someone can notice. Intensity asks how strong it seems once detected. Liking asks whether the experience feels pleasant. Two people may agree that a drink is bitter but disagree on whether the bitterness is enjoyable."
+        ],
+        [
+          "Bottom-up processing",
+          "Sensory information moves from the food to sensory receptors and through neural pathways toward the brain. For example, sugar activates sweet-sensitive cells and a crunch activates mechanical senses. The incoming evidence constrains what we experience."
+        ],
+        [
+          "Top-down processing",
+          "Prior knowledge, expectations and attention can influence perception. Okamoto and colleagues (2009) gave participants taste mixtures identified either by food names or by numbers. Meaningful, fitting labels affected familiarity and liking, and some intensity ratings. Expectations can shape reports and sometimes perception itself; they cannot change the food's chemical ingredients."
+        ],
+        [
+          "Associative learning",
+          "The brain can link a taste or smell with an experience. A particular home-cooked dish may become linked with warm memories, while a food eaten before an episode of illness may acquire an unpleasant association. A learned response does not mean the food has objectively become good or bad."
+        ],
+        [
+          "Familiarity and acquired tastes",
+          "Some preferences change with time. In a controlled study, repeated chances to taste unfamiliar sweet red pepper increased children's liking and intake. Repeated exposure may help a food feel familiar, though no one needs to force themselves to like a food and not every preference changes."
+        ],
+        [
+          "Culture and social learning",
+          "Families and communities teach people which ingredients, preparations and meals are familiar or meaningful. This influences preferences alongside biology. Cultural background does not determine what every member of a group likes."
+        ],
+        [
+          "Context and internal state",
+          "Hunger, fullness, distraction, temperature, expectations and temporary changes in smell can make the same person experience a meal differently at different times. A single tasting is not a complete picture of someone's preferences."
+        ],
+        [
+          "Subjective perception",
+          "A person's experienced point of view. 'I find this unpleasant' describes an experience; 'everyone must find it unpleasant' makes a claim about other people that requires evidence. Subjective does not mean fake, irrational or unimportant."
+        ],
+        [
+          "Hedonic judgment",
+          "An evaluation of how pleasurable or unpleasant something feels. 'Tastes delicious' is about liking; 'contains two teaspoons of salt' describes a measurable property. A review can honestly express enjoyment without proving that everyone will enjoy it."
+        ],
+        [
+          "Perspective-taking",
+          "Trying to understand how another person might experience a situation rather than assuming they experience it the way you do. Ask, listen and check your interpretation; you cannot infer their genes, motives or past experiences just from their reaction."
+        ],
+        [
+          "Objective evidence versus interpretation",
+          "Distinguish what happened, what a person felt, and the conclusion they drew. People may disagree about taste in a completely harmless way. When a claim concerns measurable facts, safety or another person's actions, evidence still matters. Differing perspectives do not make all claims equally accurate."
+        ]
+      ],
+      "example": "Consider two people tasting the very same piece of dark chocolate, served at the same temperature. Both recognize sweetness, bitterness and cocoa aroma. One describes the bitterness as pleasant and complex, while the other calls it overwhelming. There are several explanations: sensory sensitivity might differ, one might be familiar with dark chocolate, one might prefer sweeter foods, or both may detect the bitterness similarly but value it differently. We cannot tell which explanation is true simply by hearing their opinions. A careful scientist would ask each to rate bitterness separately from enjoyment and compare repeated observations.",
+      "scenario": "Two people hear rain tapping against a window. One hears something peaceful; the other finds it irritating. The sound is not required to have changed. The first person may associate rain with comfort; the second may associate it with disrupted sleep or an unpleasant commute. Their hearing, attention and current needs may also differ. This is a useful analogy for perceptual and emotional differences, rather than proof of a single brain mechanism behind every disagreement.",
+      "cases": [
+        [
+          "The shared plate",
+          "Two friends sample the same dish; one finds it too bitter and one loves it.",
+          "Sensory intensity and preference are separate; inherited sensitivity, learning and context might contribute. We cannot diagnose the cause from one bite.",
+          "Ask what they notice: bitterness, smell, texture, heat or simply not liking the combination. Accept their description without insisting their experience is wrong."
+        ],
+        [
+          "The blocked nose",
+          "A familiar fruit tastes less distinctive when you have a stuffy nose.",
+          "Aroma contributes substantially to flavor, but basic taste sensations may still be present.",
+          "Notice which qualities remain detectable and which aromas seem weaker. A persistent or sudden unexplained change deserves medical advice, not a conclusion from this lesson."
+        ],
+        [
+          "Love of spicy dishes",
+          "One friend enjoys the heat of chili sauce and another needs a milder version.",
+          "Chili's burn is chemesthesis; liking that feeling is a separate judgment. Different tolerance and learning can play roles.",
+          "Ask how much heat each person wants. Offer a mild alternative without making anyone prove their toughness."
+        ],
+        [
+          "The brand label",
+          "A person anticipates that a familiar branded snack will taste better than an unbranded sample.",
+          "Prior expectations can shape ratings. They may also be right that recipes differ, so compare rather than assume.",
+          "If both agree, serve equal samples of the same familiar food at the same temperature without labels. Ask for ratings before revealing the identical source."
+        ],
+        [
+          "A texture you cannot stand",
+          "One person likes soft mushrooms; another dislikes their texture even though the flavor seems fine.",
+          "Mouthfeel can drive liking independently of basic taste. Disliking the soft texture is not proof of defective taste buds.",
+          "Ask whether a different preparation changes the experience. Respect a no; no one owes another person a taste test."
+        ],
+        [
+          "Rain and a quiet evening",
+          "One listener feels relaxed by a repetitive sound; another feels distracted.",
+          "The same physical stimulus can be interpreted differently depending on sensitivity, memory, attention and circumstances.",
+          "Find a solution that respects both experiences, such as adjusting sound volume or choosing separate spaces."
+        ],
+        [
+          "A delayed text",
+          "Two friends see a message that received no reply for several hours. One thinks the sender is busy; another feels rejected.",
+          "The observed delay is a fact. Rejection is one possible explanation, not a proven intention. Past experiences and expectations may influence the interpretation.",
+          "Separate the fact from the feeling and hypothesis. Ask calmly if clarification is useful. Evaluate repeated behavior rather than assuming a motive."
+        ],
+        [
+          "The product review",
+          "Two customers describe the same moisturizer as luxurious and too heavy, respectively.",
+          "Texture preference and skin feel can differ. Reviews reveal experiences, not universal outcomes or proof of a product's medical effects.",
+          "Ask which texture, skin feel and conditions matter to each customer. Test with willing users and describe actual results honestly."
+        ],
+        [
+          "An objective claim",
+          "Two diners disagree about whether a dish contains peanuts. One says it tastes like peanuts; the other cannot detect any.",
+          "Unlike liking, ingredient presence is a checkable fact. Not tasting an allergen does not prove its absence.",
+          "Check the ingredient list or ask the preparer. Do not taste-test for allergens or assume safety from someone else's perception."
+        ]
+      ],
+      "steps": [
+        "Practice the three-layer method: identify the stimulus (what is present), the perception (what you notice), and the judgment (what you think or feel about it). Example: dark chocolate → bitter sensation → I enjoy it.",
+        "Try a small observation with a consenting friend using a familiar, safe, ordinary food both can eat. Use equal portions from the same batch and serve them at the same temperature. Avoid allergens, unsafe foods, or anything either person does not want to eat.",
+        "Independently rate sweetness, bitterness, saltiness, sourness, savory taste, aroma, texture and overall enjoyment from 0 to 5. Zero means absent, and five means very strong for intensity or very enjoyable for liking. Record 'not applicable' when appropriate. Share ratings only afterward to reduce influence.",
+        "Compare the two profiles. Do you notice similar intensity but different enjoyment, or different intensity too? Neither result alone reveals genes or personality. Repeat on another day if both people want to, and notice changes in context.",
+        "Choose a harmless nonfood example, such as a song or a rainy evening. Describe the experience using 'I notice' and 'I feel' instead of declaring it universally good or bad. Invite someone to describe their experience without correcting them.",
+        "When a disagreement is about behavior or meaning, write three separate lines: what I observed, how it made me feel, and the interpretation I am considering. List another plausible explanation and what information would distinguish them.",
+        "Ask whether the disagreement is mainly about preference, an experience, or a measurable factual claim. Respect a subjective preference; investigate a factual claim using evidence. You can acknowledge someone's feeling without endorsing a mistaken conclusion.",
+        "Teach it back: explain why two people eating the same food can genuinely disagree, why taste buds are only part of the explanation, and why this doesn't mean facts stop existing."
+      ],
+      "question": "Two people eat the same dark chocolate. Both describe it as equally bitter, but only one likes it. What can you reasonably conclude?",
+      "options": [
+        "One of them must have damaged taste buds.",
+        "The person who enjoys it must detect less bitterness.",
+        "They may perceive similar bitterness but differ in how pleasant they find it.",
+        "Chocolate has no objective chemical properties because taste is personal."
+      ],
+      "answer": 2,
+      "explain": "The two people agree about perceived bitterness, but differ in enjoyment. That illustrates the distinction between sensory intensity and hedonic judgment. Other factors may be involved, but those reports alone do not establish a biological cause.",
+      "reflect": "Think of something you enjoy that someone else dislikes: a food, a texture, a kind of music or a quiet rainy night. What is the shared stimulus? What does each person experience? What could be different about their biology, learning, context or preferences? Which explanation is only a hypothesis? How can you respect their experience while checking facts where facts matter?",
+      "source": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "sourceName": "NIH / NIDCD • How taste and flavor work",
+      "sources": [
+        [
+          "TAS2R38 genotypes and PTC bitterness • study of 911 young adults (2010)",
+          "https://pubmed.ncbi.nlm.nih.gov/20484932/"
+        ],
+        [
+          "Genetics and bitter taste responses to goitrin • experimental study (2010)",
+          "https://pubmed.ncbi.nlm.nih.gov/20551074/"
+        ],
+        [
+          "Okamoto et al. • Food-name labels and taste perception (2009)",
+          "https://pubmed.ncbi.nlm.nih.gov/19091697/"
+        ],
+        [
+          "Woods et al. • Expected sweetness and taste cortex (2011)",
+          "https://pubmed.ncbi.nlm.nih.gov/21512419/"
+        ],
+        [
+          "Wardle et al. • Repeated exposure and unfamiliar vegetable acceptance (2003)",
+          "https://pubmed.ncbi.nlm.nih.gov/12571670/"
+        ],
+        [
+          "OpenStax Psychology 2e • Sensation versus perception",
+          "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception"
+        ]
+      ],
+      "note": "This lesson uses ordinary examples to distinguish sensory signals, perception and preference. It is not a diagnosis of taste disorders, a genetic test, or a claim that all human disagreement arises from sensory biology. Personal experience matters, but factual claims still require evidence."
     }
   ],
   "terms": [
@@ -4034,6 +4228,108 @@ window.JOURNAL = {
       "Vocabulary",
       "Having enough to meet a particular need or standard.",
       "You determine which resources are enough for a stable and meaningful life."
+    ],
+    [
+      "Gustation",
+      "Neuroscience",
+      "The sense of taste.",
+      "Your taste receptors respond to dissolved substances in soup."
+    ],
+    [
+      "Olfaction",
+      "Neuroscience",
+      "The sense of smell.",
+      "The aroma of an orange helps you recognize its flavor."
+    ],
+    [
+      "Taste buds",
+      "Neuroscience",
+      "Groups of cells that detect chemicals involved in basic taste.",
+      "Taste buds respond to sweet, sour, salty, bitter and umami signals."
+    ],
+    [
+      "Umami",
+      "Neuroscience",
+      "A savory basic taste, associated with glutamate and related signaling compounds.",
+      "Broth and mushrooms can have a savory umami taste."
+    ],
+    [
+      "Retronasal smell",
+      "Neuroscience",
+      "Aroma reaching smell receptors from the mouth through the passage toward the nose.",
+      "Chewing a strawberry releases aromas that help create its flavor."
+    ],
+    [
+      "Chemesthesis",
+      "Neuroscience",
+      "Chemical sensations such as heat from chili or cooling from mint.",
+      "Mint may feel cool even when its temperature has not changed."
+    ],
+    [
+      "Flavor",
+      "Neuroscience",
+      "Combined perception of taste, aroma and other food sensations.",
+      "A crisp apple has sweetness, aroma and a distinctive mouthfeel."
+    ],
+    [
+      "Sensation",
+      "Psychology",
+      "Detection of physical or chemical signals by sensory receptors.",
+      "You detect the sound of rain hitting a window."
+    ],
+    [
+      "Subjective perception",
+      "Psychology",
+      "How an individual experiences and interprets sensory information.",
+      "One listener enjoys rain while another finds it distracting."
+    ],
+    [
+      "Bottom-up processing",
+      "Psychology",
+      "Processing driven by incoming sensory information.",
+      "You recognize a sour sensation when tasting lemon."
+    ],
+    [
+      "Top-down processing",
+      "Psychology",
+      "Processing shaped by prior knowledge, expectations and attention.",
+      "Knowing the label on a food may influence your experience of it."
+    ],
+    [
+      "Detection threshold",
+      "Neuroscience",
+      "The smallest amount of a stimulus a person can detect under particular conditions.",
+      "Two people may notice dilute bitterness at different concentrations."
+    ],
+    [
+      "Hedonic judgment",
+      "Psychology",
+      "An evaluation of how pleasurable or unpleasant an experience is.",
+      "Two people can rate the same bitterness differently in enjoyment."
+    ],
+    [
+      "Associative learning",
+      "Psychology",
+      "Learning a connection between experiences or stimuli.",
+      "A familiar dish reminds someone of comforting childhood meals."
+    ],
+    [
+      "Multisensory perception",
+      "Neuroscience",
+      "Combining information from multiple senses into an experience.",
+      "Taste, aroma, texture and temperature together contribute to eating."
+    ],
+    [
+      "Mouthfeel",
+      "Vocabulary",
+      "The texture and physical feel of food or drink in the mouth.",
+      "One person enjoys creamy soup; another prefers a thinner broth."
+    ],
+    [
+      "Acquired taste",
+      "Vocabulary",
+      "A preference that develops with familiarity or learning.",
+      "Someone who disliked unsweetened tea may begin to enjoy it over time."
     ]
   ]
 };

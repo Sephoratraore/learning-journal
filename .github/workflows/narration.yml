@@ -1,0 +1,51 @@
+name: Generate Everinward narration
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/narration.yml'
+      - 'scripts/narration-text.json'
+      - 'scripts/generate-narration.py'
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Prepare local open-source narrator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg
+          python -m pip install --quiet 'kokoro-onnx==0.4.9' soundfile
+          curl --fail --location --retry 3 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.int8.onnx -o /tmp/kokoro.onnx
+          curl --fail --location --retry 3 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin -o /tmp/voices.bin
+      - name: Render and validate MP3 clips
+        env:
+          MODEL: /tmp/kokoro.onnx
+          VOICES: /tmp/voices.bin
+          OMP_NUM_THREADS: '2'
+        run: python scripts/generate-narration.py ${{ matrix.shard }}
+      - name: Publish audio files
+        run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add audio/natural/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Record Everinward natural speech, batch ${{ matrix.shard }}"
+          for i in $(seq 1 16); do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((2 + RANDOM % 9))
+          done
+          exit 1

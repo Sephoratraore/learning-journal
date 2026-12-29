@@ -215,6 +215,16 @@ h1,h2,h3{font-weight:400;color:#425146;letter-spacing:-.35px}
  input,textarea,select{font-size:16px}
 }
 </style>
+<style id="everinward-replay-motion">
+@keyframes everinward-arrive{from{opacity:.04;translate:0 var(--ev-motion-distance,28px)}to{opacity:1;translate:0 0}}
+.ev-reveal.ev-reveal-pending{opacity:.04;translate:0 var(--ev-motion-distance,28px)}
+.ev-reveal.ev-reveal-in{animation:everinward-arrive var(--ev-motion-time,1.85s) cubic-bezier(.16,1,.3,1) var(--ev-motion-delay,0s) both}
+.ev-reveal.ev-reveal-hero{--ev-motion-distance:36px;--ev-motion-time:2.15s}
+.ev-reveal.ev-reveal-art{--ev-motion-time:2.1s}
+.ev-reveal:focus-within{opacity:1!important;translate:none!important;animation:none!important}
+@media(max-width:640px){.ev-reveal{--ev-motion-distance:23px}.ev-reveal.ev-reveal-hero{--ev-motion-distance:28px}}
+@media(prefers-reduced-motion:reduce){.ev-reveal,.ev-reveal.ev-reveal-pending,.ev-reveal.ev-reveal-in{opacity:1!important;translate:none!important;animation:none!important}}
+</style>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap nav"><a class="brand" href="#"><span>✳</span> Everinward</a><details class="site-menu" id="site-menu"><summary class="site-menu-toggle" aria-controls="site-navigation"><span>Menu</span><svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="menu-open-icon" d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="menu-close-icon" d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary><nav id="site-navigation" aria-label="Main navigation"><a href="#daily-dose">Daily dose</a><a href="#little-joys">Little joys ♡</a><a href="#az-life">A–Z guide</a><a href="#intentional">Living intentionally</a><a href="https://everinward-reflection-room.netlify.app/" target="_blank" rel="noopener">Reflection Room 🔒</a><a href="#personal">Personal reading</a><a href="#understand-others">Understand others</a><a href="#why">Explore why</a><a href="#study-path">Study yourself</a><a href="#speaking-practice">Speaking practice · Locked</a><a href="#inner-work">Inner work</a><a href="#ego-practice">Ego practice</a><a href="#power">Power &amp; influence</a><a href="#discover">Journal</a><a href="#subjects">Subjects</a><a href="#lessons">Lessons</a><a href="#dictionary">Dictionary</a><a href="#reading">Reading list</a></nav></details></div></header><main id="main" class="wrap">
 <div class="editorial-folio"><span>Everinward · The learning journal</span><span>Knowledge · inquiry · reflection</span></div><div class="hero"><div><div class="eyebrow">Self-discovery &amp; intellectual curiosity · Sephora Traore</div><h1>Understand yourself.<br><em>Understand life.</em></h1><p>Explore yourself, understand others, examine the world around you, and ask why life and people are the way they are. Learn psychology, philosophy, sociology, ideology and practical Stoic wisdom; develop your own judgment, knowledge and intellectual curiosity.</p><div class="hero-actions"><a class="primary" href="#why">Explore life’s questions →</a> <a class="secondary" href="#personal">Start your personal reading</a> <a class="secondary" href="https://everinward-reflection-room.netlify.app/" target="_blank" rel="noopener">Talk in the Reflection Room 🔒</a> <a class="secondary" href="#discover">Explore your journal</a></div></div><aside class="hero-note"><div class="hero-note-mark"><div class="eyebrow">Question to explore<br>Human behavior</div><svg viewBox="0 0 100 76" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="50" cy="38" r="29"/><ellipse cx="50" cy="38" rx="16" ry="29" transform="rotate(36 50 38)"/><ellipse cx="50" cy="38" rx="16" ry="29" transform="rotate(-36 50 38)"/><path d="M21 38h58M50 9v58" opacity=".55"/><circle cx="50" cy="38" r="3" fill="currentColor"/><circle cx="79" cy="38" r="2" fill="currentColor"/><path d="M7 38h7M86 38h7M50 0v5M50 71v5" opacity=".75"/></svg></div><h2>Why do people seek revenge?</h2><p>What drives us to get even? Is punishment the same as justice? Discover what psychology, philosophy and research can teach us.</p><button class="primary" type="button" data-inquiry-lesson="revenge">Explore the question →</button><p class="hero-note-link"><a href="#lessons" id="start-jung">Start with Carl Jung instead →</a></p></aside></div>
@@ -619,4 +629,77 @@ if(location.hash==='#transfer-private'&&window.opener){
  openerWindow.postMessage({type:'earlier-ready'},ownerOrigin);
 }bindOthers();bindPower();bindChoices();bindInner();bindAwareness();bindFriendship();bindDaily();bindAZ();bindEgo();if(location.hash.startsWith("#lesson-")){const target=document.getElementById(location.hash.slice(1));if(target&&target.tagName==="DETAILS")target.open=true;}
 })();
-</script></body></html>
+</script><script id="everinward-replay-motion-script">
+(function(){
+'use strict';
+const preference=window.matchMedia('(prefers-reduced-motion: reduce)');
+if(!('IntersectionObserver' in window)||preference.matches)return;
+const selector=[
+  '.hero > div:first-child > .eyebrow','.hero > div:first-child > h1','.hero > div:first-child > p','.hero-actions','.hero-note','.progress','.library-index > a',
+  'main section .sectionhead','main .joy-banner-inner','main .joy-banner-art','main .daily-feature','main .intentional-day > div',
+  'main .joy-grid > .joy-card','main #az-grid > .az-card','main .grid > .book','main .grid > .field','main .consciousness-grid > .book',
+  'main #lesson-list > details > summary','main #power-list > details > summary','main #term-list > .term'
+].join(',');
+const seen=new Set();const skipIntro=Boolean(location.hash&&location.hash!=='#'&&location.hash!=='#main');
+function inside(el,margin=0){const r=el.getBoundingClientRect();return r.bottom > -margin&&r.top < innerHeight+margin&&r.right>0&&r.left<innerWidth;}
+function visible(el){return !el.hidden&&el.getClientRects().length>0;}
+function reveal(el,instant=false){
+  if(!el.classList.contains('ev-reveal-pending'))return;
+  el.classList.remove('ev-reveal-pending');
+  if(!instant)el.classList.add('ev-reveal-in');
+  else el.classList.remove('ev-reveal-in');
+}
+const revealObserver=new IntersectionObserver(entries=>{
+  for(const entry of entries){const el=entry.target;
+    if(entry.isIntersecting&&visible(el))reveal(el,el.contains(document.activeElement));
+  }
+},{rootMargin:'0px 0px -4% 0px',threshold:0.015});
+const resetObserver=new IntersectionObserver(entries=>{
+  for(const entry of entries){const el=entry.target;
+    if(!entry.isIntersecting&&!inside(el,48)&&visible(el)&&!el.contains(document.activeElement)){
+      el.classList.remove('ev-reveal-in');el.classList.add('ev-reveal-pending');
+    }
+  }
+},{rootMargin:'48px 0px 48px 0px',threshold:0});
+function register(el,initial){
+  if(seen.has(el)||!visible(el))return;
+  // Inner cards never inherit a second reveal from an animated parent.
+  if(el.parentElement?.closest('.ev-reveal'))return;
+  seen.add(el);el.classList.add('ev-reveal');
+  if(el.closest('.hero'))el.classList.add('ev-reveal-hero');
+  if(el.matches('.joy-card,.joy-banner-art,.joy-banner-inner,.az-card'))el.classList.add('ev-reveal-art');
+  if(el.matches('.hero > div:first-child > h1'))el.style.setProperty('--ev-motion-delay','.12s');
+  if(el.matches('.hero > div:first-child > p'))el.style.setProperty('--ev-motion-delay','.24s');
+  if(el.matches('.hero-actions,.hero-note'))el.style.setProperty('--ev-motion-delay','.32s');
+  const gridChild=el.matches('.library-index > a,.grid > .book,.grid > .field,.intentional-day > div,.joy-grid > .joy-card');
+  if(gridChild&&!el.closest('.hero')){const group=Array.from(el.parentElement.children);el.style.setProperty('--ev-motion-delay',Math.min(group.indexOf(el)%3,2)*.09+'s');}
+  if(!(initial&&skipIntro&&inside(el,100)))el.classList.add('ev-reveal-pending');
+  revealObserver.observe(el);resetObserver.observe(el);
+  if(!initial&&inside(el))reveal(el,true);
+}
+function scan(root,initial=false){if(root.matches?.(selector))register(root,initial);root.querySelectorAll?.(selector).forEach(el=>register(el,initial));}
+scan(document.querySelector('main'),true);
+for(const id of ['lesson-list','term-list','power-list','az-grid','joy-grid']){
+  const container=document.getElementById(id);if(!container)continue;
+  const observer=new MutationObserver(records=>{
+    for(const record of records){
+      for(const node of record.removedNodes){if(node.nodeType!==1)continue;for(const el of [node,...node.querySelectorAll('.ev-reveal')])if(seen.has(el)){seen.delete(el);revealObserver.unobserve(el);resetObserver.unobserve(el);}}
+      for(const node of record.addedNodes)if(node.nodeType===1)scan(node);
+      if(record.type==='attributes'&&record.target.nodeType===1&&!record.target.hidden)scan(record.target);
+    }
+  });
+  observer.observe(container,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
+}
+function revealFocusedOrLinked(){
+  const focus=document.activeElement?.closest('.ev-reveal');if(focus)reveal(focus,true);
+  let hash=location.hash.slice(1);try{hash=decodeURIComponent(hash)}catch(_){}
+  const target=hash?document.getElementById(hash):null;
+  if(target){const c=target.closest('.ev-reveal');if(c)reveal(c,true);const heading=target.querySelector('.sectionhead,.ev-reveal');if(heading)reveal(heading,true);}
+}
+document.addEventListener('focusin',revealFocusedOrLinked);
+window.addEventListener('hashchange',revealFocusedOrLinked);
+window.addEventListener('pageshow',event=>{if(event.persisted)for(const el of seen)if(inside(el))reveal(el,true);});
+preference.addEventListener?.('change',e=>{if(e.matches){revealObserver.disconnect();resetObserver.disconnect();for(const el of seen)el.classList.remove('ev-reveal-pending','ev-reveal-in')}});
+})();
+</script>
+</body></html>

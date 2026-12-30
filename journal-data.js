@@ -3457,6 +3457,402 @@ window.JOURNAL = {
         ]
       ],
       "note": "These studies report group-level effects under specific conditions; they cannot establish why any one person feels a particular sensation. The idea of eyes as windows to the soul is a poetic or spiritual metaphor, not evidence of mind reading. Eye contact is optional and people vary in their preferences. Respect personal space, consent and cultural differences."
+    },
+    {
+      "id": "altered-consciousness-dmt",
+      "cat": "Neuroscience",
+      "title": "DMT, altered consciousness and the changing brain",
+      "summary": "Why a psychedelic experience can feel like another world, what neural plasticity means, and what research can and cannot demonstrate.",
+      "time": "8 min",
+      "theory": "Consciousness includes our awareness of ourselves and our surroundings. N,N-dimethyltryptamine, or DMT, is a powerful psychedelic that acts in part at serotonin receptors, including the 5-HT2A receptor. A 2023 placebo-controlled brain-imaging study of 20 healthy volunteers found changes in brain network organization and signal complexity during DMT exposure. A 2020 survey of 2,561 people who reported a memorable encounter with a seemingly independent being described extraordinary experiences, sometimes interpreted as spiritual. The survey documents what people experienced and believed, not the independent existence of other dimensions or beings. Separately, Ly and colleagues (2018) observed effects of psychedelics on branching, spines and connections in cultured neurons and animal research. The results are important for research into neural plasticity, but they are not clinical proof that DMT repairs a person's brain or improves intelligence.",
+      "simple": "Imagine your brain as a city with different neighborhoods: one handles sights, another sounds, others memories, attention and your sense of self. Usually they communicate in relatively stable patterns. A psychedelic can temporarily change that communication. A person might feel as if their familiar world disappears or discover intense new imagery. The experience may be meaningful, but a change in how the world feels is not evidence that the physical world has changed.",
+      "points": [
+        [
+          "Altered state of consciousness",
+          "A change in ordinary awareness or perception. Dreams and some meditative states also illustrate that awareness is not always experienced in the same way."
+        ],
+        [
+          "DMT and serotonin receptors",
+          "DMT is a psychedelic, not a proven portal. It affects receptors involved in signaling between brain cells. Changes in signaling can alter perception, emotion and the sense of time."
+        ],
+        [
+          "Entity encounters",
+          "Some people report feeling that they met an independent being or received a message. Researchers can study the reports and their effects on belief without presuming the beings exist outside the experience."
+        ],
+        [
+          "Dendrites and synapses",
+          "Dendrites are branching parts of neurons that receive signals. Synapses are communication junctions between cells. More branches in a laboratory image are not automatically evidence of better thinking or health."
+        ],
+        [
+          "Neuroplasticity",
+          "The nervous system's ability to change in response to experience or other influences. Learning a language, practicing a skill and recovering from some injuries can also involve plasticity. Drug-related laboratory findings are not equivalent to a safe treatment."
+        ],
+        [
+          "Research versus interpretation",
+          "Cell cultures and animals can suggest biological mechanisms. Controlled human studies investigate effects in people. Surveys measure reported experience, and cannot by themselves establish a cause or a supernatural conclusion."
+        ],
+        [
+          "Safety and uncertainty",
+          "Psychedelic experiences can be distressing, disorienting and unpredictable, with physical effects such as elevated heart rate and blood pressure. Research with screened volunteers and clinical supervision does not establish safety outside those conditions."
+        ]
+      ],
+      "example": "A social-media picture shows a neuron with fewer branches beside one with more branches and labels one as exposed to DMT. Without the original study, species, experimental conditions and quantitative measurements, the photograph cannot prove the claim. Researchers compare many cells and controls, not just two selected images.",
+      "scenario": "A person recalls seeing geometric patterns and feeling a profound connection to the universe. They conclude there must be a hidden reality. You can respect the significance of the experience while recognizing that the conclusion requires separate evidence.",
+      "cases": [
+        [
+          "A dream feels real",
+          "You wake after dreaming that someone called your name.",
+          "Vivid subjective experiences can occur without an outside person speaking.",
+          "Separate what was experienced from what can be corroborated."
+        ],
+        [
+          "A viral neuron comparison",
+          "A post suggests that one dramatic picture proves a drug heals brains.",
+          "Early laboratory evidence does not establish safe or effective use in humans.",
+          "Find the original research and identify its model, measures and limitations."
+        ],
+        [
+          "A life-changing spiritual insight",
+          "Someone describes a sense of greater purpose afterward.",
+          "Meaning and belief can shift even when an external explanation remains uncertain.",
+          "Explore what the insight means for values and actions without treating it as proof."
+        ],
+        [
+          "Building the brain naturally",
+          "You practice a new vocabulary word each day.",
+          "Repeated learning involves changes in neural signaling and connections.",
+          "Choose a low-risk learning practice and track your progress."
+        ]
+      ],
+      "steps": [
+        "Identify exactly which claim you are investigating: subjective experience, biological change, or an external reality.",
+        "Locate the original research rather than relying on an image caption.",
+        "Check whether the research studied cells, animals, human brain scans or self-reports.",
+        "Ask which outcome was actually measured and what alternative explanations remain.",
+        "Respect someone's experience without encouraging substance use or accepting an unsupported conclusion."
+      ],
+      "question": "A rat-neuron study reports increased branching after exposure to a psychedelic. What does that establish?",
+      "options": [
+        "It proves all humans should use the substance.",
+        "It proves people travel outside the universe.",
+        "It suggests effects on neural plasticity in the studied conditions, not proven human clinical benefits.",
+        "It proves an increase in intelligence."
+      ],
+      "answer": 2,
+      "explain": "Research findings apply first to the conditions and measures studied. Evidence of structural change is not the same as evidence of safe treatment, cognitive improvement or a supernatural event.",
+      "reflect": "Can an experience be deeply meaningful without being a literal description of reality? What kinds of evidence would help you distinguish your experience from an interpretation of its cause?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36940333/",
+      "sourceName": "Timmermann et al. (2023) · Human brain effects of DMT assessed via EEG-fMRI",
+      "sources": [
+        [
+          "Ly et al. (2018) · Psychedelics and neural plasticity in experimental models",
+          "https://pubmed.ncbi.nlm.nih.gov/29898390/"
+        ],
+        [
+          "Davis et al. (2020) · Survey of reported DMT entity encounters",
+          "https://pubmed.ncbi.nlm.nih.gov/32345112/"
+        ],
+        [
+          "National Institute on Drug Abuse · Hallucinogens and their effects",
+          "https://nida.nih.gov/sites/default/files/hallucinogensrrs3_2015.pdf"
+        ]
+      ],
+      "note": "Educational neuroscience, not medical advice or a recommendation to take DMT. No evidence establishes that DMT allows people to escape physics, access alternate dimensions, or receive objectively verified predictions. The cell illustration is conceptual, not a reproduction or authentication of the social-media image."
+    },
+    {
+      "id": "thermodynamics-life-metaphor",
+      "cat": "Philosophy",
+      "title": "Thermodynamics: the rules of energy, not the rules of destiny",
+      "summary": "Learn the three laws through everyday examples, then examine why the metaphor of life as a game is not a scientific conclusion.",
+      "time": "7 min",
+      "theory": "Thermodynamics describes how energy, heat, temperature and work behave. The first law expresses conservation of energy: energy transfers or changes form, but total energy is conserved when everything is accounted for. The second law says total entropy of an isolated system cannot decrease; for a real heat engine operating in a cycle, some heat must be rejected rather than converted into useful work. The third law relates entropy to absolute zero; reaching absolute zero from a positive temperature by a finite physical process is unattainable. These statements are often jokingly compared with rules of a game. They do not say that human beings are doomed to lose, that society is a literal simulation or that altered consciousness can change physics.",
+      "simple": "Picture a hot cup of tea on a table. It starts warm, then transfers heat to the cooler room. Its energy has not disappeared; it is now spread out. You can heat it again with a kettle, but the kettle needs energy. Cooling something closer and closer to absolute zero is also subject to physical limits. This is about the measurable behavior of energy, not whether you can succeed at life.",
+      "points": [
+        [
+          "Conservation of energy",
+          "If energy decreases in one part of a system, it has transferred somewhere else or changed form. A battery powers a lamp; light and heat carry away energy."
+        ],
+        [
+          "Entropy",
+          "A physical quantity linked to the number of microscopic arrangements available to a system and the dispersal of energy. It is not technically a measure of personal chaos."
+        ],
+        [
+          "Heat engines and efficiency",
+          "A heat engine converts some energy transferred as heat into useful work and rejects some heat to its surroundings. Energy is conserved; not all of it becomes the useful output you want."
+        ],
+        [
+          "Absolute zero",
+          "Zero kelvin, minus 273.15 degrees Celsius, is the lower limit of the ordinary thermodynamic temperature scale. The third law's unattainability principle means finite cooling processes cannot reach it."
+        ],
+        [
+          "Open and isolated systems",
+          "A person, plant or room can exchange energy and often matter with its surroundings. Local organization can increase while total entropy of a sufficiently isolated larger system does not decrease."
+        ],
+        [
+          "Metaphors have limits",
+          "A metaphor may use energy to describe motivation or fatigue, but that is different from energy measured in joules. Philosophical insights are not deductions from a physical law."
+        ]
+      ],
+      "example": "An electric fan receives electrical energy, produces motion and sound, and transfers heat. You can improve its efficiency, but it cannot continually produce unlimited useful work without an energy source.",
+      "scenario": "A quote claims the rules of thermodynamics prove life is a game you cannot escape. The physics explains energy transfer and limits, while the claim about life is a metaphor. The metaphor might prompt reflection, but it is not evidence of a simulation.",
+      "cases": [
+        [
+          "A cup of tea cools",
+          "A drink loses warmth in a quiet room.",
+          "Energy flows to cooler surroundings; it was not destroyed.",
+          "Observe the difference between heat transfer and destruction of energy."
+        ],
+        [
+          "A room becomes tidy",
+          "Someone says entropy means no room can ever become more organized.",
+          "People can organize a room by using energy; the larger system still obeys thermodynamics.",
+          "Ask what crosses the system boundary."
+        ],
+        [
+          "The perfect engine",
+          "An advertisement promises endless useful energy without input.",
+          "Conservation and the second law rule out the advertised kind of perpetual motion.",
+          "Ask what the device's energy input and losses are."
+        ],
+        [
+          "Life feels exhausting",
+          "You compare daily effort with energy costs.",
+          "That can be a useful metaphor but it cannot determine your future.",
+          "Plan rest and resources using practical evidence, not a fatalistic reading of physics."
+        ]
+      ],
+      "steps": [
+        "Define the physical quantity before applying a scientific word to life.",
+        "Identify what is inside the system and what crosses its boundary.",
+        "Follow where energy enters, transforms and leaves.",
+        "When you encounter a big life claim, ask whether it follows from the physical law or is merely a metaphor.",
+        "Keep the metaphor if it helps you reflect, but state it as a metaphor."
+      ],
+      "question": "A person claims a psychedelic experience allows someone to escape the laws of thermodynamics. What is a sound conclusion?",
+      "options": [
+        "The laws stop applying when perception changes.",
+        "Changes in perception provide no evidence that physical energy laws have stopped applying.",
+        "Energy is created whenever a person has an insight.",
+        "The second law proves nobody can succeed."
+      ],
+      "answer": 1,
+      "explain": "Thermodynamics is about measurable physical processes. An altered experience can change a person's beliefs or perceptions without suspending the laws of energy or proving a simulation.",
+      "reflect": "Where do you use the word energy in your own life? When are you talking about a physical quantity, and when are you using a metaphor for feelings, focus or capacity?",
+      "source": "https://openstax.org/books/physics/pages/12-section-summary",
+      "sourceName": "OpenStax Physics · Thermodynamics summary and first and second laws",
+      "sources": [
+        [
+          "OpenStax Chemistry 2e · Second and third laws",
+          "https://openstax.org/books/chemistry-2e/pages/16-3-the-second-and-third-laws-of-thermodynamics"
+        ],
+        [
+          "Duke University physics lecture · Thermal physics and the third law",
+          "https://webhome.phy.duke.edu/~lee/P53/therm3.pdf"
+        ]
+      ],
+      "note": "This lesson uses science as a starting point for philosophy. It does not infer metaphysical conclusions from physical laws. The diagrams use simple examples rather than precise engineering calculations."
+    },
+    {
+      "id": "gender-conformity-power",
+      "cat": "Sociology",
+      "title": "Gender, conformity and power: why people fall in line",
+      "summary": "Explore social hierarchies, gender expectations and obedience without turning group patterns into stereotypes about men or women.",
+      "time": "8 min",
+      "theory": "Social conformity is a change in behavior or expressed belief in response to group expectations. Normative social influence involves wanting approval or avoiding rejection; informational social influence involves relying on others because they appear to know more. A hierarchy organizes roles by status or authority. In a 2019 experiment involving doors with gendered signs, male participants followed the particular gender cue more often than female participants. A 2017 study found that confidence in one's skills affected reliance on others' answers, and differences between groups depended on the task. An earlier review of 148 social-influence studies also found results varied with study conditions and researcher characteristics. These findings do not support the universal claim that either sex is more submissive. Gender norms, social power and the costs of disagreement shape behavior in different settings.",
+      "simple": "Imagine entering a room where everybody laughs at a joke you don't find funny. You might laugh too because you want to fit in. Now imagine being the supervisor in a room where everyone looks to you for direction. You might feel pressure to appear confident even when uncertain. Both experiences involve influence. Men and women can comply, resist, lead or cooperate depending on what the situation demands.",
+      "points": [
+        [
+          "Conformity versus submission",
+          "Conformity means aligning with a group. Submission usually implies yielding to another person's authority or power. Cooperation, politeness and following a reasonable procedure are not necessarily submission."
+        ],
+        [
+          "Normative social influence",
+          "A person follows expectations to maintain approval, avoid ridicule or belong. A friend might pretend to like a popular activity."
+        ],
+        [
+          "Informational social influence",
+          "A person follows advice because someone seems more experienced. Following a knowledgeable mentor can be rational rather than fearful."
+        ],
+        [
+          "Social hierarchy",
+          "The arrangement of roles and status in a group. Some authority is formal, such as a manager's role; other influence comes from reputation, wealth or popularity."
+        ],
+        [
+          "Gender policing",
+          "People may discourage behavior that violates a gender expectation, through ridicule, pressure or unequal treatment. For example, boys may be told not to cry, and women may be criticized for assertiveness."
+        ],
+        [
+          "Power and coercion",
+          "Power is the ability to affect circumstances or choices. Coercion involves threats, force or severe pressure. Historically, legal and institutional restrictions, economic dependency and violence have limited women's freedom in many settings. These histories should be examined without implying every man is oppressive or all women react alike."
+        ],
+        [
+          "Agency and individual differences",
+          "Agency means the capacity to make choices within real circumstances. Conformity depends on incentives, safety, personality, culture, expertise and context. A statistical pattern is not a rule for an individual."
+        ]
+      ],
+      "example": "A new employee disagrees with a manager but waits for a private meeting to speak up. This might be strategic communication rather than fear or lack of independence. Another employee may disagree publicly. Their actions cannot be explained by gender alone.",
+      "scenario": "A viral post calls men naturally obedient and women naturally resistant. It points to peer hierarchy and historical violence as evidence. The useful insight is that social expectations and power affect people. The unsupported leap is treating large groups as if their members all behave the same way.",
+      "cases": [
+        [
+          "Friends teasing vulnerability",
+          "A man worries his friends will mock him if he admits being hurt.",
+          "Peer expectations may discourage emotional expression.",
+          "Recognize the social cost of honesty and seek supportive spaces."
+        ],
+        [
+          "A woman speaks up at work",
+          "Someone says an assertive woman is difficult although a man doing the same thing is praised.",
+          "Gendered evaluation may shape how identical behavior is received.",
+          "Compare consistent standards and objective behavior."
+        ],
+        [
+          "A newcomer in a room",
+          "A new colleague observes group dynamics before contributing.",
+          "Reading the room can be adaptation rather than submission.",
+          "Ask whether the person has freedom to disagree safely."
+        ],
+        [
+          "A group follows the expert",
+          "Everyone listens to a person with relevant knowledge.",
+          "Informational influence can improve a decision.",
+          "Check the person's expertise and evidence."
+        ],
+        [
+          "Pressure in a relationship",
+          "Someone is threatened or financially controlled when they disagree.",
+          "Coercion is different from a freely chosen compromise.",
+          "Prioritize safety, autonomy and support; no one owes compliance under threat."
+        ]
+      ],
+      "steps": [
+        "Describe the behavior you saw, rather than labeling the person's character or sex.",
+        "Ask what pressures, rewards, expertise and power dynamics might explain it.",
+        "Distinguish choosing to cooperate from being unable to refuse.",
+        "Consider whether a different gender or individual would face different consequences for the same action.",
+        "Look for varied evidence and exceptions before making a general claim."
+      ],
+      "question": "A man agrees with his friends in public but privately disagrees because he fears being mocked. Which concept best explains this behavior?",
+      "options": [
+        "Conservation of energy.",
+        "A universal biological rule about men.",
+        "Normative social influence.",
+        "Proof that women never conform."
+      ],
+      "answer": 2,
+      "explain": "He is responding to anticipated disapproval and a desire to belong. That is normative social influence, not proof of a biological rule applying to every man.",
+      "reflect": "Think of one situation in which you agree with a group because you genuinely agree, one in which you follow an expert, and one in which you have felt pressure to fit in. How can you disagree with integrity while recognizing real power dynamics?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30882281/",
+      "sourceName": "Carter et al. (2019) · Gender norms and public conformity",
+      "sources": [
+        [
+          "Cross et al. (2017) · Confidence and patterns of conformity",
+          "https://pubmed.ncbi.nlm.nih.gov/27861743/"
+        ],
+        [
+          "Eagly & Carli (1981) · Meta-analysis of social influence studies",
+          "https://eric.ed.gov/?id=EJ263542"
+        ]
+      ],
+      "note": "Historical oppression, discrimination and coercion are real social issues. No single experiment explains every society, every group or every person's behavior. Gender expectations need not define anybody's abilities, character or agency."
+    },
+    {
+      "id": "experience-belief-evidence",
+      "cat": "Philosophy",
+      "title": "Experience, belief and evidence: how to know what you know",
+      "summary": "A practical guide to open-minded thinking: distinguish observation, interpretation, certainty and what evidence actually supports.",
+      "time": "7 min",
+      "theory": "Epistemology is the branch of philosophy concerned with knowledge and how beliefs are justified. An experience is what a person senses, feels or remembers. A belief is what they take to be true. An empirical claim is about something that can be examined through observation or measurement. These categories can overlap, but they are not identical. Talarico and Rubin (2003) compared vivid memories of an emotionally significant event with ordinary memories. Confidence in the vivid memories remained high even when consistency declined. This illustrates why the strength of one's certainty is not a direct measure of accuracy. Intellectual humility means matching confidence to available evidence and remaining willing to revise one's understanding.",
+      "simple": "You look outside and see a wet sidewalk. That is your observation. You think it rained. That is your explanation. Perhaps a sprinkler wet the sidewalk instead. Weather records, a neighbor's observation or checking the sprinkler could help you decide. You do not have to ignore your first thought, just recognize that more than one explanation can fit what you saw.",
+      "points": [
+        [
+          "Observation",
+          "What you notice directly or record with a tool. A photograph, a measurement or a written recollection can document information, but each has limitations."
+        ],
+        [
+          "Interpretation",
+          "The meaning you assign to an observation. The same observation may support multiple possible explanations."
+        ],
+        [
+          "Anecdote",
+          "One person's account. It can be useful for generating a question or understanding an experience, but it cannot alone establish a broad causal conclusion."
+        ],
+        [
+          "Empirical evidence",
+          "Information gathered by systematic observation or testing, such as measurements, experiments or well-designed surveys. Different methods answer different kinds of questions."
+        ],
+        [
+          "Falsifiability",
+          "A claim is testable in this sense if we can describe what observation would count against it. If any outcome can be explained as support, it is difficult to evaluate scientifically."
+        ],
+        [
+          "Confidence and certainty",
+          "Feeling sure can motivate action, but confidence can also be influenced by emotion, repetition, familiarity or memory. Ask what independent information supports it."
+        ],
+        [
+          "Intellectual humility",
+          "Holding a view while recognizing the possibility of error. Being open-minded means being willing to explore evidence and change your mind, not accepting every claim as true."
+        ]
+      ],
+      "example": "Someone says a social-media post changed their life. That report may be sincere. It does not establish that everyone who sees the post will experience the same result, or that the post's explanation of reality is accurate.",
+      "scenario": "You encounter a compelling video or a scientific-sounding claim. Before sharing it, ask what was observed, what interpretation the creator added, and whether the actual study supports that interpretation.",
+      "cases": [
+        [
+          "A vivid dream",
+          "You dream about a friend and later receive a message from them.",
+          "Coincidence may feel significant without demonstrating prediction.",
+          "Notice both matching and nonmatching events before drawing conclusions."
+        ],
+        [
+          "A facial expression",
+          "A person frowns and you assume they're angry with you.",
+          "The observed frown is not proof of their intention.",
+          "Consider other explanations or ask if appropriate."
+        ],
+        [
+          "A claim about the brain",
+          "A laboratory image shows differences between two cells.",
+          "The image suggests a question but does not establish the full outcome.",
+          "Read the original methods and ask what was measured."
+        ],
+        [
+          "A confident speaker",
+          "Someone speaks with absolute certainty about a controversial belief.",
+          "Confidence is not independent evidence.",
+          "Separate persuasive delivery from the quality of the argument."
+        ],
+        [
+          "A philosophical belief",
+          "A person finds the idea of universal unity spiritually meaningful.",
+          "Personal meaning is not automatically a scientific finding.",
+          "Respect the worldview while distinguishing faith, metaphor and testable claims."
+        ]
+      ],
+      "steps": [
+        "Write the observation in neutral language.",
+        "State the interpretation or belief separately.",
+        "List at least two plausible alternatives.",
+        "Ask what evidence would help distinguish them and what could change your mind.",
+        "Use language that matches your confidence: I experienced, I suspect, evidence suggests, or evidence establishes in this setting."
+      ],
+      "question": "A stranger tells you they experienced a profound vision and feel certain that it reveals another universe. What is the most intellectually responsible response?",
+      "options": [
+        "Dismiss the experience as meaningless.",
+        "Accept the external claim as established because the person is certain.",
+        "Recognize the reported experience while leaving its external explanation open pending independent evidence.",
+        "Assume every vivid experience is false."
+      ],
+      "answer": 2,
+      "explain": "It is possible to acknowledge the reality of a person's subjective experience and still ask whether the explanation is supported. Open-mindedness and evidence-based reasoning work together.",
+      "reflect": "Choose a belief or conclusion you have felt very sure about. What did you observe, what meaning did you attach to it, and what evidence would make you reconsider without feeling that your identity was threatened?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/12930476/",
+      "sourceName": "Talarico & Rubin (2003) · Confidence and consistency in vivid memories",
+      "sources": [
+        [
+          "Davis et al. (2020) · Subjective interpretations and reported experiences",
+          "https://pubmed.ncbi.nlm.nih.gov/32345112/"
+        ]
+      ],
+      "note": "This is a philosophy and critical-thinking guide, not a judgment of anyone's religious or spiritual beliefs. Different methods serve different questions. Faith and personal meaning do not require treating unverified empirical claims as established science."
     }
   ],
   "terms": [
@@ -5151,6 +5547,108 @@ window.JOURNAL = {
       "Psychology",
       "Looking away from another person's eyes or face.",
       "A student looks aside briefly to concentrate on an answer."
+    ],
+    [
+      "Altered state of consciousness",
+      "Neuroscience",
+      "A change in the ordinary way a person experiences awareness, sensations, or the sense of self.",
+      "A vivid dream can temporarily feel like a different world."
+    ],
+    [
+      "DMT",
+      "Neuroscience",
+      "N,N-dimethyltryptamine, a psychedelic compound that can profoundly alter perception and consciousness.",
+      "Researchers study its effects on brain signaling under controlled conditions."
+    ],
+    [
+      "Psychedelic",
+      "Neuroscience",
+      "A class of psychoactive substances that can substantially alter awareness, perception and thought.",
+      "A scientist studies how a psychedelic changes brain activity."
+    ],
+    [
+      "5-HT2A receptor",
+      "Neuroscience",
+      "A type of serotonin receptor involved in signaling and in the effects of several psychedelics.",
+      "Researchers measure how a compound interacts with this receptor."
+    ],
+    [
+      "Dendrite",
+      "Neuroscience",
+      "A branch-like part of a neuron that typically receives signals from other cells.",
+      "A drawing of a neuron shows thin branches extending from its cell body."
+    ],
+    [
+      "Synapse",
+      "Neuroscience",
+      "A junction where one nerve cell communicates with another cell.",
+      "Chemical signals cross a synapse to influence the next cell."
+    ],
+    [
+      "Entity encounter",
+      "Neuroscience",
+      "A reported experience of meeting a seemingly independent being, without establishing its external existence.",
+      "A person describes encountering a guide in a dream or altered state."
+    ],
+    [
+      "Thermodynamics",
+      "Philosophy",
+      "The physical study of energy, heat, work and temperature.",
+      "A physicist explains how heat moves from a hot cup into cooler air."
+    ],
+    [
+      "Conservation of energy",
+      "Philosophy",
+      "The principle that total energy is preserved when all transfers and transformations are accounted for.",
+      "Electrical energy becomes light and heat in a lamp."
+    ],
+    [
+      "Entropy",
+      "Philosophy",
+      "A thermodynamic quantity related to microscopic arrangements and energy dispersal.",
+      "Heat spreads from a hot cup into cooler surroundings."
+    ],
+    [
+      "Absolute zero",
+      "Philosophy",
+      "Zero kelvin, the lower limit of ordinary thermodynamic temperature; not achievable by finite cooling processes.",
+      "A laboratory can approach zero kelvin without reaching it."
+    ],
+    [
+      "Heat engine",
+      "Philosophy",
+      "A device that uses heat transfer to produce work, usually rejecting some heat to its surroundings.",
+      "An engine changes part of the energy transferred from a hot source into motion."
+    ],
+    [
+      "Social hierarchy",
+      "Sociology",
+      "A pattern of social roles or ranks that differ in status, influence or authority.",
+      "A team has a department manager and several employees."
+    ],
+    [
+      "Gender policing",
+      "Sociology",
+      "Social pressure that enforces expectations about how people should behave based on gender.",
+      "A friend mocks someone for wearing clothing considered unusual for their gender."
+    ],
+    [
+      "Anecdote",
+      "Philosophy",
+      "An individual account or story that can raise a question but does not alone establish a general claim.",
+      "A person describes an experience after changing a habit."
+    ],
+    [
+      "Falsifiability",
+      "Philosophy",
+      "The quality of a claim that allows an observation or test to potentially contradict it.",
+      "A testable prediction specifies which result would count against it."
+    ],
+    [
+      "Interpretation",
+      "Philosophy",
+      "An explanation or meaning a person assigns to an observation or experience.",
+      "A wet sidewalk could be interpreted as a sign that it rained."
     ]
   ]
 };

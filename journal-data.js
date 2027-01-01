@@ -4173,6 +4173,174 @@ window.JOURNAL = {
         ]
       ],
       "note": "The seven stages and soul ties are spiritual concepts discussed as beliefs, not established developmental stages, diagnoses or guarantees. Research on social bonding, touch and attachment does not validate supernatural energy transfer. The studies involve particular groups and methods, with many associations rather than proof of causation; do not generalize to everyone or use these findings to infer a partner's motives. The scenarios are fictional. This educational material is not personal medical, mental-health or relationship diagnosis."
+    },
+    {
+      "id": "fear-of-being-seen",
+      "cat": "Psychology",
+      "title": "The fear of being seen: social anxiety, agoraphobia and the freedom to go outside",
+      "summary": "Why ordinary places can feel threatening, how fear of judgment differs from fear of being trapped, and how to rebuild freedom without ignoring real-world safety.",
+      "time": "10 min",
+      "theory": "Two people can avoid the same crowded café for different reasons. One fears looking awkward; the other worries that leaving quickly would be difficult if they became unwell. Psychology looks beyond the action of avoidance to understand the feared outcome. Social anxiety disorder involves ongoing distress about social evaluation. Agoraphobia involves substantial fear in multiple situations where getting out or obtaining help may seem difficult. They can occur together, and other explanations are possible. Neither can be diagnosed from a single behavior or a preference for privacy. A cognitive behavioral model examines how interpretations, physical sensations, attention and avoidance can influence one another. The purpose of this lesson is understanding, not self-diagnosis.",
+      "simple": "Imagine a fire alarm that sometimes activates when toast burns. Its warning is real, even though there is no fire. An anxious feeling can work a little like that: it is a genuine experience, but it does not automatically reveal the amount of danger in a situation. The opposite is also true: real danger deserves attention. The skill is learning when there is a credible threat, when there is uncertainty, and when fear is predicting more than the evidence shows. You do not need to enjoy attention or become outgoing to develop that skill.",
+      "points": [
+        [
+          "Social anxiety",
+          "The worry centers on how you may be evaluated. Someone might fear being embarrassed, appearing nervous, saying the wrong thing or having their appearance criticized. They may avoid conversation, meetings, eating around others or making an ordinary request. Social anxiety disorder is more than having a quiet personality or occasionally feeling self-conscious; persistent fear, distress and disruption of daily life are important to clinical assessment."
+        ],
+        [
+          "Agoraphobia",
+          "The concern centers on coping with a place or situation, particularly if escape or assistance might be difficult. Examples include public transit, crowded lines, enclosed places, open spaces and being away from home alone. Someone may fear panic symptoms but panic attacks are not required for agoraphobia. A clinician assesses the pattern across situations, its duration and impact. Being afraid outdoors does not, by itself, establish agoraphobia."
+        ],
+        [
+          "Privacy and introversion",
+          "It is completely reasonable to enjoy solitude or dislike being watched. A private person may choose not to attend a large party yet be able to go to the dentist or accept a desired job. When fear repeatedly prevents someone from doing things that matter to them, the question shifts from personal preference toward distress and loss of choice. People can be confident in one setting and anxious in another."
+        ],
+        [
+          "Spotlight effect",
+          "Gilovich, Medvec and Savitsky (2000) found that people in their experiments tended to overestimate how much others noticed their actions and appearance. In one task, participants wearing a conspicuous shirt estimated that more people would recall it than actually did. That finding is about average estimates under studied conditions. It does not establish that nobody notices us or that discrimination and harassment never happen. It offers a reason to test assumptions rather than treating every glance as a verdict."
+        ],
+        [
+          "Illusion of transparency",
+          "We may feel as if an emotion is written across our face, even when other people cannot identify it as easily as we imagine. In experiments published in 1998, Gilovich and colleagues found evidence that participants overestimated how detectable their private experiences were. For example, someone who feels a racing heartbeat may assume everyone knows how anxious they are. A strong internal sensation is not proof of what an observer knows."
+        ],
+        [
+          "Self-focused attention",
+          "Attention can turn inward during an anxious encounter: a person monitors their voice, facial expression, hands and posture. This can leave less attention for the conversation or task, and the person may rely on internal feelings as evidence of how they look. NICE clinical guidance for social anxiety includes exercises addressing this attention pattern. Practicing attention on the task itself, with appropriate support, may help interrupt the cycle. This is different from pretending feelings do not exist."
+        ],
+        [
+          "Avoidance and immediate relief",
+          "A student decides to skip a discussion group because they predict humiliation. Their anxiety falls as soon as they cancel. Relief can strengthen the habit of escaping, while removing an opportunity to learn that the feared outcome might not occur or might be manageable. This learning process is called negative reinforcement: a behavior becomes more likely because an unpleasant experience is reduced. It is not a character flaw. Sometimes leaving is genuinely the right response; the difference is what the circumstances call for."
+        ],
+        [
+          "Trusted companions and reassurance",
+          "A supportive companion may make a difficult outing feel more manageable and provide practical help. Sometimes relying on a companion for every situation can also limit opportunities to learn what someone can safely manage independently. In treatment, a clinician may help a person gradually change unnecessary safety-seeking habits while preserving useful support and genuine protective precautions. Support is not something to feel ashamed of, and nobody needs to prove independence by taking risks."
+        ],
+        [
+          "Fear of danger versus fear of judgment",
+          "A person in an unfamiliar area may have reasonable concerns about harassment, traffic or personal safety. Previous frightening experiences and social conditions matter. Anxiety does not mean a person's concerns are imaginary; feeling safe and being safe are distinct. Check surroundings, context and credible warning signs. Do not use exposure practice to ignore threats, enter unsafe places, tolerate harassment or remove necessary accessibility supports. The goal is realistic risk assessment, not fearlessness."
+        ],
+        [
+          "Treatment and rebuilding choice",
+          "Cognitive behavioral therapy, often abbreviated CBT, is an evidence-based way to address these difficulties. It helps a person examine predictions and patterns, practice skills and engage with manageable situations gradually. NICE recommends individual CBT specifically designed for adults with social anxiety disorder. A 2014 systematic review and network meta-analysis found strong evidence for individual CBT compared with waiting-list controls, and a 2024 review analyzed 66 randomized studies involving 5,560 participants. Results vary by individual; a professional can assess symptoms, discuss treatment choices and help set a pace. Seeking qualified care is especially important if avoidance interferes with work, school or relationships."
+        ]
+      ],
+      "visual": [
+        [
+          "1",
+          "Situation",
+          "You enter a familiar shop and someone briefly looks toward you."
+        ],
+        [
+          "2",
+          "Prediction",
+          "You imagine they are evaluating you or that you will be unable to cope."
+        ],
+        [
+          "3",
+          "Body response",
+          "You feel tense, alert, uncomfortable or physically anxious."
+        ],
+        [
+          "4",
+          "Response",
+          "You might leave, avoid the next visit or concentrate on how you appear."
+        ],
+        [
+          "5",
+          "Short-term relief",
+          "Avoiding the situation may feel reassuring right away."
+        ],
+        [
+          "6",
+          "New learning",
+          "In an objectively safe setting, with a manageable plan and appropriate support, compare the prediction with what actually happens."
+        ]
+      ],
+      "example": "A fictional student named Maya wants to study at a library but hesitates because she fears other visitors will notice her nervousness. She does not ask herself, 'How can I make sure nobody ever looks at me?' Instead, she asks, 'What exactly do I predict will happen?' She predicts that anyone who sees her hesitate will laugh. With a therapist's guidance, she chooses a manageable practice: going to the familiar library with a supportive friend and asking one ordinary question at the desk. Afterwards she records the facts: one person looked up, the librarian answered and she found a seat. She felt nervous but completed her task. One quiet visit cannot prove that every future experience will be comfortable. It does give her information she did not have when she was avoiding the activity.",
+      "scenario": "A visitor notices a stranger looking in their direction. Observation: the stranger turned their head. Interpretation: 'They think something is wrong with me.' Alternative interpretation: the stranger was noticing movement or looking toward a sign. Useful question: 'What other observations would help me know?' Unless there are concrete signs of danger, a glance alone leaves the stranger's intention unknown. If there is harassment, threatening behavior or a credible danger, take appropriate safety steps.",
+      "cases": [
+        [
+          "The interview",
+          "A qualified applicant cancels a desired interview because they imagine being judged for appearing nervous.",
+          "The feared outcome concerns social evaluation; repeated avoidance can affect opportunities.",
+          "Discuss a manageable practice interview or other step with a clinician; measure whether the desired action became possible, not whether anxiety disappeared."
+        ],
+        [
+          "The train",
+          "Someone fears using public transit because they worry they cannot get off if they feel suddenly unwell.",
+          "The feared difficulty concerns leaving or accessing help. This is consistent with an agoraphobic concern but does not establish a diagnosis.",
+          "Discuss the fear with a professional, consider actual safety and transportation options, and make an individualized gradual plan."
+        ],
+        [
+          "A crowded event",
+          "A person prefers a quiet afternoon at home instead of a crowded festival.",
+          "Enjoying quiet is not automatically anxiety. The important distinction is whether choice is being restricted by distress.",
+          "Ask whether declining the event fits your preferences or prevents something you genuinely want."
+        ],
+        [
+          "An unsafe interaction",
+          "A stranger follows someone and makes threatening remarks.",
+          "This is information about a potential real threat, not simply a feared judgment.",
+          "Prioritize distance, a safe populated location and appropriate help. Exposure practice is not a reason to stay in danger."
+        ],
+        [
+          "The supportive friend",
+          "A person can enter a store with a trusted friend but feels unable to do so alone.",
+          "Having company may reduce anxiety, though many explanations are possible. Support and independence need not be opposites.",
+          "Keep useful support and, with clinical guidance, consider a small feasible step toward greater freedom."
+        ]
+      ],
+      "steps": [
+        "Name the situation and the specific prediction rather than labelling yourself. Is the concern about others' opinions, difficulty escaping, physical danger, or something else?",
+        "Separate observations from interpretations. Write down only what actually happened, then describe what you think it meant. Consider other plausible explanations.",
+        "Check the real context first. Choose genuinely safe, accessible places and keep precautions that are appropriate to the situation.",
+        "If fear keeps you from activities you value, talk to a qualified mental health professional. Ask about assessment and whether CBT or another evidence-based treatment is suitable. Together you can choose manageable exercises and support.",
+        "In a planned practice, focus on a small meaningful action, such as asking a librarian a question. Note your prediction beforehand and what actually happened afterward. Do not judge yourself for feeling anxious.",
+        "Recognize progress in terms of choice: attending an appointment, studying in a new place or spending time with someone you enjoy. Progress can be uneven. Adjust the plan rather than forcing yourself into overwhelming situations."
+      ],
+      "question": "Two people avoid a café. One fears being judged for shaking, and the other fears not being able to leave if they feel unwell. What can we conclude?",
+      "options": [
+        "They must have the same diagnosis because they avoid the same place.",
+        "Their feared outcomes differ, so understanding each person's concerns matters before drawing conclusions.",
+        "The first person is vain and the second is weak.",
+        "Both should ignore their fears and enter unsafe situations."
+      ],
+      "answer": 1,
+      "explain": "The second answer is best. The same behavior can have different causes. Clinical assessment considers the full pattern and impact; neither person's diagnosis can be determined from one example.",
+      "reflect": "Think of a meaningful activity that you would like to do more freely. What exactly do you predict will happen? What would count as evidence for or against that prediction? What is one safe, manageable next step you could discuss with someone who supports you?",
+      "source": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+      "sourceName": "National Institute of Mental Health · Social anxiety disorder: what you need to know",
+      "sources": [
+        [
+          "National Institute of Mental Health · Phobias and phobia-related disorders",
+          "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+        ],
+        [
+          "NHS · Agoraphobia",
+          "https://www.nhs.uk/mental-health/conditions/agoraphobia/"
+        ],
+        [
+          "NICE · Social anxiety disorder: recognition, assessment and treatment (CG159)",
+          "https://www.nice.org.uk/guidance/cg159/chapter/recommendations"
+        ],
+        [
+          "Gilovich, Medvec & Savitsky (2000) · The spotlight effect in social judgment",
+          "https://pubmed.ncbi.nlm.nih.gov/10707330/"
+        ],
+        [
+          "Gilovich et al. (1998) · The illusion of transparency",
+          "https://pubmed.ncbi.nlm.nih.gov/9731312/"
+        ],
+        [
+          "Mayo-Wilson et al. (2014) · Psychological and pharmacological interventions for social anxiety disorder in adults",
+          "https://pubmed.ncbi.nlm.nih.gov/26361000/"
+        ],
+        [
+          "2024 systematic review · The efficacy of psychotherapy for social anxiety disorder",
+          "https://pubmed.ncbi.nlm.nih.gov/38815481/"
+        ]
+      ],
+      "note": "This is general educational material with fictional examples, not a diagnosis or an individualized therapy plan. Anxiety and real-world safety concerns can coexist. If fear is limiting daily life or causing distress, a licensed mental health professional can assess the specific circumstances and help develop a suitable plan. There is no obligation to enjoy crowds, be highly social or share private reflections."
     }
   ],
   "terms": [
@@ -6083,6 +6251,66 @@ window.JOURNAL = {
       "Psychology",
       "The degree to which two people's values, needs and ways of living can work together.",
       "Two people enjoy each other's company and respect each other's different goals."
+    ],
+    [
+      "Social anxiety",
+      "Psychology",
+      "Fear or distress about being negatively evaluated in social settings.",
+      "A student worries that speaking in class will lead to embarrassment."
+    ],
+    [
+      "Agoraphobia",
+      "Psychology",
+      "An anxiety disorder involving substantial fear of situations where leaving or getting help may seem difficult.",
+      "A person avoids multiple kinds of public settings because they fear being unable to get help if unwell."
+    ],
+    [
+      "Spotlight effect",
+      "Psychology",
+      "A tendency to estimate that others notice our appearance and behavior more than they do.",
+      "You think everyone noticed the small stain on your sleeve, although few people recall it."
+    ],
+    [
+      "Illusion of transparency",
+      "Psychology",
+      "A tendency to overestimate how accurately others detect one's private emotions or experiences.",
+      "You feel your nervousness is obvious, but your conversation partner does not notice."
+    ],
+    [
+      "Self-focused attention",
+      "Psychology",
+      "Directing attention toward one's own thoughts, appearance, behavior or physical sensations.",
+      "Instead of listening to a question, you focus on whether your voice is trembling."
+    ],
+    [
+      "Avoidance",
+      "Psychology",
+      "Staying away from a situation, activity or experience that causes discomfort or poses a threat.",
+      "Someone declines an invitation because they predict embarrassment."
+    ],
+    [
+      "Negative reinforcement",
+      "Psychology",
+      "A learning process in which a behavior becomes more likely because it removes or reduces an unpleasant experience.",
+      "Cancelling plans brings immediate relief, increasing the temptation to cancel again."
+    ],
+    [
+      "Safety-seeking behavior",
+      "Psychology",
+      "In anxiety models, an action intended to prevent a feared outcome or reduce anxiety; some such actions may maintain fear if not actually needed.",
+      "A person believes they must rehearse every sentence before making a simple request."
+    ],
+    [
+      "Cognitive behavioral therapy",
+      "Psychology",
+      "A form of psychotherapy that examines and works with links among interpretations, feelings and behavior.",
+      "A therapist helps a client test feared predictions in manageable situations."
+    ],
+    [
+      "Graded exposure",
+      "Psychology",
+      "A planned, gradual approach to feared but sufficiently safe situations, often as part of professional treatment.",
+      "With guidance, someone practices a manageable social task before moving to a more difficult one."
     ]
   ]
 };
